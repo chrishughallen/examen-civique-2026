@@ -114,6 +114,8 @@ function bumpStreak(s: Progress['streak']): Progress['streak'] {
   return { current, best: Math.max(s.best, current), lastStudyDate: today };
 }
 
+export const studiedToday = (p: Progress) => p.streak.lastStudyDate === dayKey(new Date());
+
 /** Streak as it stands today (0 if a day was missed). */
 export function activeStreak(p: Progress): number {
   const last = p.streak.lastStudyDate;

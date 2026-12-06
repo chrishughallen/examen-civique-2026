@@ -1504,3 +1504,93 @@ p {
   from { opacity: 0; transform: translateY(6px); }
   to { opacity: 1; transform: none; }
 }
+
+/* ---------- stat pill tooltips ---------- */
+
+.home-top {
+  position: relative;
+}
+
+button.pill {
+  min-height: 40px;
+  cursor: pointer;
+  transition: transform 0.06s, border-color 0.15s;
+}
+
+button.pill:active {
+  transform: scale(0.96);
+}
+
+.pill.is-open {
+  border-color: currentColor;
+}
+
+.stat-tip {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  right: 0;
+  z-index: 6;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  box-shadow: 0 10px 28px rgb(0 0 0 / 0.14);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.45;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  animation: tip-in 0.18s ease;
+}
+
+/* little arrow pointing at the tapped pill */
+.stat-tip::before {
+  content: '';
+  position: absolute;
+  top: -9px;
+  left: calc(var(--arrow-x, 24px) - 9px);
+  width: 14px;
+  height: 14px;
+  background: var(--surface);
+  border-left: 2px solid var(--border);
+  border-top: 2px solid var(--border);
+  transform: rotate(45deg);
+}
+
+
+.tip-title {
+  font-weight: 900;
+  font-size: 16px;
+}
+
+.tip-list {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tip-status {
+  font-weight: 800;
+}
+
+.tip-status.ok {
+  color: var(--green);
+}
+
+.tip-status.todo {
+  color: var(--orange);
+}
+
+.tip-foot {
+  font-weight: 800;
+  color: var(--muted);
+}
+
+@keyframes tip-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: none; }
+}

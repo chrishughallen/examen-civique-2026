@@ -2,6 +2,7 @@ import { THEMES, THEME_SHORT } from '../types';
 import { EXAM_SIZE, PASS_RATIO } from '../lib/quiz';
 import { activeStreak, levelFor, soundPref, todayXp, usePref, type Progress } from '../lib/storage';
 import { Mascot, type Mood } from '../components/Mascot';
+import { StatPills } from '../components/StatPills';
 
 interface Props {
   progress: Progress;
@@ -51,17 +52,7 @@ export default function Home({
   return (
     <div className="screen">
       <main className="content home">
-        <header className="home-top">
-          <span className={`pill pill-streak ${streak === 0 ? 'is-off' : ''}`} title="Série de jours">
-            🔥 {streak}
-          </span>
-          <span className="pill pill-xp" title="XP total">
-            ⚡ {progress.xp}
-          </span>
-          <span className="pill pill-level" title={`${lvl.into}/${lvl.span} XP vers le niveau ${lvl.level + 1}`}>
-            Niv. {lvl.level}
-          </span>
-        </header>
+        <StatPills progress={progress} />
 
         <section className="hero">
           <Mascot mood={hello.mood} size={92} className="bob" />
