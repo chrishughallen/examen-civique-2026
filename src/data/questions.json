@@ -1,0 +1,107 @@
+[
+  {
+    "id": "nat-val-001",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quelle est la devise de la République française ?",
+    "options_fr": [
+      "Liberté, Égalité, Fraternité",
+      "Travail, Famille, Patrie",
+      "Liberté, Justice, Solidarité",
+      "Unité, Paix, Fraternité"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La devise de la République est « Liberté, Égalité, Fraternité », inscrite à l'article 2 de la Constitution de 1958.",
+    "explanation_en": "France's motto is 'Liberté, Égalité, Fraternité', enshrined in Article 2 of the 1958 Constitution."
+  },
+  {
+    "id": "nat-val-024",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Selon le principe de laïcité, que signifie la neutralité de l'État ?",
+    "options_fr": [
+      "L'État ne reconnaît, ne salarie ni ne subventionne aucun culte, et garantit la liberté de conscience",
+      "L'État interdit toute pratique religieuse sur le territoire",
+      "L'État finance uniquement les religions historiques",
+      "Les usagers des services publics n'ont aucun droit d'expression"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La laïcité repose sur la séparation des Églises et de l'État (loi de 1905) et l'article 1er de la Constitution : l'État est neutre et garantit le libre exercice des cultes.",
+    "explanation_en": "Laïcité centers on state neutrality, separation of church and state (1905 law), and freedom of conscience/worship."
+  },
+  {
+    "id": "nat-inst-001",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Qui nomme le Premier ministre en France ?",
+    "options_fr": [
+      "Le président de la République",
+      "Le président de l'Assemblée nationale",
+      "Le président du Sénat",
+      "Les citoyens par suffrage universel direct"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "En vertu de l'article 8 de la Constitution de la Ve République, le président de la République nomme le Premier ministre.",
+    "explanation_en": "Under Article 8 of the Fifth Republic Constitution, the President of the Republic appoints the Prime Minister."
+  },
+  {
+    "id": "nat-inst-050",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "À quel âge devient-on électeur en France ?",
+    "options_fr": [
+      "18 ans",
+      "16 ans",
+      "21 ans",
+      "20 ans"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La majorité électorale et civile est fixée à 18 ans accomplis.",
+    "explanation_en": "Voting eligibility in France begins at age 18."
+  },
+  {
+    "id": "nat-drt-098",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Selon l'article 4 de la Déclaration des droits de l'homme et du citoyen de 1789, que signifie la liberté ?",
+    "options_fr": [
+      "Pouvoir faire tout ce qui ne nuit pas à autrui",
+      "Pouvoir agir sans aucune limite légale",
+      "Avoir uniquement les droits accordés par le gouvernement local",
+      "Être exempté d'impôts en cas de désaccord politique"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'exercice des droits naturels de chaque personne n'a de bornes que celles qui assurent aux autres membres de la société la jouissance de ces mêmes droits.",
+    "explanation_en": "Freedom consists in being able to do anything that does not harm others, with limits defined only by law."
+  },
+  {
+    "id": "nat-hist-134",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Que commémore le 14 juillet en France ?",
+    "options_fr": [
+      "La prise de la Bastille (1789) et la Fête de la Fédération (1790)",
+      "La signature du traité de Maastricht (1992)",
+      "L'adoption de la loi de séparation des Églises et de l'État (1905)",
+      "La fin de la Première Guerre mondiale (1918)"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La fête nationale du 14 juillet rappelle à la fois la prise de la Bastille en 1789 et la Fête de la Fédération du 14 juillet 1790.",
+    "explanation_en": "Bastille Day (July 14) commemorates both the storming of the Bastille in 1789 and the Fête de la Fédération in 1790."
+  },
+  {
+    "id": "nat-soc-001",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Lors d'un entretien d'embauche en France, quelle question l'employeur n'a-t-il pas le droit de vous poser directement ?",
+    "options_fr": [
+      "Vos convictions religieuses, opinions politiques ou projets de grossesse",
+      "Vos diplômes et expériences professionnelles pertinentes",
+      "Votre disponibilité pour le poste",
+      "Votre capacité à travailler dans les conditions prévues par le contrat"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les informations demandées à un candidat ne peuvent avoir pour finalité que d'apprécier sa capacité à occuper l'emploi proposé ; les discriminations sont interdites par la loi.",
+    "explanation_en": "Employers may only ask questions relevant to evaluating job fitness and cannot discriminate based on religion, politics, or family plans."
+  }
+]

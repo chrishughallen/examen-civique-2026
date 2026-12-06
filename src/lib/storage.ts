@@ -1,0 +1,210 @@
+import { useSyncExternalStore } from 'react';
+import type { Mode, Question } from '../types';
+
+const PROGRESS_KEY = 'examen-civique:progress:v1';
+const SHOW_EN_KEY = 'examen-civique:show-en';
+
+export interface ThemeStat {
+  answered: number;
+  correct: number;
+}
+
+export interface ExamRecord {
+  date: string; // ISO
+  correct: number;
+  total: number;
+  passed: boolean;
+}
+
+export interface Progress {
+  version: 1;
+  totalAnswered: number;
+  totalCorrect: number;
+  byTheme: Record<string, ThemeStat>;
+  /** IDs answered incorrectly and not yet fixed in practice */
+  missedIds: string[];
+  streak: { current: number; best: number; lastStudyDate: string | null };
+  exams: ExamRecord[];
+  xp: number;
+  /** XP earned per local day (YYYY-MM-DD), last 30 days */
+  dailyXp: Record<string, number>;
+  dailyGoal: number;
+}
+
+export const DAILY_GOALS = [20, 50, 100, 200];
+
+export const emptyProgress = (): Progress => ({
+  version: 1,
+  totalAnswered: 0,
+  totalCorrect: 0,
+  byTheme: {},
+  missedIds: [],
+  streak: { current: 0, best: 0, lastStudyDate: null },
+  exams: [],
+  xp: 0,
+  dailyXp: {},
+  dailyGoal: 50,
+});
+
+function safeGet(key: string): string | null {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function safeSet(key: string, value: string | null) {
+  try {
+    if (value === null) localStorage.removeItem(key);
+    else localStorage.setItem(key, value);
+  } catch {
+    /* storage full or unavailable – ignore */
+  }
+}
+
+export function loadProgress(): Progress {
+  const raw = safeGet(PROGRESS_KEY);
+  if (!raw) return emptyProgress();
+  try {
+    const p = JSON.parse(raw) as Partial<Progress>;
+    const base = emptyProgress();
+    return {
+      ...base,
+      ...p,
+      streak: { ...base.streak, ...p.streak },
+      byTheme: p.byTheme ?? {},
+      missedIds: Array.isArray(p.missedIds) ? p.missedIds : [],
+      exams: Array.isArray(p.exams) ? p.exams : [],
+      xp: typeof p.xp === 'number' ? p.xp : 0,
+      dailyXp: p.dailyXp ?? {},
+      dailyGoal: typeof p.dailyGoal === 'number' ? p.dailyGoal : base.dailyGoal,
+    };
+  } catch {
+    return emptyProgress();
+  }
+}
+
+export const saveProgress = (p: Progress) => safeSet(PROGRESS_KEY, JSON.stringify(p));
+export const clearProgress = () => safeSet(PROGRESS_KEY, null);
+
+/* ---------- streak (consecutive study days, local time) ---------- */
+
+const dayKey = (d: Date) =>
+  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+const yesterdayKey = () => {
+  const d = new Date();
+  d.setDate(d.getDate() - 1);
+  return dayKey(d);
+};
+
+function bumpStreak(s: Progress['streak']): Progress['streak'] {
+  const today = dayKey(new Date());
+  if (s.lastStudyDate === today) return s;
+  const current = s.lastStudyDate === yesterdayKey() ? s.current + 1 : 1;
+  return { current, best: Math.max(s.best, current), lastStudyDate: today };
+}
+
+/** Streak as it stands today (0 if a day was missed). */
+export function activeStreak(p: Progress): number {
+  const last = p.streak.lastStudyDate;
+  return last === dayKey(new Date()) || last === yesterdayKey() ? p.streak.current : 0;
+}
+
+/* ---------- recording answers ---------- */
+
+export function recordAnswers(
+  p: Progress,
+  results: { q: Question; correct: boolean }[],
+  mode: Mode,
+): Progress {
+  if (results.length === 0) return p;
+  const byTheme = { ...p.byTheme };
+  const missed = new Set(p.missedIds);
+  let correctCount = 0;
+
+  for (const { q, correct } of results) {
+    const t = byTheme[q.theme] ?? { answered: 0, correct: 0 };
+    byTheme[q.theme] = { answered: t.answered + 1, correct: t.correct + (correct ? 1 : 0) };
+    if (correct) {
+      correctCount++;
+      // Getting it right in practice clears it; an exam only ever adds mistakes.
+      if (mode !== 'exam') missed.delete(q.id);
+    } else {
+      missed.add(q.id);
+    }
+  }
+
+  return {
+    ...p,
+    totalAnswered: p.totalAnswered + results.length,
+    totalCorrect: p.totalCorrect + correctCount,
+    byTheme,
+    missedIds: [...missed],
+    streak: bumpStreak(p.streak),
+  };
+}
+
+export function recordExam(p: Progress, rec: Omit<ExamRecord, 'date'>): Progress {
+  return { ...p, exams: [...p.exams, { ...rec, date: new Date().toISOString() }].slice(-20) };
+}
+
+/* ---------- XP, levels, daily goal ---------- */
+
+export function addXp(p: Progress, amount: number): Progress {
+  if (amount <= 0) return p;
+  const today = dayKey(new Date());
+  const dailyXp = { ...p.dailyXp, [today]: (p.dailyXp[today] ?? 0) + amount };
+  const recent = Object.keys(dailyXp).sort().slice(-30);
+  return { ...p, xp: p.xp + amount, dailyXp: Object.fromEntries(recent.map((k) => [k, dailyXp[k]])) };
+}
+
+export const todayXp = (p: Progress) => p.dailyXp[dayKey(new Date())] ?? 0;
+
+/** Level L starts at 50·L·(L−1) XP: 0, 100, 300, 600, 1000, … */
+export function levelFor(xp: number) {
+  let level = 1;
+  while (xp >= 50 * (level + 1) * level) level++;
+  const start = 50 * level * (level - 1);
+  const end = 50 * (level + 1) * level;
+  return { level, into: xp - start, span: end - start };
+}
+
+export function cycleGoal(p: Progress): Progress {
+  const i = DAILY_GOALS.indexOf(p.dailyGoal);
+  return { ...p, dailyGoal: DAILY_GOALS[(i + 1) % DAILY_GOALS.length] };
+}
+
+/* ---------- small boolean preferences (shared across components) ---------- */
+
+function createPref(key: string, fallback: boolean) {
+  const stored = safeGet(key);
+  let value = stored === null ? fallback : stored === '1';
+  const listeners = new Set<() => void>();
+  return {
+    get: () => value,
+    toggle: () => {
+      value = !value;
+      safeSet(key, value ? '1' : '0');
+      listeners.forEach((l) => l());
+    },
+    subscribe: (cb: () => void) => {
+      listeners.add(cb);
+      return () => {
+        listeners.delete(cb);
+      };
+    },
+  };
+}
+
+type Pref = ReturnType<typeof createPref>;
+
+export const showEnglishPref = createPref(SHOW_EN_KEY, false);
+export const soundPref = createPref('examen-civique:sound', true);
+
+export function usePref(pref: Pref): [boolean, () => void] {
+  return [useSyncExternalStore(pref.subscribe, pref.get), pref.toggle];
+}
+
+export const useShowEnglish = () => usePref(showEnglishPref);
