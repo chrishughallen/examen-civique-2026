@@ -1,40 +1,84 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { QUESTIONS, QUESTION_BY_ID } from './data';
-import type { Mode, Question } from './types';
-import { EXAM_SIZE, filterQuestions, isCorrect, makeItems, scoreExam, type DrillFilter, type ExamResult, type SessionItem } from './lib/quiz';
-import { addXp, clearProgress, cycleGoal, emptyProgress, loadProgress, markRead, recordAnswers, recordExam, saveProgress, setArchived, toggleSavedWord, type Progress } from './lib/storage';
 import { READING } from './data/reading';
-import type { ReadingCard } from './types';
-import ReadingHub, { type SectionFilter } from './screens/ReadingHub';
-import Reader, { READ_XP } from './screens/Reader';
-import Words from './screens/Words';
+import { INTERVIEW } from './data/interview';
+import type { InterviewItem, Mode, Question, ReadingCard } from './types';
+import {
+  drawExam,
+  filterQuestions,
+  isCorrect,
+  makeItems,
+  pickReview,
+  scoreExam,
+  type DrillFilter,
+  type ExamResult,
+  type SessionItem,
+} from './lib/quiz';
+import {
+  addXp,
+  clearProgress,
+  cycleGoal,
+  dayKey,
+  emptyProgress,
+  loadProgress,
+  markPractised,
+  markRead,
+  markReviewDone,
+  recordAnswers,
+  recordExam,
+  saveProgress,
+  setArchived,
+  setExamDate,
+  themeAccuracy,
+  toggleSavedWord,
+  toMaster,
+  type Progress,
+} from './lib/storage';
 import { sfx } from './lib/sound';
-
-/** Exam XP: 2 per correct answer + 25 for passing. */
-const examXp = (r: ExamResult) => r.correct * 2 + (r.passed ? 25 : 0);
 import Home from './screens/Home';
 import DrillSetup from './screens/DrillSetup';
 import Practice from './screens/Practice';
 import Exam from './screens/Exam';
 import ExamResults from './screens/ExamResults';
+import ReadingHub, { type SectionFilter } from './screens/ReadingHub';
+import Reader, { READ_XP } from './screens/Reader';
+import Words from './screens/Words';
+import Settings from './screens/Settings';
+import { InterviewHub, InterviewSession, PRACTISE_XP } from './screens/Interview';
+import { ReadingOverlay } from './components/ReadingOverlay';
+
+/** Exam XP: 2 per correct answer + 25 for passing. */
+const examXp = (r: ExamResult) => r.correct * 2 + (r.passed ? 25 : 0);
+
+type PracticeMode = 'drill' | 'mistakes' | 'review';
 
 type Screen =
   | { name: 'home' }
   | { name: 'drill-setup' }
-  | { name: 'practice'; mode: 'drill' | 'mistakes'; items: SessionItem[]; run: number }
+  | { name: 'practice'; mode: PracticeMode; items: SessionItem[]; run: number; missedAtStart?: Set<string> }
   | { name: 'exam'; items: SessionItem[]; run: number }
   | { name: 'exam-results'; result: ExamResult }
   | { name: 'reading' }
   | { name: 'reader'; queue: ReadingCard[]; start: number; run: number }
-  | { name: 'words' };
+  | { name: 'words' }
+  | { name: 'interview' }
+  | { name: 'interview-session'; queue: InterviewItem[]; start: number; run: number }
+  | { name: 'settings' };
 
 const ALL_FILTER: DrillFilter = { theme: 'all', type: 'all' };
+
+const PRACTICE_TITLE: Record<PracticeMode, string> = {
+  drill: 'Entraînement',
+  mistakes: 'Mes erreurs',
+  review: 'Révision du jour',
+};
 
 export default function App() {
   const [progress, setProgress] = useState<Progress>(loadProgress);
   const [screen, setScreen] = useState<Screen>({ name: 'home' });
   const [drillFilter, setDrillFilter] = useState<DrillFilter>(ALL_FILTER);
   const [readingFilter, setReadingFilter] = useState<SectionFilter>('all');
+  const [overlayId, setOverlayId] = useState<string | null>(null);
   const run = useRef(0);
   const screenRef = useRef(screen);
   screenRef.current = screen;
@@ -42,7 +86,7 @@ export default function App() {
 
   useEffect(() => saveProgress(progress), [progress]);
 
-  // Hardware/browser back button returns to the home screen.
+  // Hardware/browser back button returns to the home screen (or closes the overlay).
   useEffect(() => {
     const onPop = () => {
       const cur = screenRef.current;
@@ -52,6 +96,7 @@ export default function App() {
         return;
       }
       leaving.current = false;
+      setOverlayId(null);
       setScreen({ name: 'home' });
       window.scrollTo(0, 0);
     };
@@ -65,7 +110,14 @@ export default function App() {
     window.scrollTo(0, 0);
   };
 
+  /** Switch screens without touching history (moving within a section). */
+  const go = (s: Screen) => {
+    setScreen(s);
+    window.scrollTo(0, 0);
+  };
+
   const goHome = () => {
+    setOverlayId(null);
     if (history.state?.app) {
       leaving.current = true;
       history.back();
@@ -77,7 +129,9 @@ export default function App() {
   const mistakeQuestions = (p: Progress) =>
     p.missedIds.map((id) => QUESTION_BY_ID.get(id)).filter((q): q is Question => !!q);
 
-  const startExam = () => open({ name: 'exam', items: makeItems(QUESTIONS, EXAM_SIZE), run: ++run.current });
+  /* ---------- sessions ---------- */
+
+  const startExam = () => open({ name: 'exam', items: makeItems(drawExam(QUESTIONS)), run: ++run.current });
 
   const startDrill = (f: DrillFilter) => {
     setDrillFilter(f);
@@ -87,7 +141,18 @@ export default function App() {
   const startMistakes = (p: Progress = progress) => {
     const qs = mistakeQuestions(p);
     if (qs.length === 0) return goHome();
-    open({ name: 'practice', mode: 'mistakes', items: makeItems(qs), run: ++run.current });
+    open({ name: 'practice', mode: 'mistakes', items: makeItems(qs), run: ++run.current, missedAtStart: new Set(p.missedIds) });
+  };
+
+  const startReview = () => {
+    const qs = pickReview(
+      QUESTIONS,
+      progress.qStats,
+      new Set(progress.missedIds),
+      (t) => themeAccuracy(progress, t),
+      dayKey(new Date()),
+    );
+    open({ name: 'practice', mode: 'review', items: makeItems(qs), run: ++run.current, missedAtStart: new Set(progress.missedIds) });
   };
 
   const answer = (mode: Mode) => (q: Question, correct: boolean, xp: number) =>
@@ -110,102 +175,164 @@ export default function App() {
     window.scrollTo(0, 0);
   };
 
-  const reset = () => {
-    if (!window.confirm('Effacer toutes vos statistiques, votre série et vos erreurs ? Action irréversible.')) return;
-    clearProgress();
-    setProgress(emptyProgress());
+  /** In "Mes erreurs" and the daily review, say how close a mistake is to being cleared. */
+  const masteryNote = (missedAtStart: Set<string> | undefined) => (q: Question, correct: boolean) => {
+    if (!correct) return 'Dans « Mes erreurs » : 2 bonnes réponses de suite pour l’effacer.';
+    if (!progress.missedIds.includes(q.id)) return missedAtStart?.has(q.id) ? '🎉 Retirée de « Mes erreurs » !' : null;
+    const left = toMaster(progress, q.id);
+    return left <= 0 ? null : `Encore ${left} bonne réponse pour la retirer de « Mes erreurs ».`;
   };
 
-  switch (screen.name) {
-    case 'home':
-      return (
-        <Home
+  const reset = () => {
+    if (!window.confirm('Effacer toutes vos statistiques, votre série, vos erreurs et vos mots ? Action irréversible.')) return;
+    clearProgress();
+    setProgress(emptyProgress());
+    goHome();
+  };
+
+  const toggleWord = useCallback((key: string) => setProgress((p) => toggleSavedWord(p, key)), []);
+  const closeOverlay = useCallback(() => setOverlayId(null), []);
+
+  /* ---------- screens ---------- */
+
+  const view = (() => {
+    switch (screen.name) {
+      case 'home':
+        return (
+          <Home
+            progress={progress}
+            bankSize={QUESTIONS.length}
+            mistakesAvailable={mistakeQuestions(progress).length}
+            onExam={startExam}
+            onDrill={() => open({ name: 'drill-setup' })}
+            onMistakes={() => startMistakes()}
+            onCycleGoal={() => setProgress(cycleGoal)}
+            readingTotal={READING.length}
+            onReading={() => open({ name: 'reading' })}
+            onReview={startReview}
+            interviewTotal={INTERVIEW.length}
+            onInterview={() => open({ name: 'interview' })}
+            onSettings={() => open({ name: 'settings' })}
+          />
+        );
+      case 'settings':
+        return (
+          <Settings
+            progress={progress}
+            onExamDate={(d) => setProgress((p) => setExamDate(p, d))}
+            onGoal={(g) => setProgress((p) => ({ ...p, dailyGoal: g }))}
+            onReset={reset}
+            onBack={goHome}
+          />
+        );
+      case 'reading':
+        return (
+          <ReadingHub
+            cards={READING}
+            progress={progress}
+            filter={readingFilter}
+            onFilter={setReadingFilter}
+            onOpen={(queue, start) => go({ name: 'reader', queue, start, run: ++run.current })}
+            onUnarchive={(id) => setProgress((p) => setArchived(p, id, false))}
+            savedCount={progress.savedWords.length}
+            onWords={() => go({ name: 'words' })}
+            onExit={goHome}
+          />
+        );
+      case 'words':
+        return <Words savedWords={progress.savedWords} onRemove={toggleWord} onBack={() => go({ name: 'reading' })} />;
+      case 'reader':
+        return (
+          <Reader
+            key={screen.run}
+            queue={screen.queue}
+            start={screen.start}
+            progress={progress}
+            onRead={(id, firstTime) => setProgress((p) => addXp(markRead(p, id), firstTime ? READ_XP : 0))}
+            onArchive={(id, archived) => setProgress((p) => setArchived(p, id, archived))}
+            onToggleWord={toggleWord}
+            onPractice={(theme) => startDrill({ theme, type: 'all' })}
+            onBack={() => go({ name: 'reading' })}
+            onExit={goHome}
+          />
+        );
+      case 'interview':
+        return (
+          <InterviewHub
+            items={INTERVIEW}
+            progress={progress}
+            onStart={(queue, start) => go({ name: 'interview-session', queue, start, run: ++run.current })}
+            onExit={goHome}
+          />
+        );
+      case 'interview-session':
+        return (
+          <InterviewSession
+            key={screen.run}
+            queue={screen.queue}
+            start={screen.start}
+            progress={progress}
+            onPractised={(id, first) => setProgress((p) => addXp(markPractised(p, id), first ? PRACTISE_XP : 0))}
+            onOpenReading={setOverlayId}
+            onBack={() => go({ name: 'interview' })}
+          />
+        );
+      case 'drill-setup':
+        return <DrillSetup questions={QUESTIONS} initial={drillFilter} onStart={startDrill} onExit={goHome} />;
+      case 'practice': {
+        const mode = screen.mode;
+        const left = mistakeQuestions(progress).length;
+        return (
+          <Practice
+            key={screen.run}
+            title={PRACTICE_TITLE[mode]}
+            items={screen.items}
+            onAnswer={answer(mode)}
+            onOpenReading={setOverlayId}
+            feedbackNote={mode === 'drill' ? undefined : masteryNote(screen.missedAtStart)}
+            onComplete={mode === 'review' ? () => setProgress(markReviewDone) : undefined}
+            onRestart={() => (mode === 'drill' ? startDrill(drillFilter) : mode === 'review' ? startReview() : startMistakes())}
+            restartLabel={
+              mode === 'mistakes'
+                ? left > 0
+                  ? `Revoir les ${left} erreurs restantes`
+                  : 'Retour à l’accueil'
+                : mode === 'review'
+                  ? 'Une autre révision'
+                  : 'Rejouer'
+            }
+            onExit={goHome}
+          />
+        );
+      }
+      case 'exam':
+        return <Exam key={screen.run} items={screen.items} onFinish={finishExam(screen.items)} onExit={goHome} />;
+      case 'exam-results':
+        return (
+          <ExamResults
+            result={screen.result}
+            xp={examXp(screen.result)}
+            onOpenReading={setOverlayId}
+            onReviewMistakes={() => startMistakes()}
+            onRetake={startExam}
+            onExit={goHome}
+          />
+        );
+    }
+  })();
+
+  return (
+    <>
+      {view}
+      {overlayId && (
+        <ReadingOverlay
+          cardId={overlayId}
           progress={progress}
-          bankSize={QUESTIONS.length}
-          mistakesAvailable={mistakeQuestions(progress).length}
-          onExam={startExam}
-          onDrill={() => open({ name: 'drill-setup' })}
-          onMistakes={() => startMistakes()}
-          onReset={reset}
-          onCycleGoal={() => setProgress(cycleGoal)}
-          readingTotal={READING.length}
-          onReading={() => open({ name: 'reading' })}
+          onToggleWord={toggleWord}
+          onMarkRead={(id) => setProgress((p) => addXp(markRead(p, id), p.readIds.includes(id) ? 0 : READ_XP))}
+          onClose={closeOverlay}
         />
-      );
-    case 'reading':
-      return (
-        <ReadingHub
-          cards={READING}
-          progress={progress}
-          filter={readingFilter}
-          onFilter={setReadingFilter}
-          onOpen={(queue, start) => setScreen({ name: 'reader', queue, start, run: ++run.current })}
-          onUnarchive={(id) => setProgress((p) => setArchived(p, id, false))}
-          savedCount={progress.savedWords.length}
-          onWords={() => setScreen({ name: 'words' })}
-          onExit={goHome}
-        />
-      );
-    case 'words':
-      return (
-        <Words
-          savedWords={progress.savedWords}
-          onRemove={(key) => setProgress((p) => toggleSavedWord(p, key))}
-          onBack={() => {
-            setScreen({ name: 'reading' });
-            window.scrollTo(0, 0);
-          }}
-        />
-      );
-    case 'reader':
-      return (
-        <Reader
-          key={screen.run}
-          queue={screen.queue}
-          start={screen.start}
-          progress={progress}
-          onRead={(id, firstTime) => setProgress((p) => addXp(markRead(p, id), firstTime ? READ_XP : 0))}
-          onArchive={(id, archived) => setProgress((p) => setArchived(p, id, archived))}
-          onToggleWord={(key) => setProgress((p) => toggleSavedWord(p, key))}
-          onPractice={(theme) => startDrill({ theme, type: 'all' })}
-          onBack={() => {
-            setScreen({ name: 'reading' });
-            window.scrollTo(0, 0);
-          }}
-          onExit={goHome}
-        />
-      );
-    case 'drill-setup':
-      return <DrillSetup questions={QUESTIONS} initial={drillFilter} onStart={startDrill} onExit={goHome} />;
-    case 'practice':
-      return (
-        <Practice
-          key={screen.run}
-          title={screen.mode === 'drill' ? 'Entraînement' : 'Mes erreurs'}
-          items={screen.items}
-          onAnswer={answer(screen.mode)}
-          onRestart={() => (screen.mode === 'drill' ? startDrill(drillFilter) : startMistakes())}
-          restartLabel={
-            screen.mode === 'mistakes'
-              ? mistakeQuestions(progress).length > 0
-                ? `Revoir les ${mistakeQuestions(progress).length} erreurs restantes`
-                : 'Retour à l’accueil'
-              : 'Rejouer'
-          }
-          onExit={goHome}
-        />
-      );
-    case 'exam':
-      return <Exam key={screen.run} items={screen.items} onFinish={finishExam(screen.items)} onExit={goHome} />;
-    case 'exam-results':
-      return (
-        <ExamResults
-          result={screen.result}
-          xp={examXp(screen.result)}
-          onReviewMistakes={() => startMistakes()}
-          onRetake={startExam}
-          onExit={goHome}
-        />
-      );
-  }
+      )}
+    </>
+  );
 }

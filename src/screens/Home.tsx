@@ -1,6 +1,6 @@
 import { THEMES, THEME_SHORT } from '../types';
-import { EXAM_SIZE, PASS_RATIO } from '../lib/quiz';
-import { activeStreak, levelFor, soundPref, todayXp, usePref, type Progress } from '../lib/storage';
+import { EXAM_SIZE, PASS_RATIO, REVIEW_SIZE } from '../lib/quiz';
+import { activeStreak, daysUntil, levelFor, readiness, reviewDoneToday, todayXp, type Progress } from '../lib/storage';
 import { Mascot, type Mood } from '../components/Mascot';
 import { StatPills } from '../components/StatPills';
 
@@ -11,10 +11,55 @@ interface Props {
   onExam: () => void;
   onDrill: () => void;
   onMistakes: () => void;
-  onReset: () => void;
   onCycleGoal: () => void;
   readingTotal: number;
   onReading: () => void;
+  onReview: () => void;
+  interviewTotal: number;
+  onInterview: () => void;
+  onSettings: () => void;
+}
+
+function ExamCountdown({ progress, onSettings }: { progress: Progress; onSettings: () => void }) {
+  if (!progress.examDate) {
+    return (
+      <button className="add-date" onClick={onSettings}>
+        📅 Ajouter la date de mon examen
+      </button>
+    );
+  }
+  const days = daysUntil(progress.examDate);
+  const r = readiness(progress);
+  const pct = Math.round(r.value * 100);
+  const [y, m, d] = progress.examDate.split('-').map(Number);
+  const when = new Date(y, m - 1, d).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+  const title =
+    days < 0 ? 'Examen passé : mettez la date à jour' : days === 0 ? 'C’est aujourd’hui ! Bonne chance 🍀' : `Examen dans ${days} jour${days > 1 ? 's' : ''}`;
+
+  return (
+    <button className="countdown" onClick={onSettings} aria-label="Modifier la date de l’examen">
+      <div className="goal-row">
+        <span className="goal-title">📅 {title}</span>
+        {days > 0 && <span className="goal-num">{when}</span>}
+      </div>
+      {r.basis === 'none' ? (
+        <p className="countdown-sub">Faites un examen blanc pour mesurer votre préparation.</p>
+      ) : (
+        <>
+          <div className="ready-bar" aria-label={`Préparation ${pct} %`}>
+            <div className={`ready-fill ${r.value >= PASS_RATIO ? 'ok' : ''}`} style={{ width: `${pct}%` }} />
+            <span className="ready-mark" style={{ left: `${PASS_RATIO * 100}%` }} />
+          </div>
+          <p className="countdown-sub">
+            <strong>Préparation : {pct} %</strong>{' '}
+            {r.basis === 'exams'
+              ? `· ${r.count > 1 ? `moyenne de vos ${r.count} derniers examens blancs` : 'votre dernier examen blanc'} (objectif 80 %)`
+              : '· réussite à l’entraînement ; faites un examen blanc pour une mesure plus fiable'}
+          </p>
+        </>
+      )}
+    </button>
+  );
 }
 
 function greeting(p: Progress, streak: number, today: number, mistakes: number): { text: string; mood: Mood } {
@@ -33,13 +78,17 @@ export default function Home({
   onExam,
   onDrill,
   onMistakes,
-  onReset,
   onCycleGoal,
   readingTotal,
   onReading,
+  onReview,
+  interviewTotal,
+  onInterview,
+  onSettings,
 }: Props) {
   const readCount = progress.readIds.length;
-  const [soundOn, toggleSound] = usePref(soundPref);
+  const reviewDone = reviewDoneToday(progress);
+  const practised = progress.practisedIds.length;
   const accuracy = progress.totalAnswered ? Math.round((progress.totalCorrect / progress.totalAnswered) * 100) : null;
   const streak = activeStreak(progress);
   const today = todayXp(progress);
@@ -59,6 +108,8 @@ export default function Home({
           <p className="bubble">{hello.text}</p>
         </section>
 
+        <ExamCountdown progress={progress} onSettings={onSettings} />
+
         <button className="goal-card" onClick={onCycleGoal} aria-label="Changer l’objectif du jour">
           <div className="goal-row">
             <span className="goal-title">{goalPct >= 1 ? '🏆 Objectif atteint' : '🎯 Objectif du jour'}</span>
@@ -73,6 +124,17 @@ export default function Home({
         </button>
 
         <nav className="modes" aria-label="Modes">
+          <button className={`mode-card mode-gold ${reviewDone ? 'is-done' : ''}`} onClick={onReview} disabled={bankSize === 0}>
+            <span className="mode-icon" aria-hidden="true">
+              {reviewDone ? '✅' : '⚡'}
+            </span>
+            <span className="mode-text">
+              <span className="mode-title">Révision du jour</span>
+              <span className="mode-sub">
+                {reviewDone ? 'Faite aujourd’hui · en refaire une ?' : `${REVIEW_SIZE} questions choisies selon vos points faibles`}
+              </span>
+            </span>
+          </button>
           <button className="mode-card mode-blue" onClick={onExam} disabled={bankSize === 0}>
             <span className="mode-icon" aria-hidden="true">
               📝
@@ -80,7 +142,7 @@ export default function Home({
             <span className="mode-text">
               <span className="mode-title">Examen blanc</span>
               <span className="mode-sub">
-                {examSize} questions · 45 min · {Math.ceil(examSize * PASS_RATIO)} pour réussir
+                {examSize} questions · 45 min · {Math.ceil(examSize * PASS_RATIO)} pour réussir · format officiel
               </span>
             </span>
           </button>
@@ -104,6 +166,17 @@ export default function Home({
               </span>
             </span>
           </button>
+          <button className="mode-card mode-teal" onClick={onInterview} disabled={interviewTotal === 0}>
+            <span className="mode-icon" aria-hidden="true">
+              🗣️
+            </span>
+            <span className="mode-text">
+              <span className="mode-title">Entretien</span>
+              <span className="mode-sub">
+                Questions orales · {Math.min(practised, interviewTotal)}/{interviewTotal} pratiquées
+              </span>
+            </span>
+          </button>
           <button className="mode-card mode-orange" onClick={onMistakes} disabled={mistakesAvailable === 0}>
             <span className="mode-icon" aria-hidden="true">
               🔁
@@ -113,7 +186,7 @@ export default function Home({
                 Mes erreurs {mistakesAvailable > 0 && <span className="badge">{mistakesAvailable}</span>}
               </span>
               <span className="mode-sub">
-                {mistakesAvailable > 0 ? 'Transforme tes erreurs en points forts' : 'Aucune erreur à revoir 🎉'}
+                {mistakesAvailable > 0 ? '2 bonnes réponses de suite pour effacer une erreur' : 'Aucune erreur à revoir 🎉'}
               </span>
             </span>
           </button>
@@ -190,13 +263,10 @@ export default function Home({
         )}
 
         <footer className="home-footer">
-          <button className="link-btn" onClick={toggleSound} aria-pressed={soundOn}>
-            {soundOn ? '🔊 Sons activés' : '🔇 Sons désactivés'}
+          <button className="btn btn-ghost settings-btn" onClick={onSettings}>
+            ⚙️ Réglages et sauvegarde
           </button>
           <p className="muted small">{bankSize} questions dans la banque</p>
-          <button className="link-btn danger" onClick={onReset}>
-            Réinitialiser la progression
-          </button>
         </footer>
       </main>
     </div>

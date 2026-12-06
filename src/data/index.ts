@@ -1,4 +1,5 @@
 import { THEMES, type Question } from '../types';
+import { READING_BY_ID } from './reading';
 
 /**
  * Loads every `src/data/questions*.json` file (e.g. questions.json,
@@ -26,6 +27,7 @@ function problemWith(q: unknown): string | null {
     return '"correctIndex" out of range';
   if (!str('explanation_fr')) return 'missing "explanation_fr"';
   if (!str('explanation_en')) return 'missing "explanation_en"';
+  if (o.readingId !== undefined && typeof o.readingId !== 'string') return '"readingId" must be a string';
   return null;
 }
 
@@ -49,3 +51,18 @@ for (const [file, list] of Object.entries(files).sort(([a], [b]) => a.localeComp
 }
 
 export const QUESTION_BY_ID = new Map(QUESTIONS.map((q) => [q.id, q]));
+
+/* ---------- links to Lecture pages ---------- */
+
+// Questions may carry a hand-checked "readingId"; unknown ids are dropped.
+for (const q of QUESTIONS) {
+  if (q.readingId && !READING_BY_ID.has(q.readingId)) {
+    console.warn(`[questions] ${q.id}: unknown readingId ${q.readingId}`);
+    q.readingId = undefined;
+  }
+}
+
+/* ---------- "dates et chiffres" ---------- */
+
+/** Questions whose correct answer contains a number or year. */
+export const isNumbersQuestion = (q: Question) => /\d/.test(q.options_fr[q.correctIndex]);

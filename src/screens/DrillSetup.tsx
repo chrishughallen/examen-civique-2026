@@ -20,6 +20,7 @@ export default function DrillSetup({ questions, initial, onStart, onExit }: Prop
 
   const themeCount = (theme: DrillFilter['theme']) => filterQuestions(questions, { ...filter, theme }).length;
   const typeCount = (type: DrillFilter['type']) => filterQuestions(questions, { ...filter, type }).length;
+  const numbersCount = filterQuestions(questions, { ...filter, numbers: true }).length;
 
   return (
     <div className="screen">
@@ -56,6 +57,20 @@ export default function DrillSetup({ questions, initial, onStart, onExit }: Prop
             </button>
           ))}
         </div>
+
+        <h2 className="section-title">Raccourci</h2>
+        <button
+          className={`choice numbers-choice ${filter.numbers ? 'is-on' : ''}`}
+          role="switch"
+          aria-checked={!!filter.numbers}
+          onClick={() => setFilter((f) => ({ ...f, numbers: !f.numbers }))}
+        >
+          <span>
+            🔢 Dates et chiffres uniquement
+            <span className="choice-sub">Années, nombres, durées : des points faciles à l’examen</span>
+          </span>
+          <span className="muted small">{numbersCount}</span>
+        </button>
       </main>
       <footer className="bottom-bar">
         <button className="btn btn-primary" disabled={count === 0} onClick={() => onStart(filter)}>

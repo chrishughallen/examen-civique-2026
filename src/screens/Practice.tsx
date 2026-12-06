@@ -6,6 +6,7 @@ import { Explanation, QuestionChips, TopBar, digitIndex, useKeys } from '../comp
 import { Options } from '../components/Options';
 import { Mascot } from '../components/Mascot';
 import { Confetti } from '../components/Confetti';
+import { RelireLink } from '../components/RelireLink';
 
 export const XP_CORRECT = 10;
 export const XP_COMBO_BONUS = 5; // extra per answer once you're on a 3+ combo
@@ -21,10 +22,26 @@ interface Props {
   onRestart: () => void;
   onExit: () => void;
   restartLabel?: string;
+  /** opens a Lecture page on top of the session */
+  onOpenReading?: (id: string) => void;
+  /** called once when the session's summary appears */
+  onComplete?: () => void;
+  /** optional line under the feedback, e.g. mastery progress for mistakes */
+  feedbackNote?: (q: Question, correct: boolean) => string | null;
 }
 
 /** Theme drill and mistakes review: pick → Vérifier → feedback sheet → Continuer. */
-export default function Practice({ title, items, onAnswer, onRestart, onExit, restartLabel = 'Rejouer' }: Props) {
+export default function Practice({
+  title,
+  items,
+  onAnswer,
+  onRestart,
+  onExit,
+  restartLabel = 'Rejouer',
+  onOpenReading,
+  onComplete,
+  feedbackNote,
+}: Props) {
   const [idx, setIdx] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const [checked, setChecked] = useState(false);
@@ -89,7 +106,8 @@ export default function Practice({ title, items, onAnswer, onRestart, onExit, re
     }
   });
 
-  if (done) return <Summary {...{ title, score, total: items.length, xp, bestCombo, onRestart, onExit, restartLabel }} />;
+  if (done) return <Summary {...{ title, score, total: items.length, xp, bestCombo, onRestart, onExit, restartLabel, onComplete }} />;
+  const note = checked && feedbackNote ? feedbackNote(item.q, ok) : null;
 
   return (
     <div className="screen">
@@ -131,6 +149,8 @@ export default function Practice({ title, items, onAnswer, onRestart, onExit, re
               </p>
             )}
             <Explanation q={item.q} />
+            {note && <p className="sheet-note">{note}</p>}
+            {item.q.readingId && onOpenReading && <RelireLink id={item.q.readingId} onOpen={onOpenReading} />}
             <button className={`btn ${ok ? 'btn-good' : 'btn-bad'}`} onClick={next}>
               {isLast ? 'Terminer' : 'Continuer'}
             </button>
@@ -156,6 +176,7 @@ function Summary({
   onRestart,
   onExit,
   restartLabel,
+  onComplete,
 }: {
   title: string;
   score: number;
@@ -165,6 +186,7 @@ function Summary({
   onRestart: () => void;
   onExit: () => void;
   restartLabel: string;
+  onComplete?: () => void;
 }) {
   const pct = Math.round((score / total) * 100);
   const great = pct >= 80;
@@ -174,6 +196,7 @@ function Summary({
   useEffect(() => {
     if (played.current) return;
     played.current = true;
+    onComplete?.();
     if (okish) sfx.complete();
     else sfx.fail();
   }, [okish]);

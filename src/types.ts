@@ -34,9 +34,40 @@ export interface Question {
   correctIndex: number;
   explanation_fr: string;
   explanation_en: string;
+  /** optional link to the Lecture page that covers this question */
+  readingId?: string;
 }
 
-export type Mode = 'exam' | 'drill' | 'mistakes';
+export type Mode = 'exam' | 'drill' | 'mistakes' | 'review';
+
+/* ---------- Interview practice ---------- */
+
+export const INTERVIEW_THEMES = [
+  'Motivation et intégration',
+  'Principes et valeurs de la République',
+  'Système institutionnel et politique',
+  'Droits et devoirs',
+  'Histoire, géographie et culture',
+] as const;
+export type InterviewTheme = (typeof INTERVIEW_THEMES)[number];
+
+export const INTERVIEW_THEME_SHORT: Record<InterviewTheme, string> = {
+  'Motivation et intégration': 'Motivation',
+  'Principes et valeurs de la République': 'Valeurs',
+  'Système institutionnel et politique': 'Institutions',
+  'Droits et devoirs': 'Droits et devoirs',
+  'Histoire, géographie et culture': 'Histoire et culture',
+};
+
+export interface InterviewItem {
+  id: string;
+  theme: InterviewTheme;
+  question: string;
+  question_en: string;
+  tips: string[];
+  sample: string;
+  readingIds: string[];
+}
 
 /* ---------- Reading (Livret du citoyen) ---------- */
 

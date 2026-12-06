@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "liv-hist-001",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel personnage (466-511) a unifié plusieurs royaumes francs et adopté la religion chrétienne ?",
+    "options_fr": [
+      "Charlemagne",
+      "Clovis",
+      "Henri IV",
+      "Louis XIV"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Clovis (466-511) unifie plusieurs royaumes francs et se convertit au christianisme : c’est une étape importante de l’unité du territoire.",
+    "explanation_en": "Clovis (466-511) united several Frankish kingdoms and adopted Christianity, an important step towards the unity of French territory.",
+    "readingId": "lec-hist-01"
+  },
+  {
+    "id": "liv-hist-002",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel texte, promulgué par Henri IV en 1598, met fin aux guerres de religion entre catholiques et protestants ?",
+    "options_fr": [
+      "L’édit de Nantes",
+      "Le Code civil",
+      "La Charte constitutionnelle",
+      "Le traité de Versailles"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "En 1598, Henri IV promulgue l’édit de Nantes, qui met fin aux guerres de religion entre catholiques et protestants.",
+    "explanation_en": "In 1598 Henri IV issued the Edict of Nantes, which ended the wars of religion between Catholics and Protestants.",
+    "readingId": "lec-hist-01"
+  },
+  {
+    "id": "liv-hist-003",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Pendant quelle période Louis XIV, surnommé le « Roi-Soleil », a-t-il régné ?",
+    "options_fr": [
+      "De 1589 à 1610",
+      "De 1774 à 1792",
+      "De 1815 à 1824",
+      "De 1643 à 1715"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Louis XIV, le « Roi-Soleil », règne de 1643 à 1715 ; il fait notamment construire le château de Versailles.",
+    "explanation_en": "Louis XIV, the ‘Sun King’, reigned from 1643 to 1715; among other things he had the Palace of Versailles built.",
+    "readingId": "lec-hist-01"
+  },
+  {
+    "id": "liv-hist-004",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel personnage a notamment contribué à l’écriture de la Déclaration des droits de l’homme et du citoyen de 1789 ?",
+    "options_fr": [
+      "Napoléon Bonaparte",
+      "Victor Schœlcher",
+      "Le marquis de La Fayette",
+      "Louis XVI"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Le marquis de La Fayette a contribué à la rédaction de la Déclaration des droits de l’homme et du citoyen, adoptée en 1789.",
+    "explanation_en": "The Marquis de La Fayette helped to write the Declaration of the Rights of Man and of the Citizen, adopted in 1789.",
+    "readingId": "lec-hist-02"
+  },
+  {
+    "id": "liv-hist-005",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "À quelle date le roi Louis XVI est-il renversé, après l’échec de la monarchie constitutionnelle ?",
+    "options_fr": [
+      "Le 14 juillet 1789",
+      "Le 10 août 1792",
+      "Le 28 juin 1919",
+      "Le 4 octobre 1958"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Après sa tentative de fuite et face aux tensions sociales, Louis XVI est renversé le 10 août 1792, puis jugé et guillotiné en 1793.",
+    "explanation_en": "After his attempted flight abroad and amid social tensions, Louis XVI was overthrown on 10 August 1792, then tried and guillotined in 1793.",
+    "readingId": "lec-hist-02"
+  },
+  {
+    "id": "liv-hist-006",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "En plus du Code civil, quelles créations doit-on à Napoléon Bonaparte ?",
+    "options_fr": [
+      "La Banque de France et les préfets",
+      "La Sécurité sociale et les allocations familiales",
+      "L’école gratuite, laïque et obligatoire",
+      "La Société des Nations"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Sous le Premier Empire (1804-1815), Napoléon structure l’État : on lui doit le Code civil, la Banque de France et la création des préfets.",
+    "explanation_en": "During the First Empire (1804-1815) Napoleon reshaped the state: he created the Civil Code, the Banque de France and the prefects.",
+    "readingId": "lec-hist-03"
+  },
+  {
+    "id": "liv-hist-007",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Depuis quelle loi de 2001 la France reconnaît-elle la traite et l’esclavage comme un crime contre l’humanité ?",
+    "options_fr": [
+      "La loi Veil",
+      "La loi Évin",
+      "La loi Neuwirth",
+      "La loi Taubira"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Depuis la loi Taubira de 2001, la France reconnaît la traite et l’esclavage comme un crime contre l’humanité.",
+    "explanation_en": "Since the Taubira law of 2001, France has recognised the slave trade and slavery as a crime against humanity.",
+    "readingId": "lec-hist-05"
+  },
+  {
+    "id": "liv-hist-008",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Que permet la loi du 21 mars 1884, adoptée sous la IIIe République ?",
+    "options_fr": [
+      "La liberté de la presse",
+      "La liberté d’association",
+      "La création des syndicats",
+      "La séparation des Églises et de l’État"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "La loi du 21 mars 1884 autorise la création des syndicats ; la presse date de 1881, les associations de 1901 et la séparation des Églises et de l’État de 1905.",
+    "explanation_en": "The law of 21 March 1884 allowed trade unions to be created; press freedom dates from 1881, associations from 1901 and the separation of Churches and State from 1905.",
+    "readingId": "lec-hist-06"
+  },
+  {
+    "id": "liv-hist-009",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Combien de Français sont morts pendant la Première Guerre mondiale (1914-1918) ?",
+    "options_fr": [
+      "10 millions",
+      "1,45 million",
+      "50 millions",
+      "145 000"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "La Grande Guerre a fait 10 millions de morts, dont 1,45 million de Français.",
+    "explanation_en": "The Great War killed 10 million people, including 1.45 million French people.",
+    "readingId": "lec-hist-07"
+  },
+  {
+    "id": "liv-hist-010",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel traité, signé le 28 juin 1919, prévoit la création de la Société des Nations ?",
+    "options_fr": [
+      "Le traité de Versailles",
+      "L’édit de Nantes",
+      "Le traité de Maastricht",
+      "La Charte constitutionnelle"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le traité de Versailles du 28 juin 1919 met fin à la Première Guerre mondiale et prévoit la Société des Nations, qui a inspiré l’ONU.",
+    "explanation_en": "The Treaty of Versailles of 28 June 1919 ended the First World War and provided for the League of Nations, which later inspired the UN.",
+    "readingId": "lec-hist-07"
+  },
+  {
+    "id": "liv-hist-011",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Qui met en place à Vichy, après la défaite de 1940, un régime autoritaire qui collabore avec l’Allemagne nazie ?",
+    "options_fr": [
+      "Georges Clemenceau",
+      "Jean Moulin",
+      "Léon Gambetta",
+      "Le maréchal Pétain"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Après la défaite de 1940, le maréchal Pétain installe à Vichy un régime autoritaire non démocratique qui collabore avec l’Allemagne nazie.",
+    "explanation_en": "After the defeat of 1940, Marshal Pétain set up an authoritarian, undemocratic regime in Vichy that collaborated with Nazi Germany.",
+    "readingId": "lec-hist-08"
+  },
+  {
+    "id": "liv-hist-012",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Comment la Constitution de la Ve République a-t-elle été adoptée le 28 septembre 1958 ?",
+    "options_fr": [
+      "Par un vote du seul Sénat",
+      "Par un décret du président du Conseil",
+      "Par référendum",
+      "Par une décision du Conseil d’État"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "La Constitution est adoptée par référendum le 28 septembre 1958, puis promulguée le 4 octobre 1958.",
+    "explanation_en": "The Constitution was adopted by referendum on 28 September 1958 and promulgated on 4 October 1958.",
+    "readingId": "lec-hist-09"
+  },
+  {
+    "id": "liv-hist-013",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quelles sont les dates de la guerre d’Algérie ?",
+    "options_fr": [
+      "1946-1954",
+      "1954-1962",
+      "1914-1918",
+      "1939-1945"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Deux guerres meurtrières marquent la décolonisation : en Indochine (1946-1954) et en Algérie (1954-1962).",
+    "explanation_en": "Two deadly wars marked decolonisation: in Indochina (1946-1954) and in Algeria (1954-1962).",
+    "readingId": "lec-hist-10"
+  },
+  {
+    "id": "liv-hist-014",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel président a abaissé l’âge de la majorité de 21 à 18 ans en 1974, juste après son élection ?",
+    "options_fr": [
+      "Valéry Giscard d’Estaing",
+      "Georges Pompidou",
+      "François Mitterrand",
+      "Jacques Chirac"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L’une des premières décisions de Valéry Giscard d’Estaing, élu en 1974, a été d’abaisser la majorité de 21 à 18 ans, y compris pour voter.",
+    "explanation_en": "One of Valéry Giscard d’Estaing’s first decisions after his election in 1974 was to lower the age of majority from 21 to 18, including for voting.",
+    "readingId": "lec-hist-11"
+  },
+  {
+    "id": "liv-hist-015",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel est le seul président de la Ve République mort pendant son mandat ?",
+    "options_fr": [
+      "Charles de Gaulle",
+      "François Mitterrand",
+      "Jacques Chirac",
+      "Georges Pompidou"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Georges Pompidou est le seul président de la Ve République décédé en cours de mandat ; dans ce cas, le président du Sénat assure l’intérim.",
+    "explanation_en": "Georges Pompidou is the only President of the Fifth Republic to have died in office; in that case the President of the Senate acts as interim.",
+    "readingId": "lec-hist-12"
+  },
+  {
+    "id": "liv-hist-016",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Combien de présidents se sont succédé sous la Ve République depuis 1959 ?",
+    "options_fr": [
+      "Cinq",
+      "Six",
+      "Huit",
+      "Dix"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Depuis 1959, huit présidents se sont succédé, de Charles de Gaulle à Emmanuel Macron (élu en 2017, réélu en 2022).",
+    "explanation_en": "Since 1959 there have been eight presidents, from Charles de Gaulle to Emmanuel Macron (elected in 2017, re-elected in 2022).",
+    "readingId": "lec-hist-12"
+  },
+  {
+    "id": "liv-hist-017",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel peintre naturalisé, d’origine russe, a décoré le plafond de l’Opéra Garnier à Paris ?",
+    "options_fr": [
+      "Vassily Kandinsky",
+      "Marc Chagall",
+      "Claude Monet",
+      "Paul Cézanne"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Marc Chagall, peintre d’origine russe naturalisé français, a décoré le plafond de l’Opéra Garnier ; Kandinsky, lui, est l’un des fondateurs de l’art abstrait.",
+    "explanation_en": "Marc Chagall, a Russian-born painter who became French, decorated the ceiling of the Opéra Garnier; Kandinsky is known as one of the founders of abstract art.",
+    "readingId": "lec-hist-13"
+  },
+  {
+    "id": "liv-hist-018",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Qui a été la première femme élue à l’Académie française ?",
+    "options_fr": [
+      "Marguerite Yourcenar",
+      "George Sand",
+      "Simone de Beauvoir",
+      "Marguerite Duras"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Marguerite Yourcenar, née à Bruxelles et autrice des « Mémoires d’Hadrien », est la première femme élue à l’Académie française.",
+    "explanation_en": "Marguerite Yourcenar, born in Brussels and author of ‘Memoirs of Hadrian’, was the first woman elected to the Académie française.",
+    "readingId": "lec-hist-13"
+  },
+  {
+    "id": "liv-hist-019",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Combien de coureurs ont pris part au premier Tour de France, en 1903 ?",
+    "options_fr": [
+      "20",
+      "170",
+      "300",
+      "60"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le premier Tour de France, en 1903, réunit 60 coureurs sur 2 300 km ; il est remporté par Maurice Garin, né en Italie. Aujourd’hui, plus de 170 coureurs y participent.",
+    "explanation_en": "The first Tour de France in 1903 had 60 riders over 2,300 km and was won by Italian-born Maurice Garin. Today more than 170 riders take part.",
+    "readingId": "lec-cult-06"
+  },
+  {
+    "id": "liv-hist-020",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Avec combien de pays la France métropolitaine partage-t-elle des frontières terrestres ?",
+    "options_fr": [
+      "5",
+      "6",
+      "8",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "La France métropolitaine a des frontières avec 8 pays : Allemagne, Andorre, Belgique, Espagne, Italie, Luxembourg, Monaco et Suisse.",
+    "explanation_en": "Metropolitan France has land borders with 8 countries: Germany, Andorra, Belgium, Spain, Italy, Luxembourg, Monaco and Switzerland.",
+    "readingId": "lec-geo-01"
+  },
+  {
+    "id": "liv-hist-021",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "En 2024, quel rang la France occupe-t-elle parmi les puissances économiques mondiales ?",
+    "options_fr": [
+      "1re",
+      "7e",
+      "3e",
+      "15e"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "En 2024, la France est la 7e puissance économique mondiale, avec un PIB de 2 830 milliards de dollars.",
+    "explanation_en": "In 2024 France was the world’s 7th largest economy, with a GDP of 2,830 billion dollars.",
+    "readingId": "lec-geo-02"
+  },
+  {
+    "id": "liv-hist-022",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "D’où décollent les fusées européennes Ariane ?",
+    "options_fr": [
+      "De Kourou, en Guyane",
+      "De Toulouse",
+      "De La Réunion",
+      "De Brest"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La France joue un rôle central dans l’accès européen à l’espace : les fusées Ariane décollent du pas de tir de Kourou, en Guyane.",
+    "explanation_en": "France plays a central role in Europe’s access to space: Ariane rockets lift off from the Kourou launch site in French Guiana.",
+    "readingId": "lec-geo-02"
+  },
+  {
+    "id": "liv-hist-023",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quelle est l’altitude du mont Blanc, plus haut sommet de France ?",
+    "options_fr": [
+      "2 600 m",
+      "3 404 m",
+      "5 642 m",
+      "4 810 m"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le mont Blanc, dans les Alpes, culmine à 4 810 m ; c’est le plus haut sommet de France.",
+    "explanation_en": "Mont Blanc, in the Alps, rises to 4,810 m; it is the highest peak in France.",
+    "readingId": "lec-geo-03"
+  },
+  {
+    "id": "liv-hist-024",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel musée parisien, installé dans une ancienne gare, abrite la plus grande collection impressionniste et postimpressionniste au monde ?",
+    "options_fr": [
+      "Le musée du Louvre",
+      "Le Panthéon",
+      "Le musée d’Orsay",
+      "Le Palais des Papes"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Le musée d’Orsay occupe une ancienne gare construite pour l’Exposition universelle de 1900 ; on y voit notamment Monet, Renoir, Cézanne et Van Gogh.",
+    "explanation_en": "The Musée d’Orsay is housed in a former railway station built for the 1900 World Fair; it shows works by Monet, Renoir, Cézanne and Van Gogh, among others.",
+    "readingId": "lec-cult-01"
+  },
+  {
+    "id": "liv-hist-025",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Dans quelle ville se trouve le Palais des Papes, chef-d’œuvre de l’architecture gothique du XIVe siècle ?",
+    "options_fr": [
+      "Reims",
+      "Avignon",
+      "Lyon",
+      "Rouen"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le Palais des Papes se trouve à Avignon, au bord du Rhône ; il est inscrit au patrimoine mondial de l’UNESCO.",
+    "explanation_en": "The Palais des Papes is in Avignon, on the banks of the Rhône; it is a UNESCO World Heritage Site.",
+    "readingId": "lec-cult-03"
+  },
+  {
+    "id": "liv-hist-026",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Selon l’Organisation internationale de la Francophonie, quel est le rang du français parmi les langues les plus parlées au monde ?",
+    "options_fr": [
+      "4e, avec plus de 300 millions de locuteurs",
+      "1re, avec plus d’un milliard de locuteurs",
+      "2e, juste après l’anglais",
+      "10e, avec 50 millions de locuteurs"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Selon l’OIF, le français est la 4e langue la plus parlée au monde, avec plus de 300 millions de personnes sur les cinq continents.",
+    "explanation_en": "According to the OIF, French is the 4th most spoken language in the world, with more than 300 million speakers across five continents.",
+    "readingId": "lec-cult-04"
+  },
+  {
+    "id": "liv-hist-027",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Contre quelle équipe la France a-t-elle gagné la finale de la Coupe du monde de football, le 12 juillet 1998 ?",
+    "options_fr": [
+      "La Croatie",
+      "L’Italie",
+      "L’Allemagne",
+      "Le Brésil"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le 12 juillet 1998, la France bat le Brésil en finale et gagne sa première étoile ; la deuxième vient en 2018, contre la Croatie.",
+    "explanation_en": "On 12 July 1998 France beat Brazil in the final and won its first star; the second came in 2018, against Croatia.",
+    "readingId": "lec-cult-06"
+  },
+  {
+    "id": "liv-hist-028",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel fromage bénéficiant d’une appellation protégée est produit en Corse ?",
+    "options_fr": [
+      "Le camembert",
+      "Le maroilles",
+      "Le brocciu",
+      "Le roquefort"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Certains fromages ont une appellation protégée : le brocciu en Corse, le camembert en Normandie, le maroilles dans le Nord.",
+    "explanation_en": "Some cheeses have a protected designation: brocciu in Corsica, camembert in Normandy and maroilles in the north of France.",
+    "readingId": "lec-cult-07"
+  },
+  {
+    "id": "liv-hist-029",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Depuis quelle année le 14 juillet est-il la fête nationale ?",
+    "options_fr": [
+      "1789",
+      "1880",
+      "1790",
+      "1945"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "La fête nationale a lieu chaque 14 juillet depuis 1880 ; elle rappelle la prise de la Bastille (1789) et la fête de la Fédération (1790).",
+    "explanation_en": "Bastille Day has been the national holiday every 14 July since 1880; it recalls the storming of the Bastille (1789) and the Festival of the Federation (1790).",
+    "readingId": "lec-cult-05"
+  },
+  {
+    "id": "liv-hist-030",
+    "theme": "Histoire, géographie et culture",
+    "type": "situation",
+    "question_fr": "Le soir du 21 juin, votre voisin sort jouer de la guitare dans la rue et des musiciens jouent partout dans le quartier. Que se passe-t-il ?",
+    "options_fr": [
+      "C’est la fête de la musique : tous les musiciens peuvent jouer, notamment dans la rue",
+      "C’est la fête nationale : seuls les orchestres officiels peuvent jouer",
+      "Ce sont les Journées du patrimoine : les monuments organisent des concerts",
+      "C’est une manifestation non autorisée qu’il faut signaler à la police"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La fête de la musique, créée en 1982, a lieu chaque 21 juin : tous les musiciens peuvent s’exprimer, notamment dans la rue.",
+    "explanation_en": "The Fête de la Musique, created in 1982, takes place every 21 June: all musicians can perform, especially in the street.",
+    "readingId": "lec-cult-05"
+  },
+  {
+    "id": "liv-hist-031",
+    "theme": "Histoire, géographie et culture",
+    "type": "situation",
+    "question_fr": "Une collègue vous propose de l’accompagner le 11 novembre à la cérémonie devant le monument aux morts de la commune. À quoi sert cette cérémonie ?",
+    "options_fr": [
+      "Célébrer la prise de la Bastille",
+      "Fêter la fin de la Seconde Guerre mondiale en Europe",
+      "Rappeler l’appel du général de Gaulle à la Résistance",
+      "Commémorer l’armistice de 1918, la victoire et la paix, et rendre hommage à tous les morts pour la France"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le 11 novembre est férié : on y commémore l’armistice du 11 novembre 1918, la victoire et la paix, et on rend hommage à tous les morts pour la France.",
+    "explanation_en": "11 November is a public holiday commemorating the Armistice of 11 November 1918, victory and peace, and honouring all those who died for France.",
+    "readingId": "lec-hist-07"
+  },
+  {
+    "id": "liv-hist-032",
+    "theme": "Histoire, géographie et culture",
+    "type": "situation",
+    "question_fr": "Le 1er mai, un ami vous offre un brin de muguet et vous voyez les syndicats défiler dans la rue. Que célèbre-t-on ce jour-là ?",
+    "options_fr": [
+      "La fête de la musique",
+      "La fin de la Seconde Guerre mondiale",
+      "La fête du Travail, jour férié depuis 1947",
+      "La fête de la Fédération"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Le 1er mai, fête du Travail, est férié depuis 1947 ; il trouve son origine dans les luttes syndicales américaines de 1886 pour la journée de huit heures. On offre du muguet porte-bonheur.",
+    "explanation_en": "1 May, Labour Day, has been a public holiday since 1947; it goes back to the American union campaign of 1886 for the eight-hour day. People give lily of the valley for good luck.",
+    "readingId": "lec-cult-05"
+  },
+  {
+    "id": "liv-hist-033",
+    "theme": "Histoire, géographie et culture",
+    "type": "situation",
+    "question_fr": "Un week-end de septembre, une amie vous propose de visiter des monuments et des bâtiments qui sont habituellement fermés au public. À quel événement vous invite-t-elle ?",
+    "options_fr": [
+      "Le festival d’Avignon",
+      "Les Journées du patrimoine",
+      "La fête de la musique",
+      "Le festival de Cannes"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Chaque année en septembre, les Journées du patrimoine, créées en France en 1984, ouvrent exceptionnellement au public des lieux habituellement fermés.",
+    "explanation_en": "Every September the Heritage Days, created in France in 1984, open places that are normally closed to the public.",
+    "readingId": "lec-cult-01"
+  },
+  {
+    "id": "liv-hist-034",
+    "theme": "Histoire, géographie et culture",
+    "type": "situation",
+    "question_fr": "Le matin du 14 juillet, vous regardez à la télévision le grand défilé militaire. Où se déroule-t-il traditionnellement ?",
+    "options_fr": [
+      "Sur les Champs-Élysées à Paris, en présence du président de la République",
+      "Dans la cour du château de Versailles, en présence du Premier ministre",
+      "Devant la cathédrale de Reims, en présence du maire",
+      "Sur le port de Marseille, en présence des préfets"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le 14 juillet, un défilé militaire est organisé sur les Champs-Élysées en présence du président de la République ; dans tout le pays ont lieu bals, concerts et feux d’artifice.",
+    "explanation_en": "On 14 July a military parade is held on the Champs-Élysées in the presence of the President of the Republic; balls, concerts and fireworks take place all over the country.",
+    "readingId": "lec-cult-05"
+  },
+  {
+    "id": "liv-hist-035",
+    "theme": "Histoire, géographie et culture",
+    "type": "situation",
+    "question_fr": "Le 10 mai, une cérémonie est organisée dans votre ville. Votre voisin vous demande ce qu’on commémore ce jour-là. Que lui répondez-vous ?",
+    "options_fr": [
+      "L’armistice de la Première Guerre mondiale",
+      "La capitulation de l’Allemagne en 1945",
+      "La libération de Paris",
+      "Les mémoires de la traite, de l’esclavage et de leurs abolitions"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Chaque 10 mai a lieu la journée nationale des mémoires de la traite, de l’esclavage et de leurs abolitions ; l’esclavage a été aboli en France en 1848.",
+    "explanation_en": "Every 10 May is the national day of remembrance of the slave trade, slavery and their abolition; slavery was abolished in France in 1848.",
+    "readingId": "lec-hist-05"
+  },
+  {
+    "id": "liv-soc-001",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Où l’achat d’un logement doit-il obligatoirement être signé ?",
+    "options_fr": [
+      "À la préfecture",
+      "Chez un notaire",
+      "Au commissariat",
+      "À la Caisse d’allocations familiales"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "L’achat d’un bien immobilier, ancien ou neuf, doit obligatoirement faire l’objet d’un acte signé chez un notaire.",
+    "explanation_en": "Buying a property, whether old or new, must be done by a deed signed at a notary’s office.",
+    "readingId": "lec-soc-01"
+  },
+  {
+    "id": "liv-soc-002",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quelle part de la population française est locataire de son logement ?",
+    "options_fr": [
+      "40 %",
+      "10 %",
+      "75 %",
+      "90 %"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "En France, 40 % de la population est locataire, et un peu moins de la moitié de ces logements loués sont des logements sociaux.",
+    "explanation_en": "In France 40% of the population rent their home, and just under half of these rented homes are social housing.",
+    "readingId": "lec-soc-01"
+  },
+  {
+    "id": "liv-soc-003",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Que signifie le sigle HLM ?",
+    "options_fr": [
+      "Hébergement de longue maladie",
+      "Habitat libre municipal",
+      "Hôtel à loyer mensuel",
+      "Habitation à loyer modéré"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Les HLM (habitations à loyer modéré) sont des logements sociaux pour les personnes aux revenus modestes ; on dépose la demande sur demande-logement-social.gouv.fr.",
+    "explanation_en": "HLM (habitations à loyer modéré) are social housing for people on modest incomes; applications are made on demande-logement-social.gouv.fr.",
+    "readingId": "lec-soc-02"
+  },
+  {
+    "id": "liv-soc-004",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "En plus d’un permis de conduire valide, que faut-il pour conduire un véhicule à moteur sur la voie publique ?",
+    "options_fr": [
+      "Uniquement une carte d’identité",
+      "Une autorisation écrite du maire",
+      "Une carte grise, une assurance et un contrôle technique à jour",
+      "Une carte Vitale et un justificatif de domicile"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Pour conduire, il faut un permis valide et une carte grise ; le véhicule doit être assuré et son contrôle technique à jour.",
+    "explanation_en": "To drive you need a valid licence and a registration certificate (carte grise); the vehicle must be insured and its roadworthiness test up to date.",
+    "readingId": "lec-soc-03"
+  },
+  {
+    "id": "liv-soc-005",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quelle sanction peut s’appliquer à un excès de vitesse de moins de 20 km/h ?",
+    "options_fr": [
+      "Trois mois de prison",
+      "Une amende de 68 € et le retrait d’un point",
+      "La suspension immédiate du permis pendant 5 ans",
+      "Aucune sanction"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Un dépassement de moins de 20 km/h peut coûter 68 € d’amende et un point de permis ; au-delà de 50 km/h, c’est un délit.",
+    "explanation_en": "Exceeding the speed limit by less than 20 km/h can cost a €68 fine and one point on the licence; more than 50 km/h over is a criminal offence.",
+    "readingId": "lec-soc-03"
+  },
+  {
+    "id": "liv-soc-006",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Que risque une personne qui conduit sans permis ?",
+    "options_fr": [
+      "Jusqu’à un an de prison et 15 000 € d’amende",
+      "Un simple avertissement",
+      "Une amende de 68 €",
+      "Le retrait d’un point seulement"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Conduire sans permis est un délit qui peut être puni d’un an de prison et de 15 000 € d’amende.",
+    "explanation_en": "Driving without a licence is a criminal offence punishable by one year in prison and a €15,000 fine.",
+    "readingId": "lec-soc-03"
+  },
+  {
+    "id": "liv-soc-007",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Qu’est-ce que la responsabilité civile ?",
+    "options_fr": [
+      "Le droit de voter aux élections locales",
+      "L’obligation de déclarer ses revenus chaque année",
+      "Le devoir de porter secours uniquement au travail",
+      "L’obligation de réparer les dommages que l’on cause sans le vouloir à d’autres personnes"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "La responsabilité civile oblige chacun à réparer les dommages causés involontairement à autrui, y compris par ses enfants mineurs, ses animaux ou ses objets.",
+    "explanation_en": "Civil liability obliges everyone to make good any damage they cause to others unintentionally, including damage caused by their minor children, pets or belongings.",
+    "readingId": "lec-soc-04"
+  },
+  {
+    "id": "liv-soc-008",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "De quelle loi viennent les règles qui interdisent de fumer dans les lieux publics ?",
+    "options_fr": [
+      "La loi Veil de 1975",
+      "La loi Taubira de 2001",
+      "La loi Évin de 1991",
+      "La loi du 7 juillet 2023"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Les interdictions de fumer viennent de la loi Évin du 10 janvier 1991, complétée depuis ; ne pas la respecter coûte une amende de 135 €.",
+    "explanation_en": "The smoking bans come from the Évin law of 10 January 1991, extended since then; breaking it means a €135 fine.",
+    "readingId": "lec-soc-05"
+  },
+  {
+    "id": "liv-soc-009",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quelle amende maximale peut être infligée en cas d’ivresse publique ?",
+    "options_fr": [
+      "15 €",
+      "150 €",
+      "1 500 €",
+      "15 000 €"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "L’ivresse publique peut être sanctionnée d’une amende pouvant aller jusqu’à 150 €.",
+    "explanation_en": "Public drunkenness can be punished with a fine of up to €150.",
+    "readingId": "lec-soc-05"
+  },
+  {
+    "id": "liv-soc-010",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Environ quelle quantité de déchets un Français produit-il chaque année ?",
+    "options_fr": [
+      "500 kg",
+      "50 kg",
+      "5 kg",
+      "5 000 kg"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Chaque année, un Français produit environ 500 kg de déchets : les réduire est un enjeu important.",
+    "explanation_en": "Each year a person in France produces around 500 kg of waste; reducing it is an important challenge.",
+    "readingId": "lec-soc-07"
+  },
+  {
+    "id": "liv-soc-011",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Depuis quand les sacs plastiques à usage unique et non recyclables sont-ils interdits en France ?",
+    "options_fr": [
+      "Depuis 1991",
+      "Depuis 2005",
+      "Ils ne sont pas interdits",
+      "Depuis janvier 2017"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Les sacs plastiques à usage unique et non recyclables sont interdits en France depuis janvier 2017.",
+    "explanation_en": "Single-use, non-recyclable plastic bags have been banned in France since January 2017.",
+    "readingId": "lec-soc-07"
+  },
+  {
+    "id": "liv-soc-012",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Pour économiser l’énergie, à quelle température maximale est-il conseillé de régler son chauffage ?",
+    "options_fr": [
+      "22 °C",
+      "24 °C",
+      "19 °C",
+      "26 °C"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Parmi les gestes les plus efficaces : chauffer à 19 °C maximum, régler le chauffe-eau à 55 °C et éteindre les appareils en veille.",
+    "explanation_en": "Among the most effective habits: heat your home to 19°C at most, set the water heater to 55°C and switch off appliances on standby.",
+    "readingId": "lec-soc-07"
+  },
+  {
+    "id": "liv-soc-013",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quel organisme rembourse les frais de santé des assurés ?",
+    "options_fr": [
+      "La mairie",
+      "La Caisse primaire d’assurance maladie (CPAM)",
+      "France Travail",
+      "La préfecture"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Chaque assuré reçoit une carte Vitale, et le remboursement des frais de santé est effectué par la Caisse primaire d’assurance maladie (CPAM).",
+    "explanation_en": "Every insured person receives a carte Vitale, and medical costs are reimbursed by the local health insurance fund (CPAM).",
+    "readingId": "lec-soc-08"
+  },
+  {
+    "id": "liv-soc-014",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quel numéro gratuit appeler pour demander un hébergement d’urgence ?",
+    "options_fr": [
+      "Le 115",
+      "Le 114",
+      "Le 196",
+      "Le 3018"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le 115 est le numéro de l’hébergement d’urgence ; comme les autres numéros d’urgence, il est gratuit et joignable 24 h/24, 7 j/7.",
+    "explanation_en": "115 is the emergency accommodation number; like the other emergency numbers it is free and available 24/7.",
+    "readingId": "lec-soc-09"
+  },
+  {
+    "id": "liv-soc-015",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quel est le numéro d’écoute pour les victimes de violences conjugales ?",
+    "options_fr": [
+      "Le 3114",
+      "Le 197",
+      "Le 116 000",
+      "Le 3919"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le 3919 est dédié aux violences conjugales ; les victimes peuvent aussi porter plainte auprès de la police ou de la gendarmerie.",
+    "explanation_en": "3919 is the number for domestic violence; victims can also report it to the police or gendarmerie.",
+    "readingId": "lec-soc-09"
+  },
+  {
+    "id": "liv-soc-016",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "À partir de combien de salariés une entreprise doit-elle avoir un règlement intérieur ?",
+    "options_fr": [
+      "5 salariés",
+      "10 salariés",
+      "50 salariés",
+      "500 salariés"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Le règlement intérieur est rédigé par l’employeur d’une entreprise d’au moins 50 salariés ; il fixe les règles de santé, de sécurité et de comportement au travail.",
+    "explanation_en": "Internal rules (règlement intérieur) must be drawn up by the employer in a company with at least 50 employees; they set out health, safety and conduct rules.",
+    "readingId": "lec-soc-10"
+  },
+  {
+    "id": "liv-soc-017",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Depuis le 1er juillet 2021, quelle est la durée du congé paternité ?",
+    "options_fr": [
+      "3 jours",
+      "28 jours",
+      "11 jours",
+      "6 mois"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Depuis le 1er juillet 2021, le congé paternité dure 28 jours.",
+    "explanation_en": "Since 1 July 2021, paternity leave has lasted 28 days.",
+    "readingId": "lec-soc-14"
+  },
+  {
+    "id": "liv-soc-018",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "En quelle année la Convention internationale des droits de l’enfant a-t-elle été signée à l’ONU ?",
+    "options_fr": [
+      "1989",
+      "1945",
+      "1958",
+      "2001"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "En 1989, 196 États ont signé à l’ONU la Convention internationale des droits de l’enfant, fondement de l’action de l’UNICEF.",
+    "explanation_en": "In 1989, 196 states signed the UN Convention on the Rights of the Child, the foundation of UNICEF’s work.",
+    "readingId": "lec-soc-15"
+  },
+  {
+    "id": "liv-soc-019",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Combien d’années un élève passe-t-il au collège ?",
+    "options_fr": [
+      "Deux ans",
+      "Trois ans",
+      "Cinq ans",
+      "Quatre ans"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Après l’école élémentaire (de 6 à 11 ans, du CP au CM2), les élèves passent quatre ans au collège, puis trois ans au lycée.",
+    "explanation_en": "After primary school (ages 6 to 11, CP to CM2), pupils spend four years at collège, then three years at lycée.",
+    "readingId": "lec-soc-16"
+  },
+  {
+    "id": "liv-soc-020",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Combien existe-t-il de fonctions publiques en France ?",
+    "options_fr": [
+      "Une seule, la fonction publique d’État",
+      "Deux : nationale et européenne",
+      "Trois : d’État, territoriale et hospitalière",
+      "Cinq, une par grand ministère"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Il existe trois fonctions publiques : d’État, territoriale et hospitalière ; on y entre en général par concours.",
+    "explanation_en": "There are three branches of the civil service: state, local government and hospital; entry is usually by competitive examination.",
+    "readingId": "lec-soc-12"
+  },
+  {
+    "id": "liv-soc-021",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Vous êtes locataire et vous voulez abattre la cloison entre la cuisine et le salon. Que devez-vous faire ?",
+    "options_fr": [
+      "Rien : le locataire peut faire tous les travaux qu’il veut",
+      "Demander d’abord l’accord du propriétaire, car seuls les travaux de décoration sont libres",
+      "Prévenir seulement vos voisins",
+      "Faire les travaux puis informer le propriétaire à votre départ"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le locataire peut faire des travaux décoratifs, comme peindre ; pour les autres travaux, il doit demander la permission au propriétaire (loi du 6 juillet 1989).",
+    "explanation_en": "A tenant may do decorative work such as painting; for any other work they must ask the landlord’s permission (law of 6 July 1989).",
+    "readingId": "lec-soc-01"
+  },
+  {
+    "id": "liv-soc-022",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Vous organisez une fête chez vous un samedi soir. Que devez-vous garder à l’esprit ?",
+    "options_fr": [
+      "La musique trop forte et les fêtes bruyantes peuvent être sanctionnées : il faut préserver la tranquillité des voisins",
+      "Le bruit n’est jamais sanctionné le week-end",
+      "On peut faire autant de bruit qu’on veut chez soi",
+      "Seuls les klaxons sont interdits"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Pour préserver la tranquillité publique, la réglementation prévoit des sanctions en cas de nuisances sonores : musique forte, klaxons inutiles, fêtes, rassemblements.",
+    "explanation_en": "To protect public peace and quiet, the rules provide for penalties for noise nuisance: loud music, needless horn use, parties and gatherings.",
+    "readingId": "lec-soc-06"
+  },
+  {
+    "id": "liv-soc-023",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Après une soirée, un ami veut prendre le volant alors que son taux d’alcool dépasse 0,8 g par litre de sang. Que risque-t-il ?",
+    "options_fr": [
+      "Un simple rappel à l’ordre",
+      "Une amende de 68 € et le retrait d’un point",
+      "Rien, s’il roule lentement",
+      "Jusqu’à 3 ans de prison, 9 000 € d’amende, la saisie du véhicule et l’annulation du permis pendant 5 ans"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Conduire avec plus de 0,8 g d’alcool par litre de sang est un délit : jusqu’à 3 ans de prison, 9 000 € d’amende, saisie du véhicule et annulation du permis pendant 5 ans.",
+    "explanation_en": "Driving with more than 0.8 g of alcohol per litre of blood is a criminal offence: up to 3 years in prison, a €9,000 fine, confiscation of the vehicle and loss of the licence for 5 years.",
+    "readingId": "lec-soc-03"
+  },
+  {
+    "id": "liv-soc-024",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Un après-midi, vous voulez fumer une cigarette sur un banc d’un jardin public ouvert. Est-ce autorisé ?",
+    "options_fr": [
+      "Oui, fumer en plein air est toujours autorisé",
+      "Oui, s’il n’y a pas d’enfants à côté",
+      "Non : depuis le 1er juillet 2025, c’est interdit pendant les heures d’ouverture, sous peine d’une amende de 135 €",
+      "Non, mais seulement le dimanche"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Depuis le 1er juillet 2025, il est interdit de fumer dans les parcs et jardins publics pendant leurs heures d’ouverture ; l’amende est de 135 €.",
+    "explanation_en": "Since 1 July 2025 smoking has been banned in public parks and gardens during opening hours; the fine is €135.",
+    "readingId": "lec-soc-05"
+  },
+  {
+    "id": "liv-soc-025",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Vous fumez en marchant dans une rue ordinaire, loin de toute école, de tout parc et de tout arrêt de bus. Que dit la règle ?",
+    "options_fr": [
+      "C’est interdit dans toutes les rues depuis 2025",
+      "C’est autorisé, mais le mégot doit être jeté dans une poubelle",
+      "C’est autorisé, et on peut jeter son mégot par terre",
+      "Il faut une autorisation de la mairie"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Fumer dans l’espace public reste autorisé, hors lieux interdits (parcs, plages surveillées, abribus, abords des écoles…) ; un mégot est un déchet à jeter à la poubelle, sous peine d’amende.",
+    "explanation_en": "Smoking in public spaces is still allowed outside the banned places (parks, supervised beaches, bus shelters, near schools, etc.); a cigarette butt is litter and must go in a bin, or you risk a fine.",
+    "readingId": "lec-soc-05"
+  },
+  {
+    "id": "liv-soc-026",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Vous devez vous débarrasser d’un vieux canapé et d’un réfrigérateur hors d’usage. Que faites-vous ?",
+    "options_fr": [
+      "Vous les apportez à la déchèterie",
+      "Vous les laissez dans un bois en dehors de la ville",
+      "Vous les déposez sur le trottoir sans prévenir personne",
+      "Vous les mettez dans la poubelle de tri du papier"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les encombrants et l’électroménager vont à la déchèterie ; les dépôts sauvages dans la rue ou la nature sont interdits et punis d’une amende.",
+    "explanation_en": "Bulky items and household appliances go to the local tip (déchèterie); fly-tipping in the street or the countryside is illegal and can be fined.",
+    "readingId": "lec-soc-07"
+  },
+  {
+    "id": "liv-soc-027",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Vous avez des épluchures de légumes et des restes de repas. Que prévoit la règle depuis 2024 ?",
+    "options_fr": [
+      "On peut les jeter dans le bac de recyclage des emballages",
+      "Le tri des déchets alimentaires est seulement conseillé",
+      "Il faut les apporter à la mairie",
+      "Ils doivent être triés séparément pour être compostés : c’est obligatoire"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Depuis 2024, le tri des déchets verts et alimentaires destinés au compostage est obligatoire pour les particuliers et les professionnels.",
+    "explanation_en": "Since 2024, sorting garden and food waste for composting has been compulsory for households and businesses.",
+    "readingId": "lec-soc-07"
+  },
+  {
+    "id": "liv-soc-028",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Chez le médecin, la secrétaire vous dit que le tiers payant est appliqué. Qu’est-ce que cela signifie pour vous ?",
+    "options_fr": [
+      "La consultation est payée par un tiers de vos voisins",
+      "Vous payez trois fois le prix normal",
+      "Vous n’avez pas à avancer la part remboursée par l’Assurance maladie",
+      "Vous n’avez plus besoin de carte Vitale"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Avec le tiers payant, le patient n’avance pas la part des frais remboursée par l’Assurance maladie.",
+    "explanation_en": "With third-party payment (tiers payant), the patient does not pay upfront the part of the cost reimbursed by health insurance.",
+    "readingId": "lec-soc-08"
+  },
+  {
+    "id": "liv-soc-029",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Votre voisine est sourde et doit joindre les secours en urgence. Quel moyen est prévu pour elle ?",
+    "options_fr": [
+      "Appeler le 3919",
+      "Envoyer un SMS au 114",
+      "Écrire un courriel à la mairie",
+      "Envoyer un SMS au 115"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le 114 permet aux personnes sourdes ou malentendantes de contacter les secours par SMS, gratuitement, 24 h/24.",
+    "explanation_en": "114 lets deaf or hard-of-hearing people contact the emergency services by text message, free of charge, 24 hours a day.",
+    "readingId": "lec-soc-09"
+  },
+  {
+    "id": "liv-soc-030",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Vous êtes embauché après un entretien, mais l’employeur vous dit qu’un contrat de travail est inutile. Qu’en est-il ?",
+    "options_fr": [
+      "Le contrat de travail est obligatoire : il indique notamment le salaire, la date de début, la durée du travail et le type de contrat",
+      "Il a raison : un accord oral suffit toujours",
+      "Le contrat n’est obligatoire que dans la fonction publique",
+      "Le contrat n’est obligatoire qu’après un an de travail"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Après une embauche, un contrat de travail doit être signé ; il précise notamment le salaire, les compétences, la date de début, la durée du travail et le type de contrat (CDD, CDI, intérim).",
+    "explanation_en": "After being hired, an employment contract must be signed; it states the salary, required skills, start date, working hours and type of contract (fixed-term, permanent or temporary agency).",
+    "readingId": "lec-soc-11"
+  },
+  {
+    "id": "liv-soc-031",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Une salariée annonce sa grossesse et son employeur envisage de la licencier pour ce motif. Est-ce permis ?",
+    "options_fr": [
+      "Oui, si l’entreprise compte moins de 50 salariés",
+      "Oui, à condition de respecter un préavis d’un mois",
+      "Oui, si elle est en CDD",
+      "Non : pendant la grossesse et le congé maternité, la loi interdit de la licencier pour ce motif"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Pendant la grossesse et le congé maternité, la loi garantit à la salariée de conserver son emploi : l’employeur ne peut pas la licencier pour ce motif.",
+    "explanation_en": "During pregnancy and maternity leave the law protects the employee’s job: the employer cannot dismiss her for this reason.",
+    "readingId": "lec-soc-14"
+  },
+  {
+    "id": "liv-soc-032",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Vous êtes en désaccord avec votre employeur sur le paiement de votre salaire, et aucune solution amiable n’a été trouvée. Quelle juridiction peut juger ce litige ?",
+    "options_fr": [
+      "La cour d’assises",
+      "Le Conseil constitutionnel",
+      "Le conseil de prud’hommes",
+      "Le conseil municipal"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "En cas de litige entre un employeur et son salarié, c’est le conseil de prud’hommes qui est compétent pour juger.",
+    "explanation_en": "In a dispute between an employer and an employee, the employment tribunal (conseil de prud’hommes) has jurisdiction.",
+    "readingId": "lec-soc-10"
+  },
+  {
+    "id": "liv-soc-033",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Deux futurs époux vivent à Lille et les parents de l’un d’eux habitent à Nantes. Où peut avoir lieu leur mariage civil ?",
+    "options_fr": [
+      "Uniquement à la mairie de Paris",
+      "À la mairie de Lille ou à celle de Nantes",
+      "Dans n’importe quelle mairie de France",
+      "Seulement dans un lieu de culte"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le mariage civil est célébré par le maire ou un adjoint dans la commune où vit au moins l’un des futurs époux ou l’un de leurs parents.",
+    "explanation_en": "A civil marriage is performed by the mayor or a deputy mayor in the town where at least one of the couple, or one of their parents, lives.",
+    "readingId": "lec-soc-13"
+  },
+  {
+    "id": "liv-soc-034",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Votre fille de 13 ans veut créer seule un compte sur un réseau social. Que prévoit la loi ?",
+    "options_fr": [
+      "Elle ne peut pas s’inscrire seule avant 15 ans, âge de la majorité numérique",
+      "Elle peut s’inscrire seule dès 10 ans",
+      "Elle doit attendre ses 18 ans, même avec votre accord",
+      "Il n’existe aucune règle d’âge"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La loi du 7 juillet 2023 fixe la majorité numérique à 15 ans : avant cet âge, un enfant ne peut plus s’inscrire seul sur les réseaux sociaux.",
+    "explanation_en": "The law of 7 July 2023 set the ‘digital age of majority’ at 15: below that age a child can no longer sign up to social networks on their own.",
+    "readingId": "lec-soc-17"
+  },
+  {
+    "id": "liv-soc-035",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Vous voulez partir en vacances avec votre enfant de 8 ans une semaine avant la fin des cours. L’école doit-elle accepter cette absence ?",
+    "options_fr": [
+      "Oui, les parents peuvent retirer leur enfant quand ils le souhaitent",
+      "Oui, l’école n’est obligatoire qu’à partir de 11 ans",
+      "Oui, si l’enfant rattrape les cours seul",
+      "Non : seules les absences pour raison de santé ou familiale (mariage, enterrement…) sont acceptées"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "L’instruction est obligatoire de 3 à 16 ans ; seules les absences pour raison de santé ou familiale sont acceptées, et les parents qui ne respectent pas l’obligation risquent une amende, voire la prison.",
+    "explanation_en": "Education is compulsory from 3 to 16; only absences for health or family reasons are accepted, and parents who do not respect the obligation risk a fine or even prison.",
+    "readingId": "lec-soc-16"
+  }
+]

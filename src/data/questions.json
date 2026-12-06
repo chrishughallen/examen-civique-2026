@@ -12,7 +12,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La devise de la République est « Liberté, Égalité, Fraternité », inscrite à l'article 2 de la Constitution de 1958.",
-    "explanation_en": "France's motto is 'Liberté, Égalité, Fraternité', enshrined in Article 2 of the 1958 Constitution."
+    "explanation_en": "France's motto is 'Liberté, Égalité, Fraternité', enshrined in Article 2 of the 1958 Constitution.",
+    "readingId": "lec-val-01"
   },
   {
     "id": "nat-val-002",
@@ -27,7 +28,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Selon l'article 2 de la Constitution de 1958, la langue de la République est le français.",
-    "explanation_en": "Under Article 2 of the 1958 Constitution, French is the official language of the Republic."
+    "explanation_en": "Under Article 2 of the 1958 Constitution, French is the official language of the Republic.",
+    "readingId": "lec-val-04"
   },
   {
     "id": "nat-val-003",
@@ -42,7 +44,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La Marseillaise, composée en 1792 par Rouget de Lisle, est l'hymne national de la France.",
-    "explanation_en": "La Marseillaise, composed in 1792 by Rouget de Lisle, is France's national anthem."
+    "explanation_en": "La Marseillaise, composed in 1792 by Rouget de Lisle, is France's national anthem.",
+    "readingId": "lec-val-04"
   },
   {
     "id": "nat-val-004",
@@ -57,7 +60,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'emblème national est le drapeau tricolore bleu, blanc, rouge (article 2 de la Constitution).",
-    "explanation_en": "The national flag is blue, white, and red starting from the hoist."
+    "explanation_en": "The national flag is blue, white, and red starting from the hoist.",
+    "readingId": "lec-val-05"
   },
   {
     "id": "nat-val-005",
@@ -72,7 +76,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Marianne, coiffée du bonnet phrygien, incarne la République française et ses valeurs ; son buste figure dans toutes les mairies.",
-    "explanation_en": "Marianne, wearing the Phrygian cap, symbolizes the French Republic and appears in every town hall."
+    "explanation_en": "Marianne, wearing the Phrygian cap, symbolizes the French Republic and appears in every town hall.",
+    "readingId": "lec-val-05"
   },
   {
     "id": "nat-val-006",
@@ -87,7 +92,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le coq est un emblème historique et sportif traditionnel de la France.",
-    "explanation_en": "The Gallic rooster (coq gaulois) is a traditional emblem of France."
+    "explanation_en": "The Gallic rooster (coq gaulois) is a traditional emblem of France.",
+    "readingId": "lec-val-05"
   },
   {
     "id": "nat-val-007",
@@ -102,7 +108,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La fête nationale est célébrée le 14 juillet, en mémoire de la prise de la Bastille (1789) et de la Fête de la Fédération (1790).",
-    "explanation_en": "Bastille Day is celebrated on July 14."
+    "explanation_en": "Bastille Day is celebrated on July 14.",
+    "readingId": "lec-val-04"
   },
   {
     "id": "nat-val-008",
@@ -117,7 +124,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'article 1er dispose que la France est une République indivisible, laïque, démocratique et sociale, assurant l'égalité devant la loi de tous les citoyens.",
-    "explanation_en": "Article 1 defines France as an indivisible, secular, democratic, and social Republic."
+    "explanation_en": "Article 1 defines France as an indivisible, secular, democratic, and social Republic.",
+    "readingId": "lec-val-06"
   },
   {
     "id": "nat-val-009",
@@ -132,7 +140,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La loi du 9 décembre 1905 établit la séparation des Églises et de l'État et garantit la liberté de conscience et le libre exercice des cultes.",
-    "explanation_en": "The December 9, 1905 law on the separation of Church and State is the foundational text of French laïcité."
+    "explanation_en": "The December 9, 1905 law on the separation of Church and State is the foundational text of French laïcité.",
+    "readingId": "lec-val-08"
   },
   {
     "id": "nat-val-010",
@@ -147,7 +156,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'État est neutre : il n'a pas de religion officielle et assure l'égalité de tous devant la loi quelle que soit leur croyance ou absence de croyance.",
-    "explanation_en": "State neutrality means the state favors or funds no religion and guarantees freedom of conscience for all."
+    "explanation_en": "State neutrality means the state favors or funds no religion and guarantees freedom of conscience for all.",
+    "readingId": "lec-val-08"
   },
   {
     "id": "nat-val-011",
@@ -162,7 +172,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le 9 décembre commémore l'adoption de la loi du 9 décembre 1905 sur la séparation des Églises et de l'État.",
-    "explanation_en": "December 9 marks the anniversary of the 1905 law separating Church and State."
+    "explanation_en": "December 9 marks the anniversary of the 1905 law separating Church and State.",
+    "readingId": "lec-val-07"
   },
   {
     "id": "nat-val-012",
@@ -177,7 +188,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La liberté de conscience implique le droit de pratiquer une religion, de ne pas en avoir ou d'en changer librement.",
-    "explanation_en": "Freedom of conscience guarantees the right to practice a religion, have none, or change religion freely."
+    "explanation_en": "Freedom of conscience guarantees the right to practice a religion, have none, or change religion freely.",
+    "readingId": "lec-val-07"
   },
   {
     "id": "nat-val-013",
@@ -192,7 +204,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La loi du 15 mars 2004 interdit les signes ou tenues manifestant ostensiblement une appartenance religieuse dans les écoles, collèges et lycées publics, mais autorise les signes discrets.",
-    "explanation_en": "Under the 2004 law, conspicuous religious symbols are barred in public K-12 schools, whereas discreet signs are permitted."
+    "explanation_en": "Under the 2004 law, conspicuous religious symbols are barred in public K-12 schools, whereas discreet signs are permitted.",
+    "readingId": "lec-val-11"
   },
   {
     "id": "nat-val-014",
@@ -207,7 +220,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Les agents publics sont soumis à un devoir strict de neutralité religieuse, politique et philosophique dans l'exercice de leur mission.",
-    "explanation_en": "Public servants must maintain strict religious neutrality while carrying out their duties."
+    "explanation_en": "Public servants must maintain strict religious neutrality while carrying out their duties.",
+    "readingId": "lec-val-10"
   },
   {
     "id": "nat-val-015",
@@ -222,7 +236,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'antisémitisme désigne l'hostilité, la haine ou les discriminations dirigées contre les Juifs ; c'est un délit réprimé par la loi française.",
-    "explanation_en": "Antisemitism is hostility, prejudice, or discrimination against Jewish people and is a criminal offense in France."
+    "explanation_en": "Antisemitism is hostility, prejudice, or discrimination against Jewish people and is a criminal offense in France.",
+    "readingId": "lec-val-02"
   },
   {
     "id": "nat-val-016",
@@ -237,7 +252,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'égalité devant la loi signifie que les mêmes règles s'appliquent à tous, sans privilège ni discrimination.",
-    "explanation_en": "Equality before the law means the same rights, duties, and legal rules apply to everyone without discrimination."
+    "explanation_en": "Equality before the law means the same rights, duties, and legal rules apply to everyone without discrimination.",
+    "readingId": "lec-val-02"
   },
   {
     "id": "nat-val-017",
@@ -252,7 +268,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La fraternité se traduit concrètement par la solidarité nationale (Sécurité sociale, aides sociales, impôt progressif) et l'engagement citoyen.",
-    "explanation_en": "Fraternity expresses solidarity, mutual aid, and social cohesion within the national community."
+    "explanation_en": "Fraternity expresses solidarity, mutual aid, and social cohesion within the national community.",
+    "readingId": "lec-val-03"
   },
   {
     "id": "nat-val-018",
@@ -267,7 +284,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Les femmes et les hommes ont strictement les mêmes droits en France dans la famille, au travail et dans la vie politique.",
-    "explanation_en": "Women and men have equal civil, political, and workplace rights under French law."
+    "explanation_en": "Women and men have equal civil, political, and workplace rights under French law.",
+    "readingId": "lec-val-02"
   },
   {
     "id": "nat-val-019",
@@ -282,7 +300,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'indivisibilité signifie qu'aucune fraction du peuple ni aucun individu ne peut s'attribuer l'exercice de la souveraineté et que l'unité juridique du territoire est garantie.",
-    "explanation_en": "Indivisibility means national sovereignty belongs to the entire French people as one body and uniform law applies nationwide."
+    "explanation_en": "Indivisibility means national sovereignty belongs to the entire French people as one body and uniform law applies nationwide.",
+    "readingId": "lec-val-06"
   },
   {
     "id": "nat-val-020",
@@ -297,7 +316,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le Code pénal et le Code civil répriment l'outrage public commis envers l'hymne national ou le drapeau tricolore.",
-    "explanation_en": "Publicly desecrating or insulting the French flag or national anthem is punishable under French law."
+    "explanation_en": "Publicly desecrating or insulting the French flag or national anthem is punishable under French law.",
+    "readingId": "lec-drt-10"
   },
   {
     "id": "nat-val-021",
@@ -312,7 +332,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "En vertu des principes d'égalité et de neutralité du service public, un usager ne peut pas choisir l'agent qui le reçoit en fonction de son sexe ou de sa religion.",
-    "explanation_en": "Public service users cannot demand a specific clerk based on gender or religion; services operate under equality and neutrality."
+    "explanation_en": "Public service users cannot demand a specific clerk based on gender or religion; services operate under equality and neutrality.",
+    "readingId": "lec-val-10"
   },
   {
     "id": "nat-val-022",
@@ -327,7 +348,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La liberté d'expression est garantie par la loi, mais s'arrête là où commencent l'injure, la diffamation et la provocation à la haine ou à la discrimination.",
-    "explanation_en": "Freedom of expression does not protect hate speech or incitement to discrimination or violence online or offline."
+    "explanation_en": "Freedom of expression does not protect hate speech or incitement to discrimination or violence online or offline.",
+    "readingId": "lec-drt-03"
   },
   {
     "id": "nat-val-023",
@@ -342,7 +364,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La charte de la laïcité dans les services publics rappelle que le fonctionnement du service et l'égalité femmes-hommes s'imposent, tout en garantissant la continuité des soins en cas d'urgence.",
-    "explanation_en": "Public hospitals uphold equality and service continuity; patients cannot discriminate against medical staff."
+    "explanation_en": "Public hospitals uphold equality and service continuity; patients cannot discriminate against medical staff.",
+    "readingId": "lec-val-10"
   },
   {
     "id": "nat-val-024",
@@ -357,7 +380,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Toute discrimination à l'embauche fondée sur le sexe, l'origine, le patronyme, la religion ou le handicap est illégale.",
-    "explanation_en": "Refusing to hire someone based on gender, origin, or surname is illegal discrimination."
+    "explanation_en": "Refusing to hire someone based on gender, origin, or surname is illegal discrimination.",
+    "readingId": "lec-val-02"
   },
   {
     "id": "nat-val-025",
@@ -402,7 +426,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La loi du 1er juillet 1901 consacre la liberté d'association, pilier essentiel de la vie démocratique et associative en France.",
-    "explanation_en": "The 1901 law guarantees freedom of association in France."
+    "explanation_en": "The 1901 law guarantees freedom of association in France.",
+    "readingId": "lec-drt-08"
   },
   {
     "id": "nat-val-028",
@@ -417,7 +442,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Une démocratie repose sur la souveraineté populaire, le pluralisme politique, des élections libres et le respect de l'État de droit.",
-    "explanation_en": "A democracy means power derives from the people through free elections, political pluralism, and the rule of law."
+    "explanation_en": "A democracy means power derives from the people through free elections, political pluralism, and the rule of law.",
+    "readingId": "lec-val-12"
   },
   {
     "id": "nat-val-029",
@@ -432,7 +458,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le caractère social de la République se manifeste par la Sécurité sociale, le droit du travail, les aides sociales et l'accès à l'école et aux soins.",
-    "explanation_en": "France being a 'social' Republic reflects national solidarity, social protection, and access to health, education, and welfare."
+    "explanation_en": "France being a 'social' Republic reflects national solidarity, social protection, and access to health, education, and welfare.",
+    "readingId": "lec-val-12"
   },
   {
     "id": "nat-val-030",
@@ -447,7 +474,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La République rejette toute discrimination fondée sur l'origine, l'ethnie ou la race ; la provocation à la haine raciale est un délit.",
-    "explanation_en": "Racism and xenophobia contradict republican values and are punishable offenses under French law."
+    "explanation_en": "Racism and xenophobia contradict republican values and are punishable offenses under French law.",
+    "readingId": "lec-val-02"
   },
   {
     "id": "nat-val-031",
@@ -462,7 +490,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'égalité femmes-hommes est un principe fondamental dans les administrations et la vie professionnelle.",
-    "explanation_en": "Gender equality applies across public services and workplaces; discrimination based on sex is prohibited."
+    "explanation_en": "Gender equality applies across public services and workplaces; discrimination based on sex is prohibited.",
+    "readingId": "lec-val-02"
   },
   {
     "id": "nat-val-032",
@@ -477,7 +506,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le bonnet phrygien, porté par les affranchis dans l'Antiquité puis adopté par les révolutionnaires de 1789, symbolise la liberté.",
-    "explanation_en": "The Phrygian cap (bonnet phrygien) is a symbol of liberty associated with Marianne."
+    "explanation_en": "The Phrygian cap (bonnet phrygien) is a symbol of liberty associated with Marianne.",
+    "readingId": "lec-val-05"
   },
   {
     "id": "nat-inst-001",
@@ -492,7 +522,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'article 3 de la Constitution dispose que « la souveraineté nationale appartient au peuple qui l'exerce par ses représentants et par la voie du référendum ».",
-    "explanation_en": "Article 3 of the Constitution states that national sovereignty belongs to the French people."
+    "explanation_en": "Article 3 of the Constitution states that national sovereignty belongs to the French people.",
+    "readingId": "lec-val-12"
   },
   {
     "id": "nat-inst-002",
@@ -507,7 +538,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Depuis 1962, le président de la République est élu au suffrage universel direct à deux tours, pour un mandat de 5 ans (quinquennat).",
-    "explanation_en": "The President is elected by direct universal suffrage for a 5-year term."
+    "explanation_en": "The President is elected by direct universal suffrage for a 5-year term.",
+    "readingId": "lec-inst-02"
   },
   {
     "id": "nat-inst-003",
@@ -522,7 +554,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Conformément à l'article 8 de la Constitution, le président de la République nomme le Premier ministre et, sur proposition de celui-ci, les autres membres du gouvernement.",
-    "explanation_en": "Under Article 8 of the Constitution, the President appoints the Prime Minister."
+    "explanation_en": "Under Article 8 of the Constitution, the President appoints the Prime Minister.",
+    "readingId": "lec-inst-02"
   },
   {
     "id": "nat-inst-004",
@@ -552,7 +585,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le Parlement français comprend l'Assemblée nationale (palais Bourbon) et le Sénat (palais du Luxembourg).",
-    "explanation_en": "Parliament consists of the National Assembly and the Senate."
+    "explanation_en": "Parliament consists of the National Assembly and the Senate.",
+    "readingId": "lec-inst-02"
   },
   {
     "id": "nat-inst-006",
@@ -567,7 +601,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'Assemblée nationale compte 577 députés élus au suffrage universel direct pour 5 ans.",
-    "explanation_en": "There are 577 deputies in the National Assembly."
+    "explanation_en": "There are 577 deputies in the National Assembly.",
+    "readingId": "lec-inst-02"
   },
   {
     "id": "nat-inst-007",
@@ -582,7 +617,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le Sénat comprend 348 sénateurs élus au suffrage universel indirect par les grands électeurs pour 6 ans.",
-    "explanation_en": "The Senate has 348 senators elected by indirect universal suffrage for 6-year terms."
+    "explanation_en": "The Senate has 348 senators elected by indirect universal suffrage for 6-year terms.",
+    "readingId": "lec-inst-02"
   },
   {
     "id": "nat-inst-008",
@@ -597,7 +633,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Selon l'article 24 de la Constitution, le Parlement vote la loi, contrôle l'action du gouvernement et évalue les politiques publiques.",
-    "explanation_en": "Parliament debates and passes laws and oversees the government's actions."
+    "explanation_en": "Parliament debates and passes laws and oversees the government's actions.",
+    "readingId": "lec-inst-02"
   },
   {
     "id": "nat-inst-009",
@@ -612,7 +649,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le Conseil constitutionnel veille à la régularité des élections nationales et contrôle la constitutionnalité des lois.",
-    "explanation_en": "The Constitutional Council (Conseil constitutionnel) reviews whether laws comply with the Constitution."
+    "explanation_en": "The Constitutional Council (Conseil constitutionnel) reviews whether laws comply with the Constitution.",
+    "readingId": "lec-inst-03"
   },
   {
     "id": "nat-inst-010",
@@ -627,7 +665,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La séparation des pouvoirs évite la concentration des pouvoirs entre les mêmes mains : le législatif fait la loi, l'exécutif l'applique, le judiciaire juge.",
-    "explanation_en": "Separation of powers divides state functions among the legislative, executive, and judicial branches."
+    "explanation_en": "Separation of powers divides state functions among the legislative, executive, and judicial branches.",
+    "readingId": "lec-inst-01"
   },
   {
     "id": "nat-inst-011",
@@ -642,7 +681,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La majorité électorale est fixée à 18 ans accomplis.",
-    "explanation_en": "Voting age in France is 18."
+    "explanation_en": "Voting age in France is 18.",
+    "readingId": "lec-inst-04"
   },
   {
     "id": "nat-inst-012",
@@ -657,7 +697,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'article 3 de la Constitution garantit que le suffrage est toujours universel, égal et secret.",
-    "explanation_en": "Voting in France is universal, equal, and strictly secret."
+    "explanation_en": "Voting in France is universal, equal, and strictly secret.",
+    "readingId": "lec-inst-05"
   },
   {
     "id": "nat-inst-013",
@@ -672,7 +713,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Les électeurs élisent pour 6 ans les conseillers municipaux, qui élisent ensuite le maire et ses adjoints lors de la première réunion du conseil municipal.",
-    "explanation_en": "Municipal elections elect city councilors, who then elect the mayor."
+    "explanation_en": "Municipal elections elect city councilors, who then elect the mayor.",
+    "readingId": "lec-inst-06"
   },
   {
     "id": "nat-inst-014",
@@ -687,7 +729,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Les collectivités territoriales de droit commun sont les communes, les départements et les régions.",
-    "explanation_en": "France's three primary local government tiers are the commune, department, and region."
+    "explanation_en": "France's three primary local government tiers are the commune, department, and region.",
+    "readingId": "lec-inst-06"
   },
   {
     "id": "nat-inst-015",
@@ -702,7 +745,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Nommé par le président de la République en Conseil des ministres, le préfet représente l'État et veille au respect des lois et à l'ordre public dans le département.",
-    "explanation_en": "The préfet is the state's representative in each department."
+    "explanation_en": "The préfet is the state's representative in each department.",
+    "readingId": "lec-inst-06"
   },
   {
     "id": "nat-inst-016",
@@ -717,7 +761,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Depuis le retrait du Royaume-Uni en 2020, l'Union européenne compte 27 États membres.",
-    "explanation_en": "The European Union has 27 member states."
+    "explanation_en": "The European Union has 27 member states.",
+    "readingId": "lec-inst-08"
   },
   {
     "id": "nat-inst-017",
@@ -732,7 +777,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le traité de Maastricht a été signé en février 1992 (entré en vigueur en 1993), créant l'Union européenne et préparant la monnaie unique.",
-    "explanation_en": "The Maastricht Treaty was signed in 1992."
+    "explanation_en": "The Maastricht Treaty was signed in 1992.",
+    "readingId": "lec-inst-08"
   },
   {
     "id": "nat-inst-018",
@@ -747,7 +793,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La devise de l'Union européenne est « Unie dans la diversité » et son drapeau est bleu orné de douze étoiles d'or en cercle.",
-    "explanation_en": "The EU's motto is 'United in diversity' ('Unie dans la diversité')."
+    "explanation_en": "The EU's motto is 'United in diversity' ('Unie dans la diversité').",
+    "readingId": "lec-inst-09"
   },
   {
     "id": "nat-inst-019",
@@ -762,7 +809,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Les membres du Parlement européen sont élus au suffrage universel direct tous les 5 ans.",
-    "explanation_en": "Members of the European Parliament are elected every 5 years."
+    "explanation_en": "Members of the European Parliament are elected every 5 years.",
+    "readingId": "lec-inst-09"
   },
   {
     "id": "nat-inst-020",
@@ -777,7 +825,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'euro est la monnaie officielle de la France (pièces et billets mis en circulation en janvier 2002).",
-    "explanation_en": "The euro is France's official currency."
+    "explanation_en": "The euro is France's official currency.",
+    "readingId": "lec-inst-09"
   },
   {
     "id": "nat-inst-021",
@@ -792,7 +841,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'inscription sur les listes électorales peut se faire en ligne sur service-public.gouv.fr, mais aussi directement au guichet de la mairie ou par voie postale.",
-    "explanation_en": "Citizens without internet access can register to vote in person at their town hall (mairie) or by mail."
+    "explanation_en": "Citizens without internet access can register to vote in person at their town hall (mairie) or by mail.",
+    "readingId": "lec-inst-04"
   },
   {
     "id": "nat-inst-022",
@@ -822,7 +872,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le pouvoir exécutif est partagé entre le président de la République et le gouvernement, conduit par le Premier ministre.",
-    "explanation_en": "Executive power is exercised by the President of the Republic and the Government led by the Prime Minister."
+    "explanation_en": "Executive power is exercised by the President of the Republic and the Government led by the Prime Minister.",
+    "readingId": "lec-inst-01"
   },
   {
     "id": "nat-inst-024",
@@ -837,7 +888,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Selon l'article 20 de la Constitution, le gouvernement détermine et conduit la politique de la nation.",
-    "explanation_en": "Under Article 20 of the Constitution, the Government determines and conducts national policy."
+    "explanation_en": "Under Article 20 of the Constitution, the Government determines and conducts national policy.",
+    "readingId": "lec-inst-02"
   },
   {
     "id": "nat-inst-025",
@@ -852,7 +904,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Les sénateurs sont élus au suffrage universel indirect par les grands électeurs (conseillers municipaux, départementaux, régionaux et députés) pour 6 ans.",
-    "explanation_en": "Senators are chosen by indirect universal suffrage via an electoral college of local and national officials."
+    "explanation_en": "Senators are chosen by indirect universal suffrage via an electoral college of local and national officials.",
+    "readingId": "lec-inst-02"
   },
   {
     "id": "nat-inst-026",
@@ -867,7 +920,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le suffrage universel direct signifie que chaque électeur vote directement pour le candidat ou la liste de son choix.",
-    "explanation_en": "Direct universal suffrage means eligible citizens vote directly for candidates/lists without an electoral college."
+    "explanation_en": "Direct universal suffrage means eligible citizens vote directly for candidates/lists without an electoral college.",
+    "readingId": "lec-val-12"
   },
   {
     "id": "nat-inst-027",
@@ -882,7 +936,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Les partis politiques se forment et exercent leur activité librement, dans le respect des principes démocratiques et de la Constitution.",
-    "explanation_en": "Political parties help express voter choice freely while respecting national sovereignty and democratic principles."
+    "explanation_en": "Political parties help express voter choice freely while respecting national sovereignty and democratic principles.",
+    "readingId": "lec-inst-01"
   },
   {
     "id": "nat-inst-028",
@@ -912,7 +967,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La France compte 101 départements (96 en France métropolitaine et 5 départements d'outre-mer : Guadeloupe, Martinique, Guyane, La Réunion et Mayotte).",
-    "explanation_en": "France has 101 departments (96 in metropolitan France and 5 overseas)."
+    "explanation_en": "France has 101 departments (96 in metropolitan France and 5 overseas).",
+    "readingId": "lec-inst-06"
   },
   {
     "id": "nat-inst-030",
@@ -927,7 +983,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le maire est élu par le conseil municipal et agit à la fois comme exécutif de la commune et comme agent de l'État (notamment pour l'état civil et les élections).",
-    "explanation_en": "The mayor chairs the municipal council and leads the commune."
+    "explanation_en": "The mayor chairs the municipal council and leads the commune.",
+    "readingId": "lec-inst-06"
   },
   {
     "id": "nat-inst-031",
@@ -942,7 +999,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le traité de Rome de 1957 a été signé par six États fondateurs : Allemagne, Belgique, France, Italie, Luxembourg et Pays-Bas.",
-    "explanation_en": "The 1957 Treaty of Rome founding members were France, West Germany, Italy, Belgium, the Netherlands, and Luxembourg."
+    "explanation_en": "The 1957 Treaty of Rome founding members were France, West Germany, Italy, Belgium, the Netherlands, and Luxembourg.",
+    "readingId": "lec-inst-08"
   },
   {
     "id": "nat-inst-032",
@@ -957,7 +1015,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La Journée de l'Europe a lieu chaque année le 9 mai, en référence à la déclaration Schuman du 9 mai 1950.",
-    "explanation_en": "Europe Day is celebrated on May 9, commemorating the 1950 Schuman Declaration."
+    "explanation_en": "Europe Day is celebrated on May 9, commemorating the 1950 Schuman Declaration.",
+    "readingId": "lec-inst-09"
   },
   {
     "id": "nat-inst-033",
@@ -972,7 +1031,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Dans un État de droit, les membres du gouvernement sont soumis à la loi ; la Cour de justice de la République est compétente pour les crimes et délits accomplis dans l'exercice de leurs fonctions.",
-    "explanation_en": "Ministers are subject to the law and can face prosecution and judgment."
+    "explanation_en": "Ministers are subject to the law and can face prosecution and judgment.",
+    "readingId": "lec-inst-01"
   },
   {
     "id": "nat-inst-034",
@@ -987,7 +1047,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "En vertu du droit européen et de l'article 88-3 de la Constitution, les citoyens de l'UE résidant en France peuvent voter aux élections municipales et européennes.",
-    "explanation_en": "EU citizens residing in France can vote in municipal and European Parliament elections."
+    "explanation_en": "EU citizens residing in France can vote in municipal and European Parliament elections.",
+    "readingId": "lec-inst-04"
   },
   {
     "id": "nat-drt-001",
@@ -1002,7 +1063,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'article 1er de la Déclaration des droits de l'homme et du citoyen du 26 août 1789 proclame que les hommes naissent et demeurent libres et égaux en droits.",
-    "explanation_en": "Article 1 of the 1789 Declaration of the Rights of Man and of the Citizen states that men are born and remain free and equal in rights."
+    "explanation_en": "Article 1 of the 1789 Declaration of the Rights of Man and of the Citizen states that men are born and remain free and equal in rights.",
+    "readingId": "lec-ann-01"
   },
   {
     "id": "nat-drt-002",
@@ -1017,7 +1079,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui ; ses limites ne peuvent être fixées que par la loi.",
-    "explanation_en": "Freedom consists in being able to do anything that does not harm others, within limits set by law."
+    "explanation_en": "Freedom consists in being able to do anything that does not harm others, within limits set by law.",
+    "readingId": "lec-val-01"
   },
   {
     "id": "nat-drt-003",
@@ -1032,7 +1095,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'ordonnance du 21 avril 1944 du Comité français de libération nationale a accordé le droit de vote et d'éligibilité aux femmes.",
-    "explanation_en": "Women gained the right to vote and run for office in France in 1944 (first voting in 1945)."
+    "explanation_en": "Women gained the right to vote and run for office in France in 1944 (first voting in 1945).",
+    "readingId": "lec-inst-04"
   },
   {
     "id": "nat-drt-004",
@@ -1047,7 +1111,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La peine de mort a été abolie par la loi du 9 octobre 1981 (portée par Robert Badinter) et son interdiction est inscrite à l'article 66-1 de la Constitution.",
-    "explanation_en": "Capital punishment was abolished in France in 1981 (championed by Robert Badinter)."
+    "explanation_en": "Capital punishment was abolished in France in 1981 (championed by Robert Badinter).",
+    "readingId": "lec-hist-11"
   },
   {
     "id": "nat-drt-005",
@@ -1062,7 +1127,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Depuis 1974, la majorité civile est fixée à 18 ans en France.",
-    "explanation_en": "The age of legal majority in France is 18."
+    "explanation_en": "The age of legal majority in France is 18.",
+    "readingId": "lec-hist-11"
   },
   {
     "id": "nat-drt-006",
@@ -1092,7 +1158,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'article 9 de la DDHC de 1789 pose le principe fondamental de la présomption d'innocence.",
-    "explanation_en": "The presumption of innocence protects every accused person until proven guilty in court."
+    "explanation_en": "The presumption of innocence protects every accused person until proven guilty in court.",
+    "readingId": "lec-drt-07"
   },
   {
     "id": "nat-drt-008",
@@ -1107,7 +1174,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Déclarer ses revenus et s'acquitter de l'impôt est un devoir civique inscrit dès 1789 (article 13 de la DDHC) pour financer les services publics.",
-    "explanation_en": "Filing an annual tax return and paying taxes is a core civic duty that funds public services."
+    "explanation_en": "Filing an annual tax return and paying taxes is a core civic duty that funds public services.",
+    "readingId": "lec-drt-11"
   },
   {
     "id": "nat-drt-009",
@@ -1137,7 +1205,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Après le recensement citoyen à 16 ans, les jeunes Français participent à la JDC, obligatoire pour passer des examens nationaux ou le permis de conduire.",
-    "explanation_en": "The JDC is a mandatory civic and national defense awareness day for young French citizens after registering at age 16."
+    "explanation_en": "The JDC is a mandatory civic and national defense awareness day for young French citizens after registering at age 16.",
+    "readingId": "lec-drt-12"
   },
   {
     "id": "nat-drt-011",
@@ -1152,7 +1221,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La monogamie est une règle d'ordre public en France ; la bigamie ou polygamie est interdite.",
-    "explanation_en": "Polygamy/bigamy is illegal in France; marriage is strictly monogamous."
+    "explanation_en": "Polygamy/bigamy is illegal in France; marriage is strictly monogamous.",
+    "readingId": "lec-soc-13"
   },
   {
     "id": "nat-drt-012",
@@ -1167,7 +1237,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La loi du 17 mai 2013 a ouvert le mariage civil et l'adoption aux couples de même sexe, consacrant l'égalité des droits.",
-    "explanation_en": "The May 17, 2013 law opened civil marriage and adoption to same-sex couples."
+    "explanation_en": "The May 17, 2013 law opened civil marriage and adoption to same-sex couples.",
+    "readingId": "lec-hist-11"
   },
   {
     "id": "nat-drt-013",
@@ -1182,7 +1253,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La Charte de l'environnement a valeur constitutionnelle et associe le droit à un environnement sain au devoir de participer à sa préservation.",
-    "explanation_en": "The Charter for the Environment has constitutional status, pairing the right to a healthy environment with the duty to protect it."
+    "explanation_en": "The Charter for the Environment has constitutional status, pairing the right to a healthy environment with the duty to protect it.",
+    "readingId": "lec-drt-08"
   },
   {
     "id": "nat-drt-014",
@@ -1212,7 +1284,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Ne pas porter assistance à une personne en péril alors qu'on peut le faire sans risque pour soi ou les tiers est un délit pénal.",
-    "explanation_en": "Failing to assist a person in danger or call emergency services (15, 18, or 112) is a criminal offense in France."
+    "explanation_en": "Failing to assist a person in danger or call emergency services (15, 18, or 112) is a criminal offense in France.",
+    "readingId": "lec-drt-13"
   },
   {
     "id": "nat-drt-016",
@@ -1227,7 +1300,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le stationnement sur un emplacement réservé aux personnes handicapées sans justificatif valide est interdit et passible d'une amende et d'une mise en fourrière.",
-    "explanation_en": "Parking in a disabled space without a valid permit incurs a fine and potential towing."
+    "explanation_en": "Parking in a disabled space without a valid permit incurs a fine and potential towing.",
+    "readingId": "lec-soc-03"
   },
   {
     "id": "nat-drt-017",
@@ -1242,7 +1316,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Les limitations aux libertés doivent être prévues par la loi et justifiées par l'ordre public, la sûreté ou le respect des droits d'autrui.",
-    "explanation_en": "Legal limits on rights exist to protect public order, safety, and the rights of others."
+    "explanation_en": "Legal limits on rights exist to protect public order, safety, and the rights of others.",
+    "readingId": "lec-val-01"
   },
   {
     "id": "nat-drt-018",
@@ -1257,7 +1332,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La sûreté, proclamée dès l'article 2 de la DDHC de 1789 et garantie par l'article 66 de la Constitution, protège contre les arrestations et détentions arbitraires.",
-    "explanation_en": "The right to security (sûreté) and judicial oversight protects individuals against arbitrary arrest or detention."
+    "explanation_en": "The right to security (sûreté) and judicial oversight protects individuals against arbitrary arrest or detention.",
+    "readingId": "lec-drt-07"
   },
   {
     "id": "nat-drt-019",
@@ -1272,7 +1348,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La liberté de manifestation est une liberté publique protégée ; les manifestations sur la voie publique font l'objet d'une déclaration préalable afin d'assurer l'ordre public et la sécurité.",
-    "explanation_en": "Freedom of peaceful assembly/demonstration is protected, generally subject to prior declaration to safeguard public order."
+    "explanation_en": "Freedom of peaceful assembly/demonstration is protected, generally subject to prior declaration to safeguard public order.",
+    "readingId": "lec-drt-08"
   },
   {
     "id": "nat-drt-020",
@@ -1302,7 +1379,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'IVG est encadrée par la loi (depuis la loi Veil de 1975) et la liberté garantie à la femme d'y avoir recours est inscrite à l'article 34 de la Constitution.",
-    "explanation_en": "Voluntary termination of pregnancy (IVG) is legal and protected under French law and Article 34 of the Constitution."
+    "explanation_en": "Voluntary termination of pregnancy (IVG) is legal and protected under French law and Article 34 of the Constitution.",
+    "readingId": "lec-drt-06"
   },
   {
     "id": "nat-drt-022",
@@ -1317,7 +1395,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Tout jeune Français âgé de 16 ans doit effectuer son recensement citoyen (en mairie ou en ligne), étape préalable à la convocation à la Journée Défense et Citoyenneté (JDC).",
-    "explanation_en": "French citizens register for civic census at age 16 ahead of the JDC."
+    "explanation_en": "French citizens register for civic census at age 16 ahead of the JDC.",
+    "readingId": "lec-drt-12"
   },
   {
     "id": "nat-drt-023",
@@ -1332,7 +1411,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'article 17 de la DDHC protège le droit de propriété tout en prévoyant l'expropriation pour utilité publique avec indemnisation juste et préalable.",
-    "explanation_en": "Property rights are protected, with expropriation allowed only for legally established public necessity and fair prior compensation."
+    "explanation_en": "Property rights are protected, with expropriation allowed only for legally established public necessity and fair prior compensation.",
+    "readingId": "lec-ann-02"
   },
   {
     "id": "nat-drt-024",
@@ -1347,7 +1427,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La liberté d'aller et venir est une liberté fondamentale qui s'exerce dans le respect des lois, du Code de la route et des règles de séjour.",
-    "explanation_en": "Freedom of movement allows free travel within the law, traffic regulations, and lawful entry/exit rules."
+    "explanation_en": "Freedom of movement allows free travel within the law, traffic regulations, and lawful entry/exit rules.",
+    "readingId": "lec-drt-04"
   },
   {
     "id": "nat-drt-025",
@@ -1377,7 +1458,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le tapage nocturne est une infraction ; on privilégie d'abord la démarche amiable puis les voies légales (conciliateur, bailleur, police/gendarmerie), jamais la justice expéditive.",
-    "explanation_en": "Nighttime noise disturbances are unlawful; resolve issues peacefully or through legal/police channels rather than self-help."
+    "explanation_en": "Nighttime noise disturbances are unlawful; resolve issues peacefully or through legal/police channels rather than self-help.",
+    "readingId": "lec-soc-06"
   },
   {
     "id": "nat-drt-027",
@@ -1392,7 +1474,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le droit du travail encadre la durée du travail, les repos et la rémunération des heures supplémentaires ; les litiges relèvent notamment du conseil de prud'hommes.",
-    "explanation_en": "Employment rights are protected by the Labor Code, with recourse via employee representatives, labor inspection, or industrial tribunals (prud'hommes)."
+    "explanation_en": "Employment rights are protected by the Labor Code, with recourse via employee representatives, labor inspection, or industrial tribunals (prud'hommes).",
+    "readingId": "lec-soc-10"
   },
   {
     "id": "nat-drt-028",
@@ -1407,7 +1490,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Tout résident ou visiteur en France est soumis aux lois françaises et bénéficie en contrepartie des droits et protections garantis par la loi.",
-    "explanation_en": "Everyone living in or visiting France must obey French laws and is protected by them."
+    "explanation_en": "Everyone living in or visiting France must obey French laws and is protected by them.",
+    "readingId": "lec-drt-01"
   },
   {
     "id": "nat-hist-001",
@@ -1422,7 +1506,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La Révolution française débute en 1789 (réunion des États généraux, prise de la Bastille le 14 juillet, abolition des privilèges le 4 août, DDHC le 26 août).",
-    "explanation_en": "The French Revolution began in 1789."
+    "explanation_en": "The French Revolution began in 1789.",
+    "readingId": "lec-hist-02"
   },
   {
     "id": "nat-hist-002",
@@ -1437,7 +1522,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Après la proclamation de la Première République en septembre 1792, le roi Louis XVI est jugé et exécuté en janvier 1793.",
-    "explanation_en": "King Louis XVI was executed in January 1793 during the French Revolution."
+    "explanation_en": "King Louis XVI was executed in January 1793 during the French Revolution.",
+    "readingId": "lec-hist-02"
   },
   {
     "id": "nat-hist-003",
@@ -1452,7 +1538,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La cathédrale Notre-Dame de Reims était le lieu traditionnel du sacre des rois de France.",
-    "explanation_en": "French kings were traditionally crowned at Reims Cathedral."
+    "explanation_en": "French kings were traditionally crowned at Reims Cathedral.",
+    "readingId": "lec-hist-01"
   },
   {
     "id": "nat-hist-004",
@@ -1467,7 +1554,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Promulgué en 1804, le Code civil a unifié le droit civil sur tout le territoire français et reste la base du droit civil actuel.",
-    "explanation_en": "The Civil Code (Code Napoléon) was promulgated in 1804 and unifies French civil law."
+    "explanation_en": "The Civil Code (Code Napoléon) was promulgated in 1804 and unifies French civil law.",
+    "readingId": "lec-hist-03"
   },
   {
     "id": "nat-hist-005",
@@ -1482,7 +1570,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le décret du 27 avril 1848, porté par Victor Schoelcher sous la IIe République, a définitivement aboli l'esclavage dans les colonies françaises.",
-    "explanation_en": "Slavery was permanently abolished across French colonies in 1848."
+    "explanation_en": "Slavery was permanently abolished across French colonies in 1848.",
+    "readingId": "lec-hist-05"
   },
   {
     "id": "nat-hist-006",
@@ -1497,7 +1586,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Les lois Jules Ferry de 1881 et 1882 ont instauré la gratuité, la laïcité et l'obligation scolaire pour les filles et les garçons.",
-    "explanation_en": "Jules Ferry enacted the 1881–1882 laws establishing free, secular, and compulsory public education."
+    "explanation_en": "Jules Ferry enacted the 1881–1882 laws establishing free, secular, and compulsory public education.",
+    "readingId": "lec-hist-06"
   },
   {
     "id": "nat-hist-007",
@@ -1512,7 +1602,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le 11 novembre commémore l'armistice du 11 novembre 1918 et rend hommage à tous les morts pour la France.",
-    "explanation_en": "November 11 commemorates the 1918 armistice ending World War I."
+    "explanation_en": "November 11 commemorates the 1918 armistice ending World War I.",
+    "readingId": "lec-hist-07"
   },
   {
     "id": "nat-hist-008",
@@ -1527,7 +1618,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le 8 mai 1945 marque la capitulation de l'Allemagne nazie et la fin de la Seconde Guerre mondiale en Europe.",
-    "explanation_en": "May 8 commemorates Victory in Europe Day (May 8, 1945) ending WWII in Europe."
+    "explanation_en": "May 8 commemorates Victory in Europe Day (May 8, 1945) ending WWII in Europe.",
+    "readingId": "lec-hist-08"
   },
   {
     "id": "nat-hist-009",
@@ -1542,7 +1634,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Jean Moulin a créé et présidé le Conseil national de la Résistance (CNR) en 1943 avant d'être arrêté et torturé par la Gestapo ; ses cendres reposent au Panthéon.",
-    "explanation_en": "Jean Moulin unified the French Resistance under Charles de Gaulle in 1943 and is buried in the Panthéon."
+    "explanation_en": "Jean Moulin unified the French Resistance under Charles de Gaulle in 1943 and is buried in the Panthéon.",
+    "readingId": "lec-hist-08"
   },
   {
     "id": "nat-hist-010",
@@ -1557,7 +1650,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le débarquement du 6 juin 1944 (Jour J) a eu lieu sur les plages de Normandie, ouvrant la libération de l'Europe occidentale.",
-    "explanation_en": "The June 6, 1944 D-Day landings took place on the beaches of Normandy."
+    "explanation_en": "The June 6, 1944 D-Day landings took place on the beaches of Normandy.",
+    "readingId": "lec-hist-08"
   },
   {
     "id": "nat-hist-011",
@@ -1572,7 +1666,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Charles de Gaulle a appelé les Français à poursuivre le combat contre l'Allemagne nazie le 18 juin 1940, puis est devenu le premier président de la Ve République en 1958.",
-    "explanation_en": "Charles de Gaulle delivered the June 18, 1940 Resistance appeal and founded the Fifth Republic in 1958."
+    "explanation_en": "Charles de Gaulle delivered the June 18, 1940 Resistance appeal and founded the Fifth Republic in 1958.",
+    "readingId": "lec-hist-08"
   },
   {
     "id": "nat-hist-012",
@@ -1587,7 +1682,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Ministre de la Santé, Simone Veil a fait adopter la loi de janvier 1975 légalisant l'IVG ; elle a également été la première présidente du Parlement européen élu au suffrage universel.",
-    "explanation_en": "Simone Veil championed the 1975 law legalizing abortion (IVG) and later served as the first elected President of the European Parliament."
+    "explanation_en": "Simone Veil championed the 1975 law legalizing abortion (IVG) and later served as the first elected President of the European Parliament.",
+    "readingId": "lec-hist-11"
   },
   {
     "id": "nat-hist-013",
@@ -1602,7 +1698,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La France métropolitaine compte 13 régions (12 régions continentales et la collectivité de Corse), auxquelles s'ajoutent les régions/collectivités d'outre-mer.",
-    "explanation_en": "Metropolitan France consists of 13 regions (including Corsica)."
+    "explanation_en": "Metropolitan France consists of 13 regions (including Corsica).",
+    "readingId": "lec-inst-06"
   },
   {
     "id": "nat-hist-014",
@@ -1617,7 +1714,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La Loire (environ 1 006 km) est le plus long fleuve de France.",
-    "explanation_en": "The Loire is the longest river in France."
+    "explanation_en": "The Loire is the longest river in France.",
+    "readingId": "lec-geo-03"
   },
   {
     "id": "nat-hist-015",
@@ -1632,7 +1730,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le mont Blanc, situé dans le massif des Alpes, culmine à environ 4 806 mètres d'altitude.",
-    "explanation_en": "Mont Blanc in the French Alps is the highest peak in metropolitan France."
+    "explanation_en": "Mont Blanc in the French Alps is the highest peak in metropolitan France.",
+    "readingId": "lec-geo-03"
   },
   {
     "id": "nat-hist-016",
@@ -1662,7 +1761,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le musée du Louvre à Paris abrite La Joconde ainsi que des collections majeures de l'Antiquité au XIXe siècle.",
-    "explanation_en": "The Mona Lisa (La Joconde) is displayed at the Louvre Museum in Paris."
+    "explanation_en": "The Mona Lisa (La Joconde) is displayed at the Louvre Museum in Paris.",
+    "readingId": "lec-cult-01"
   },
   {
     "id": "nat-hist-018",
@@ -1677,7 +1777,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Louis XIV a fait du château de Versailles le siège du pouvoir royal et de la cour à partir de 1682.",
-    "explanation_en": "The Palace of Versailles near Paris symbolizes the absolute monarchy of King Louis XIV."
+    "explanation_en": "The Palace of Versailles near Paris symbolizes the absolute monarchy of King Louis XIV.",
+    "readingId": "lec-hist-01"
   },
   {
     "id": "nat-hist-019",
@@ -1692,7 +1793,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La grotte de Lascaux (Dordogne) et la grotte Chauvet (Ardèche) abritent des chefs-d'œuvre de l'art pariétal préhistorique.",
-    "explanation_en": "The Lascaux Cave in Dordogne is world-famous for its prehistoric cave paintings."
+    "explanation_en": "The Lascaux Cave in Dordogne is world-famous for its prehistoric cave paintings.",
+    "readingId": "lec-geo-04"
   },
   {
     "id": "nat-hist-020",
@@ -1707,7 +1809,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La France compte environ 68 millions d'habitants (métropole et outre-mer).",
-    "explanation_en": "France has a population of roughly 68 million people."
+    "explanation_en": "France has a population of roughly 68 million people.",
+    "readingId": "lec-geo-01"
   },
   {
     "id": "nat-hist-021",
@@ -1722,7 +1825,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Montesquieu est l'un des grands penseurs des Lumières du XVIIIe siècle ayant théorisé la séparation des pouvoirs exécutif, législatif et judiciaire.",
-    "explanation_en": "Montesquieu was an Enlightenment thinker known for analyzing the separation of powers."
+    "explanation_en": "Montesquieu was an Enlightenment thinker known for analyzing the separation of powers.",
+    "readingId": "lec-hist-01"
   },
   {
     "id": "nat-hist-022",
@@ -1737,7 +1841,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Victor Hugo (1802–1885) est l'une des figures majeures de la littérature et de l'engagement républicain en France ; il repose au Panthéon.",
-    "explanation_en": "Victor Hugo wrote Les Misérables and Notre-Dame de Paris and is buried in the Panthéon."
+    "explanation_en": "Victor Hugo wrote Les Misérables and Notre-Dame de Paris and is buried in the Panthéon.",
+    "readingId": "lec-hist-05"
   },
   {
     "id": "nat-hist-023",
@@ -1752,7 +1857,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Molière (Jean-Baptiste Poquelin) a marqué l'histoire du théâtre français au XVIIe siècle avec des pièces comme Le Malade imaginaire ou L'Avare.",
-    "explanation_en": "Molière is an iconic 17th-century French playwright."
+    "explanation_en": "Molière is an iconic 17th-century French playwright.",
+    "readingId": "lec-hist-01"
   },
   {
     "id": "nat-hist-024",
@@ -1767,7 +1873,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Marie Curie a reçu le prix Nobel de physique en 1903 et celui de chimie en 1911 pour ses travaux sur la radioactivité ; elle est la première femme inhumée au Panthéon pour ses mérites propres.",
-    "explanation_en": "Marie Curie won two Nobel Prizes (Physics in 1903 and Chemistry in 1911) and is interred in the Panthéon."
+    "explanation_en": "Marie Curie won two Nobel Prizes (Physics in 1903 and Chemistry in 1911) and is interred in the Panthéon.",
+    "readingId": "lec-hist-13"
   },
   {
     "id": "nat-hist-025",
@@ -1782,7 +1889,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'impressionnisme s'est développé en France à la fin du XIXe siècle, attachant une grande importance à la lumière et aux scènes de la vie moderne.",
-    "explanation_en": "Impressionism emerged in 19th-century France with artists such as Claude Monet and Auguste Renoir."
+    "explanation_en": "Impressionism emerged in 19th-century France with artists such as Claude Monet and Auguste Renoir.",
+    "readingId": "lec-cult-02"
   },
   {
     "id": "nat-hist-026",
@@ -1797,7 +1905,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La France métropolitaine est bordée au nord/nord-ouest par la Manche, à l'ouest par l'océan Atlantique et au sud-est par la mer Méditerranée.",
-    "explanation_en": "Metropolitan France borders the English Channel (La Manche), the Atlantic Ocean, and the Mediterranean Sea."
+    "explanation_en": "Metropolitan France borders the English Channel (La Manche), the Atlantic Ocean, and the Mediterranean Sea.",
+    "readingId": "lec-geo-01"
   },
   {
     "id": "nat-hist-027",
@@ -1812,7 +1921,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Les principaux massifs montagneux de France métropolitaine sont les Alpes, les Pyrénées, le Massif central, les Vosges et le Jura.",
-    "explanation_en": "Major mountain ranges in metropolitan France include the Alps, Pyrenees, Massif Central, Vosges, and Jura."
+    "explanation_en": "Major mountain ranges in metropolitan France include the Alps, Pyrenees, Massif Central, Vosges, and Jura.",
+    "readingId": "lec-geo-03"
   },
   {
     "id": "nat-hist-028",
@@ -1857,7 +1967,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La Guadeloupe et la Martinique sont deux départements et régions d'outre-mer français situés dans les Caraïbes.",
-    "explanation_en": "Guadeloupe and Martinique are French overseas departments located in the Caribbean."
+    "explanation_en": "Guadeloupe and Martinique are French overseas departments located in the Caribbean.",
+    "readingId": "lec-inst-07"
   },
   {
     "id": "nat-hist-031",
@@ -1872,7 +1983,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La Guyane est un département et une région d'outre-mer français situé en Amérique du Sud.",
-    "explanation_en": "French Guiana is located in South America."
+    "explanation_en": "French Guiana is located in South America.",
+    "readingId": "lec-geo-04"
   },
   {
     "id": "nat-hist-032",
@@ -1887,7 +1999,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Paris a été libérée le 25 août 1944 par les forces de la Résistance intérieure et la 2e division blindée du général Leclerc.",
-    "explanation_en": "Paris was liberated in August 1944 during World War II."
+    "explanation_en": "Paris was liberated in August 1944 during World War II.",
+    "readingId": "lec-hist-08"
   },
   {
     "id": "nat-hist-033",
@@ -1902,7 +2015,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le 14 juillet 1789, les Parisiens ont pris la forteresse royale de la Bastille, symbole de l'absolutisme.",
-    "explanation_en": "July 14, 1789 marks the storming of the Bastille during the French Revolution."
+    "explanation_en": "July 14, 1789 marks the storming of the Bastille during the French Revolution.",
+    "readingId": "lec-hist-02"
   },
   {
     "id": "nat-hist-034",
@@ -1917,7 +2031,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Construite par Gustave Eiffel et ses équipes pour l'Exposition universelle de 1889 (centenaire de la Révolution française), la tour Eiffel est l'un des monuments les plus connus de France.",
-    "explanation_en": "The Eiffel Tower was built for the 1889 World's Fair in Paris."
+    "explanation_en": "The Eiffel Tower was built for the 1889 World's Fair in Paris.",
+    "readingId": "lec-cult-03"
   },
   {
     "id": "nat-hist-035",
@@ -1962,7 +2077,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Les pièces et billets en euros sont entrés en circulation le 1er janvier 2002 en France (après l'introduction scripturale de l'euro en 1999).",
-    "explanation_en": "Euro coins and banknotes entered circulation in France on January 1, 2002."
+    "explanation_en": "Euro coins and banknotes entered circulation in France on January 1, 2002.",
+    "readingId": "lec-inst-08"
   },
   {
     "id": "nat-hist-038",
@@ -1992,7 +2108,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La déclaration de naissance est obligatoire et doit être faite à la mairie du lieu de naissance dans les 5 jours suivant l'accouchement.",
-    "explanation_en": "A birth must be registered at the town hall (mairie) of the birthplace within 5 days."
+    "explanation_en": "A birth must be registered at the town hall (mairie) of the birthplace within 5 days.",
+    "readingId": "lec-soc-13"
   },
   {
     "id": "nat-soc-002",
@@ -2007,7 +2124,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "En France, seul le mariage civil célébré en mairie est reconnu par la loi ; un mariage religieux ne peut avoir lieu qu'après le mariage civil.",
-    "explanation_en": "Only a civil marriage performed at a town hall (mairie) has legal force in France, and it must precede any religious ceremony."
+    "explanation_en": "Only a civil marriage performed at a town hall (mairie) has legal force in France, and it must precede any religious ceremony.",
+    "readingId": "lec-soc-13"
   },
   {
     "id": "nat-soc-003",
@@ -2037,7 +2155,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Depuis 2019, l'instruction est obligatoire dès l'âge de 3 ans jusqu'à 16 ans, complétée par une obligation de formation jusqu'à 18 ans.",
-    "explanation_en": "Education/instruction is compulsory in France from age 3 to 16 (with training obligations up to 18)."
+    "explanation_en": "Education/instruction is compulsory in France from age 3 to 16 (with training obligations up to 18).",
+    "readingId": "lec-soc-16"
   },
   {
     "id": "nat-soc-005",
@@ -2052,7 +2171,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La durée légale du travail effectif des salariés à temps complet est fixée à 35 heures par semaine (les heures effectuées au-delà sont des heures supplémentaires).",
-    "explanation_en": "The statutory full-time workweek in France is 35 hours."
+    "explanation_en": "The statutory full-time workweek in France is 35 hours.",
+    "readingId": "lec-soc-10"
   },
   {
     "id": "nat-soc-006",
@@ -2067,7 +2187,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La Sécurité sociale a été instituée par les ordonnances d'octobre 1945 à la Libération pour garantir la solidarité nationale face aux risques sociaux.",
-    "explanation_en": "France's social security system (Sécurité sociale) was established in 1945."
+    "explanation_en": "France's social security system (Sécurité sociale) was established in 1945.",
+    "readingId": "lec-soc-08"
   },
   {
     "id": "nat-soc-007",
@@ -2082,7 +2203,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le 15 permet de joindre le SAMU pour toute urgence médicale ; le 18 est celui des sapeurs-pompiers, le 17 celui de la police/gendarmerie, et le 112 le numéro d'urgence européen.",
-    "explanation_en": "15 connects to emergency medical services (SAMU); 18 is fire/rescue, 17 is police, and 112 is the EU-wide emergency number."
+    "explanation_en": "15 connects to emergency medical services (SAMU); 18 is fire/rescue, 17 is police, and 112 is the EU-wide emergency number.",
+    "readingId": "lec-soc-09"
   },
   {
     "id": "nat-soc-008",
@@ -2097,7 +2219,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le 119 est le numéro national d'accueil et de protection de l'enfance en danger, gratuit et accessible 24h/24.",
-    "explanation_en": "119 is France's 24/7 national helpline for reporting child abuse or children in danger."
+    "explanation_en": "119 is France's 24/7 national helpline for reporting child abuse or children in danger.",
+    "readingId": "lec-soc-09"
   },
   {
     "id": "nat-soc-009",
@@ -2112,7 +2235,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Selon le Code du travail, les questions posées doivent avoir un lien direct et nécessaire avec l'emploi proposé ; toute question discriminatoire est interdite.",
-    "explanation_en": "Employers may only ask questions directly relevant to qualifications and job requirements."
+    "explanation_en": "Employers may only ask questions directly relevant to qualifications and job requirements.",
+    "readingId": "lec-soc-10"
   },
   {
     "id": "nat-soc-010",
@@ -2127,7 +2251,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le locataire peut aménager librement le logement (peinture neutre, cadres) tant qu'il n'effectue pas de gros travaux de transformation sans l'accord écrit du bailleur.",
-    "explanation_en": "Tenants may make minor, reversible decorative adjustments without landlord approval, whereas structural changes require written consent."
+    "explanation_en": "Tenants may make minor, reversible decorative adjustments without landlord approval, whereas structural changes require written consent.",
+    "readingId": "lec-soc-01"
   },
   {
     "id": "nat-soc-011",
@@ -2142,7 +2267,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'abandon de déchets sur la voie publique est puni d'une amende et porte atteinte à la propreté des espaces partagés.",
-    "explanation_en": "Littering on public streets is punishable by a fine."
+    "explanation_en": "Littering on public streets is punishable by a fine.",
+    "readingId": "lec-soc-06"
   },
   {
     "id": "nat-soc-012",
@@ -2157,7 +2283,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Les père et mère (ou les deux parents) exercent en commun l'autorité parentale pour protéger l'enfant dans sa sécurité, sa santé et sa moralité, et assurer son éducation.",
-    "explanation_en": "Both parents share joint parental authority in the best interests of the child."
+    "explanation_en": "Both parents share joint parental authority in the best interests of the child.",
+    "readingId": "lec-soc-15"
   },
   {
     "id": "nat-soc-013",
@@ -2172,7 +2299,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le 17 est le numéro d'urgence de la police et de la gendarmerie nationales ; le 18 est celui des sapeurs-pompiers et le 15 celui du SAMU.",
-    "explanation_en": "17 is the emergency number for police/gendarmerie in France."
+    "explanation_en": "17 is the emergency number for police/gendarmerie in France.",
+    "readingId": "lec-soc-09"
   },
   {
     "id": "nat-soc-014",
@@ -2187,7 +2315,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le 18 permet d'alerter les sapeurs-pompiers pour les situations de péril, accidents, incendies ou détresse.",
-    "explanation_en": "18 is the emergency number for firefighters/rescue services (sapeurs-pompiers)."
+    "explanation_en": "18 is the emergency number for firefighters/rescue services (sapeurs-pompiers).",
+    "readingId": "lec-soc-09"
   },
   {
     "id": "nat-soc-015",
@@ -2217,7 +2346,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La carte Vitale contient les informations nécessaires au remboursement rapide des soins par l'Assurance maladie.",
-    "explanation_en": "The Carte Vitale verifies health insurance coverage and speeds up medical reimbursements."
+    "explanation_en": "The Carte Vitale verifies health insurance coverage and speeds up medical reimbursements.",
+    "readingId": "lec-soc-08"
   },
   {
     "id": "nat-soc-017",
@@ -2232,7 +2362,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le locataire a l'obligation légale de s'assurer contre les risques locatifs (dégâts des eaux, incendie, explosion) et d'en justifier chaque année au bailleur.",
-    "explanation_en": "Tenants in France are legally required to carry housing/rental liability insurance (assurance habitation)."
+    "explanation_en": "Tenants in France are legally required to carry housing/rental liability insurance (assurance habitation).",
+    "readingId": "lec-soc-04"
   },
   {
     "id": "nat-soc-018",
@@ -2247,7 +2378,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Trier ses déchets (emballages, verre, biodéchets selon les consignes locales) contribue à la protection de l'environnement et à l'économie circulaire.",
-    "explanation_en": "Sorting waste and reducing trash supports recycling, resource conservation, and environmental protection."
+    "explanation_en": "Sorting waste and reducing trash supports recycling, resource conservation, and environmental protection.",
+    "readingId": "lec-soc-07"
   },
   {
     "id": "nat-soc-019",
@@ -2262,7 +2394,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "L'enseignement public est gratuit et laïque ; l'instruction est obligatoire dès 3 ans pour tout enfant résidant en France, quelle que soit sa nationalité.",
-    "explanation_en": "Public schooling in France is free and secular, with compulsory instruction starting at age 3 for children residing in France."
+    "explanation_en": "Public schooling in France is free and secular, with compulsory instruction starting at age 3 for children residing in France.",
+    "readingId": "lec-soc-16"
   },
   {
     "id": "nat-soc-020",
@@ -2307,7 +2440,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Voyager sans titre de transport valide expose à une amende, et le respect des autres usagers (places réservées, sécurité) est essentiel à la vie collective.",
-    "explanation_en": "Passengers must hold/validate a valid ticket and follow safety and courtesy rules, including priority seating."
+    "explanation_en": "Passengers must hold/validate a valid ticket and follow safety and courtesy rules, including priority seating.",
+    "readingId": "lec-soc-04"
   },
   {
     "id": "nat-soc-023",
@@ -2382,7 +2516,8 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "Le 112 est le numéro d'urgence unique européen, gratuit depuis n'importe quel téléphone fixe ou mobile.",
-    "explanation_en": "112 is the free single emergency number across the European Union."
+    "explanation_en": "112 is the free single emergency number across the European Union.",
+    "readingId": "lec-soc-09"
   },
   {
     "id": "nat-soc-028",
@@ -2397,6 +2532,7 @@
     ],
     "correctIndex": 0,
     "explanation_fr": "La protection sociale repose sur la solidarité collective pour couvrir les principaux risques de l'existence.",
-    "explanation_en": "Social protection provides collective security against major life risks such as illness, disability, retirement, and family needs."
+    "explanation_en": "Social protection provides collective security against major life risks such as illness, disability, retirement, and family needs.",
+    "readingId": "lec-soc-08"
   }
 ]

@@ -1,0 +1,708 @@
+[
+  {
+    "id": "int-001",
+    "theme": "Motivation et intégration",
+    "question": "Pourquoi souhaitez-vous devenir français(e) ?",
+    "question_en": "Why do you want to become French?",
+    "tips": [
+      "Être sincère et personnel, éviter les réponses apprises par cœur",
+      "Montrer un attachement réel à la France, pas seulement pratique",
+      "Citer des exemples concrets : travail, famille, amis, engagement",
+      "Relier son projet aux valeurs : liberté, égalité, fraternité",
+      "Évoquer l’envie de participer pleinement, notamment en votant"
+    ],
+    "sample": "J’habite en France depuis [nombre] ans et c’est ici que j’ai construit ma vie, avec [mon travail / ma famille]. Je me sens déjà chez moi à [votre ville], et je partage les valeurs de la République, surtout [la liberté / l’égalité]. Devenir français(e), pour moi, c’est m’engager pleinement, avec les mêmes droits et les mêmes devoirs que les autres citoyens.",
+    "readingIds": []
+  },
+  {
+    "id": "int-002",
+    "theme": "Motivation et intégration",
+    "question": "Que représente pour vous la nationalité française ?",
+    "question_en": "What does French nationality mean to you?",
+    "tips": [
+      "Appartenir à une communauté nationale fondée sur des valeurs communes",
+      "Des droits nouveaux : voter, se porter candidat, accéder à tout emploi public",
+      "Des devoirs particuliers : défense nationale, jury d’assises",
+      "Respecter et faire vivre les principes de la République au quotidien"
+    ],
+    "sample": "Pour moi, la nationalité française, ce n’est pas seulement un passeport. C’est appartenir à une communauté qui partage la devise « Liberté, Égalité, Fraternité ». Cela me donnera le droit de voter, mais aussi des devoirs, comme participer à la défense du pays ou à un jury d’assises si on m’appelle.",
+    "readingIds": [
+      "lec-ann-03",
+      "lec-drt-01"
+    ]
+  },
+  {
+    "id": "int-003",
+    "theme": "Motivation et intégration",
+    "question": "Comment participez-vous à la vie de votre commune ou de votre quartier ?",
+    "question_en": "How do you take part in the life of your town or neighbourhood?",
+    "tips": [
+      "Donner des exemples réels et précis, même modestes",
+      "Associations (loi de 1901), bénévolat, club sportif ou culturel",
+      "Vie scolaire : réunions, élections de parents d’élèves",
+      "Fêtes locales, collectes, entraide entre voisins",
+      "Relier cet engagement à la fraternité et à la solidarité"
+    ],
+    "sample": "À [votre ville], je participe à [une association / un club / l’association de parents d’élèves]. Par exemple, je [décrire une action concrète]. J’aime aussi aider mes voisins quand ils en ont besoin. Pour moi, c’est une façon concrète de vivre la fraternité.",
+    "readingIds": [
+      "lec-drt-08",
+      "lec-drt-13",
+      "lec-val-03"
+    ]
+  },
+  {
+    "id": "int-004",
+    "theme": "Motivation et intégration",
+    "question": "Quelles langues parlez-vous, et comment avez-vous appris le français ?",
+    "question_en": "Which languages do you speak, and how did you learn French?",
+    "tips": [
+      "Le français est la langue officielle de la République",
+      "Niveau attendu : B2 à l’oral et à l’écrit",
+      "Expliquer son parcours : cours, travail, lectures, médias",
+      "Dire comment on pratique le français au quotidien",
+      "Parler d’autres langues est une richesse, pas un obstacle"
+    ],
+    "sample": "Ma langue maternelle est [votre langue], et je parle aussi [autre langue]. J’ai appris le français [en suivant des cours / au travail / avec mes amis], et aujourd’hui je l’utilise tous les jours, [au travail / avec mes voisins / avec l’école de mes enfants]. Je continue à progresser en lisant la presse et en regardant des films français.",
+    "readingIds": [
+      "lec-cult-04"
+    ]
+  },
+  {
+    "id": "int-005",
+    "theme": "Motivation et intégration",
+    "question": "Pouvez-vous me décrire votre vie quotidienne en France ?",
+    "question_en": "Can you describe your daily life in France?",
+    "tips": [
+      "Parler du travail ou des études, de la famille, des loisirs",
+      "Montrer son insertion : collègues, voisins, amis, démarches",
+      "Rester concret et naturel, sans réciter",
+      "Mettre en avant l’autonomie en français dans la vie courante"
+    ],
+    "sample": "En semaine, je travaille comme [votre métier] à [votre ville]. Le soir, je [m’occupe de mes enfants / fais du sport / vois des amis]. Le week-end, j’aime [activité], et je m’occupe moi-même de mes démarches, par exemple avec la mairie ou la Sécurité sociale.",
+    "readingIds": []
+  },
+  {
+    "id": "int-006",
+    "theme": "Motivation et intégration",
+    "question": "Depuis quand vivez-vous en France, et qu’est-ce qui vous a le plus marqué(e) en arrivant ?",
+    "question_en": "How long have you lived in France, and what struck you most when you arrived?",
+    "tips": [
+      "Être honnête sur les difficultés comme sur les découvertes",
+      "Citer un exemple concret : services publics, école, liberté, culture",
+      "Montrer ce que l’on a appris et comment on s’est adapté(e)",
+      "Terminer sur ce que l’on apprécie aujourd’hui"
+    ],
+    "sample": "Je suis arrivé(e) en France en [année]. Au début, ce qui m’a marqué(e), c’est [par exemple : la liberté de s’exprimer / la gratuité de l’école / la place de la culture]. Il m’a fallu du temps pour [une difficulté], mais aujourd’hui je me sens bien intégré(e) à [votre ville].",
+    "readingIds": []
+  },
+  {
+    "id": "int-007",
+    "theme": "Motivation et intégration",
+    "question": "Comment vous tenez-vous informé(e) de l’actualité en France ?",
+    "question_en": "How do you keep up with the news in France?",
+    "tips": [
+      "Citer ses sources réelles : presse, radio, télévision, sites officiels",
+      "La presse est libre en France (DDHC, article 11)",
+      "Comparer les sources et se méfier des fausses informations",
+      "Mentionner un sujet d’actualité que l’on suit"
+    ],
+    "sample": "Je m’informe surtout avec [un journal / une radio / une chaîne d’information]. J’essaie de comparer plusieurs sources, parce qu’en France la presse est libre et les opinions sont variées. En ce moment, je suis particulièrement [un sujet d’actualité].",
+    "readingIds": [
+      "lec-drt-03"
+    ]
+  },
+  {
+    "id": "int-008",
+    "theme": "Motivation et intégration",
+    "question": "Selon vous, qu’est-ce que vous pouvez apporter à la société française ?",
+    "question_en": "In your view, what can you bring to French society?",
+    "tips": [
+      "Compétences professionnelles, travail, création d’activité",
+      "Engagement : bénévolat, associations, entraide",
+      "Contribution aux charges publiques par les impôts",
+      "La diversité des parcours est une richesse pour la Nation"
+    ],
+    "sample": "Je pense pouvoir apporter [mes compétences de … / mon expérience de …]. Je travaille, je paie mes impôts et je m’engage [dans une association / auprès de mes voisins]. Beaucoup de Français venus d’ailleurs ont contribué au rayonnement du pays, et j’aimerais, à mon niveau, faire de même.",
+    "readingIds": [
+      "lec-hist-13",
+      "lec-drt-11"
+    ]
+  },
+  {
+    "id": "int-009",
+    "theme": "Principes et valeurs de la République",
+    "question": "Quelle est la devise de la République, et que signifie-t-elle pour vous ?",
+    "question_en": "What is the motto of the Republic, and what does it mean to you?",
+    "tips": [
+      "« Liberté, Égalité, Fraternité », inscrite sur les bâtiments publics",
+      "Liberté : faire tout ce qui ne nuit pas à autrui (DDHC, art. 4)",
+      "Égalité : mêmes droits, quels que soient sexe, origine, religion",
+      "Fraternité : solidarité, voir en l’autre un semblable",
+      "Donner un exemple personnel pour l’une des trois valeurs"
+    ],
+    "sample": "La devise est « Liberté, Égalité, Fraternité ». La liberté, c’est pouvoir faire tout ce qui ne nuit pas aux autres ; l’égalité, c’est avoir les mêmes droits quelle que soit son origine ou sa religion ; et la fraternité, c’est la solidarité entre tous. Pour moi, [une des valeurs] est particulièrement importante parce que [raison personnelle].",
+    "readingIds": [
+      "lec-val-01",
+      "lec-val-02",
+      "lec-val-03"
+    ]
+  },
+  {
+    "id": "int-010",
+    "theme": "Principes et valeurs de la République",
+    "question": "Qu’est-ce que la laïcité, selon vous ?",
+    "question_en": "What is laïcité (secularism), in your view?",
+    "tips": [
+      "Séparation des Églises et de l’État (loi du 9 décembre 1905)",
+      "Liberté de conscience : croire, ne pas croire, changer de religion",
+      "Neutralité de l’État, qui ne finance aucun culte",
+      "Même loi pour tous, quelles que soient les convictions",
+      "Liberté de culte dans le respect de l’ordre public"
+    ],
+    "sample": "La laïcité, c’est la séparation entre l’État et les religions, depuis la loi de 1905. Elle garantit à chacun la liberté de croire, de ne pas croire ou de changer de religion. L’État reste neutre et traite tout le monde de la même façon, et la loi de la République s’applique à tous, quelles que soient leurs convictions.",
+    "readingIds": [
+      "lec-val-07",
+      "lec-val-08"
+    ]
+  },
+  {
+    "id": "int-011",
+    "theme": "Principes et valeurs de la République",
+    "question": "Que feriez-vous si votre enfant majeur voulait épouser une personne d’une autre religion, ou sans religion ?",
+    "question_en": "What would you do if your adult child wanted to marry someone of another religion, or with no religion?",
+    "tips": [
+      "Respecter sa liberté de choix et sa liberté de conscience",
+      "La liberté de choix couvre sa vie, ses relations, ses projets",
+      "Seul le mariage civil en mairie est reconnu par la loi",
+      "On peut donner son avis, jamais imposer ni faire pression"
+    ],
+    "sample": "C’est sa vie et son choix, donc je le respecterais. Je pourrais donner mon avis, mais jamais l’obliger à quoi que ce soit, car en France chacun est libre de choisir son conjoint et sa religion. Ce qui compte pour moi, c’est qu’il ou elle soit heureux(se) et que ce soit vraiment son choix.",
+    "readingIds": [
+      "lec-drt-02",
+      "lec-soc-13"
+    ]
+  },
+  {
+    "id": "int-012",
+    "theme": "Principes et valeurs de la République",
+    "question": "Comment l’égalité entre les femmes et les hommes se traduit-elle dans votre vie de tous les jours ?",
+    "question_en": "How does equality between women and men show in your everyday life?",
+    "tips": [
+      "Inscrite dans le préambule de la Constitution depuis 1946",
+      "S’applique partout : travail, santé, éducation, vie familiale",
+      "Chaque conjoint peut exercer une profession et disposer de ses revenus",
+      "Autorité parentale exercée en commun par les deux parents",
+      "Donner un exemple concret : tâches partagées, décisions communes"
+    ],
+    "sample": "Pour moi, l’égalité entre les femmes et les hommes est une évidence. À la maison, [nous partageons les tâches et les décisions], et chacun est libre de travailler et de gérer son argent. Au travail, je trouve normal qu’une femme puisse occuper n’importe quel poste, y compris être ma responsable.",
+    "readingIds": [
+      "lec-val-02",
+      "lec-ann-03"
+    ]
+  },
+  {
+    "id": "int-013",
+    "theme": "Principes et valeurs de la République",
+    "question": "Que feriez-vous si vous étiez témoin d’une discrimination, par exemple pour un logement ou un emploi ?",
+    "question_en": "What would you do if you witnessed discrimination, for example over housing or a job?",
+    "tips": [
+      "Discriminer : traiter différemment pour l’origine, le sexe, la religion…",
+      "Les discriminations sont punies par la loi",
+      "Soutenir la victime et témoigner",
+      "Saisir le Défenseur des droits ou porter plainte",
+      "Embauche et promotion doivent reposer sur des raisons professionnelles"
+    ],
+    "sample": "Je ne resterais pas sans réagir. Je soutiendrais la personne et je lui conseillerais de saisir le Défenseur des droits ou de porter plainte, car la discrimination est punie par la loi en France. Si on me le demandait, je serais prêt(e) à témoigner.",
+    "readingIds": [
+      "lec-val-02",
+      "lec-drt-07",
+      "lec-soc-10"
+    ]
+  },
+  {
+    "id": "int-014",
+    "theme": "Principes et valeurs de la République",
+    "question": "À la mairie, l’agent au guichet peut-il porter un signe religieux ? Et vous, en tant qu’usager ?",
+    "question_en": "At the town hall, may the official at the counter wear a religious symbol? And you, as a member of the public?",
+    "tips": [
+      "Les agents publics doivent rester neutres pendant leur travail",
+      "Aucun emblème religieux ou politique dans les bureaux publics",
+      "Les usagers peuvent porter un signe religieux",
+      "À condition de respecter les règles de fonctionnement du service",
+      "On ne peut pas exiger d’adapter le service à sa religion"
+    ],
+    "sample": "Non, l’agent ne peut pas, parce que les agents des services publics doivent être neutres pour traiter tout le monde de la même façon. Moi, en tant qu’usager, je peux porter un signe religieux, à condition de respecter les règles du service. En revanche, je ne peux pas demander que le service s’adapte à ma religion.",
+    "readingIds": [
+      "lec-val-10",
+      "lec-val-08"
+    ]
+  },
+  {
+    "id": "int-015",
+    "theme": "Principes et valeurs de la République",
+    "question": "Votre enfant peut-il porter un signe religieux à l’école publique ? Et s’il refusait un cours pour des raisons religieuses ?",
+    "question_en": "May your child wear a religious symbol at a state school? And what if they refused a lesson for religious reasons?",
+    "tips": [
+      "Loi du 15 mars 2004 : signes ostensibles interdits à l’école publique",
+      "Les signes discrets restent autorisés",
+      "On ne peut refuser aucun enseignement du programme pour sa religion",
+      "La laïcité protège la liberté de conscience des élèves",
+      "Charte de la laïcité à l’École : élèves, personnels et parents"
+    ],
+    "sample": "À l’école publique, mon enfant ne peut pas porter de signe religieux ostensible, depuis la loi de 2004 ; un signe discret est autorisé. S’il refusait un cours, je lui expliquerais que ce n’est pas possible : tous les enseignements sont obligatoires. La laïcité à l’école le protège et lui permet de se forger ses propres opinions.",
+    "readingIds": [
+      "lec-val-11",
+      "lec-soc-16"
+    ]
+  },
+  {
+    "id": "int-016",
+    "theme": "Principes et valeurs de la République",
+    "question": "Que signifie pour vous la fraternité, et comment la vivez-vous ?",
+    "question_en": "What does fraternity mean to you, and how do you live it?",
+    "tips": [
+      "Voir en l’autre un semblable, malgré les différences",
+      "Fraternité civique, pas fondée sur l’origine ou la religion",
+      "Solidarité collective : Sécurité sociale, impôts, retraites",
+      "Engagement : associations, collectes, entraide entre voisins",
+      "Elle contribue à réduire les inégalités"
+    ],
+    "sample": "La fraternité, c’est voir en l’autre un semblable, même s’il est différent de moi. Elle passe par la solidarité, par exemple la Sécurité sociale ou les impôts qui financent les services publics. Dans ma vie, je la vis quand [exemple : j’aide un voisin âgé / je participe à une collecte].",
+    "readingIds": [
+      "lec-val-03",
+      "lec-drt-13"
+    ]
+  },
+  {
+    "id": "int-017",
+    "theme": "Principes et valeurs de la République",
+    "question": "Pouvez-vous me citer les symboles de la République ?",
+    "question_en": "Can you name the symbols of the Republic?",
+    "tips": [
+      "Drapeau tricolore bleu, blanc, rouge, né pendant la Révolution",
+      "La Marseillaise, écrite par Rouget de Lisle en 1792",
+      "Marianne, avec le bonnet phrygien, présente dans les mairies",
+      "La devise, la fête nationale du 14 juillet, la langue française",
+      "Le coq, symbole reconnu mais sans statut officiel"
+    ],
+    "sample": "Il y a d’abord le drapeau bleu, blanc, rouge et l’hymne national, La Marseillaise, écrite par Rouget de Lisle en 1792. Il y a aussi Marianne, avec son bonnet phrygien, qu’on voit dans toutes les mairies, ainsi que la devise et la fête nationale du 14 juillet. Le coq est aussi un symbole connu, même s’il n’a pas de statut officiel.",
+    "readingIds": [
+      "lec-val-04",
+      "lec-val-05"
+    ]
+  },
+  {
+    "id": "int-018",
+    "theme": "Principes et valeurs de la République",
+    "question": "Que feriez-vous si un journal publiait une caricature de votre religion ?",
+    "question_en": "What would you do if a newspaper published a cartoon mocking your religion?",
+    "tips": [
+      "Le blasphème n’est pas un délit en France",
+      "Chacun peut critiquer ou caricaturer une religion",
+      "Les limites visent les personnes : injure, diffamation, haine",
+      "Réagir par le dialogue ou le débat, jamais par la violence",
+      "Si l’on vise des personnes, on peut saisir la justice"
+    ],
+    "sample": "Même si cela pouvait me choquer, je l’accepterais, car en France le blasphème n’est pas un délit et la liberté d’expression permet de critiquer les religions. Je pourrais exprimer mon désaccord par le dialogue, mais jamais par la menace ou la violence. Si des personnes étaient insultées ou visées par la haine, ce serait différent, et là on peut saisir la justice.",
+    "readingIds": [
+      "lec-val-09",
+      "lec-drt-03"
+    ]
+  },
+  {
+    "id": "int-019",
+    "theme": "Principes et valeurs de la République",
+    "question": "Que feriez-vous si votre employeur refusait de vous accorder un jour d’absence pour une fête religieuse ?",
+    "question_en": "What would you do if your employer refused to give you a day off for a religious festival?",
+    "tips": [
+      "On peut demander une autorisation d’absence",
+      "L’employeur peut refuser si ce n’est pas discriminatoire",
+      "Motifs possibles : nécessités de service, règlement intérieur",
+      "Chercher un arrangement : congé posé à l’avance, échange",
+      "Les agents publics ne pratiquent pas leur religion au travail"
+    ],
+    "sample": "Je respecterais sa décision, car l’employeur peut refuser une absence s’il a de bonnes raisons, par exemple l’organisation du service, et si ce refus n’est pas discriminatoire. J’essaierais plutôt de trouver une solution avec lui, en posant un jour de congé à l’avance. Le travail et la vie collective passent avant mes préférences personnelles.",
+    "readingIds": [
+      "lec-val-11"
+    ]
+  },
+  {
+    "id": "int-020",
+    "theme": "Principes et valeurs de la République",
+    "question": "L’article 1er de la Constitution dit que la France est une République « indivisible, laïque, démocratique et sociale ». Que signifient ces mots ?",
+    "question_en": "Article 1 of the Constitution says France is an ’indivisible, secular, democratic and social’ Republic. What do these words mean?",
+    "tips": [
+      "Indivisible : mêmes lois partout, en métropole comme en outre-mer",
+      "Laïque : neutralité de l’État, liberté de conscience",
+      "Démocratique : la souveraineté appartient au peuple",
+      "Sociale : égalité des chances, école gratuite, Sécurité sociale"
+    ],
+    "sample": "Indivisible veut dire que tous les Français, en métropole comme en outre-mer, ont les mêmes lois et une seule langue officielle. Laïque, c’est la neutralité de l’État envers les religions, et démocratique signifie que le pouvoir appartient au peuple, qui vote. Enfin, sociale veut dire que l’État aide les plus fragiles, avec par exemple l’école gratuite et la Sécurité sociale.",
+    "readingIds": [
+      "lec-val-06",
+      "lec-val-12"
+    ]
+  },
+  {
+    "id": "int-021",
+    "theme": "Système institutionnel et politique",
+    "question": "Qui peut voter en France, et pourquoi est-ce important de voter ?",
+    "question_en": "Who can vote in France, and why is voting important?",
+    "tips": [
+      "Être français, majeur (18 ans) et inscrit sur les listes électorales",
+      "Ne pas avoir été privé de ses droits civiques",
+      "Citoyens de l’UE : municipales et européennes",
+      "Vote personnel et secret, dans l’isoloir",
+      "Non obligatoire, mais un devoir civique qui légitime les élus"
+    ],
+    "sample": "Pour voter, il faut être français, avoir au moins 18 ans, ne pas être privé de ses droits civiques et être inscrit sur les listes électorales. Les citoyens européens peuvent voter aux élections municipales et européennes. Le vote n’est pas obligatoire, mais c’est un devoir civique : c’est grâce à lui que nos représentants sont légitimes.",
+    "readingIds": [
+      "lec-inst-04",
+      "lec-inst-05",
+      "lec-drt-11"
+    ]
+  },
+  {
+    "id": "int-022",
+    "theme": "Système institutionnel et politique",
+    "question": "Quel est le rôle du Président de la République ?",
+    "question_en": "What is the role of the President of the Republic?",
+    "tips": [
+      "Chef de l’État et chef des armées",
+      "Élu au suffrage universel direct pour cinq ans",
+      "Mandat renouvelable une seule fois",
+      "Nomme le Premier ministre et, sur sa proposition, les ministres",
+      "Candidats : 500 parrainages d’élus nécessaires"
+    ],
+    "sample": "Le Président de la République est le chef de l’État et le chef des armées. Il est élu directement par les citoyens pour cinq ans, et son mandat ne peut être renouvelé qu’une seule fois. Il nomme le Premier ministre et, sur sa proposition, les autres membres du Gouvernement.",
+    "readingIds": [
+      "lec-inst-02"
+    ]
+  },
+  {
+    "id": "int-023",
+    "theme": "Système institutionnel et politique",
+    "question": "Qu’est-ce que le Parlement, et à quoi sert-il ?",
+    "question_en": "What is Parliament, and what is it for?",
+    "tips": [
+      "Deux chambres : l’Assemblée nationale et le Sénat",
+      "Il vote les lois et contrôle le Gouvernement",
+      "577 députés élus au suffrage direct pour cinq ans",
+      "348 sénateurs élus au suffrage indirect pour six ans"
+    ],
+    "sample": "Le Parlement est composé de l’Assemblée nationale et du Sénat. Il vote les lois et contrôle l’action du Gouvernement. Les 577 députés sont élus directement pour cinq ans, et les 348 sénateurs sont élus au suffrage indirect pour six ans.",
+    "readingIds": [
+      "lec-inst-02"
+    ]
+  },
+  {
+    "id": "int-024",
+    "theme": "Système institutionnel et politique",
+    "question": "Qui est le maire de votre commune, et quel est le rôle de la commune ?",
+    "question_en": "Who is the mayor of your town, and what does the local council (commune) do?",
+    "tips": [
+      "Connaître le nom de son maire avant l’entretien",
+      "Conseil municipal élu pour six ans ; il élit le maire",
+      "Écoles maternelles et élémentaires, sport, culture, routes communales",
+      "État civil : naissances, mariages, décès",
+      "Inscriptions sur les listes électorales et à l’école publique"
+    ],
+    "sample": "Le maire de [votre commune] est [nom du maire]. Il a été élu par le conseil municipal, lui-même élu pour six ans. La commune s’occupe notamment des écoles maternelles et élémentaires, des activités sportives et culturelles et de l’état civil, comme les naissances et les mariages.",
+    "readingIds": [
+      "lec-inst-06"
+    ]
+  },
+  {
+    "id": "int-025",
+    "theme": "Système institutionnel et politique",
+    "question": "Qu’est-ce qu’un État de droit ?",
+    "question_en": "What is a state governed by the rule of law (État de droit)?",
+    "tips": [
+      "La loi s’impose à tous, y compris à l’État",
+      "La Constitution est au sommet de la hiérarchie des normes",
+      "Séparation des pouvoirs : législatif, exécutif, judiciaire",
+      "Justice indépendante et protection des libertés fondamentales",
+      "Le Conseil constitutionnel vérifie que les lois respectent la Constitution"
+    ],
+    "sample": "Un État de droit, c’est un pays où tout le monde doit respecter la loi, même l’État. La Constitution est au-dessus de toutes les lois, et le Conseil constitutionnel vérifie qu’elles la respectent. Les trois pouvoirs sont séparés : le Parlement vote les lois, le Gouvernement les applique et les juges, indépendants, rendent la justice.",
+    "readingIds": [
+      "lec-inst-01",
+      "lec-inst-03"
+    ]
+  },
+  {
+    "id": "int-026",
+    "theme": "Système institutionnel et politique",
+    "question": "Que représente pour vous l’Union européenne ?",
+    "question_en": "What does the European Union mean to you?",
+    "tips": [
+      "Projet de paix lancé par la déclaration Schuman du 9 mai 1950",
+      "Citoyenneté européenne depuis 1992 : circuler, travailler, étudier",
+      "Parlement européen à Strasbourg, élu tous les cinq ans",
+      "L’euro, la devise « Unie dans la diversité », la journée du 9 mai",
+      "La France est un pays fondateur"
+    ],
+    "sample": "Pour moi, l’Union européenne, c’est d’abord la paix entre des pays qui se sont fait la guerre. Elle est née de la déclaration de Robert Schuman en 1950. Depuis 1992, les Français sont aussi citoyens européens : ils peuvent circuler, travailler et étudier dans les autres pays, et ils élisent le Parlement européen, qui siège à Strasbourg.",
+    "readingIds": [
+      "lec-inst-08",
+      "lec-inst-09"
+    ]
+  },
+  {
+    "id": "int-027",
+    "theme": "Système institutionnel et politique",
+    "question": "Quelle est la différence entre une commune, un département et une région ?",
+    "question_en": "What is the difference between a commune, a département and a région?",
+    "tips": [
+      "Collectivités territoriales issues de la décentralisation",
+      "Communes : écoles primaires, état civil ; départements : collèges, action sociale",
+      "Régions : lycées, transports, développement économique",
+      "101 départements et 18 régions, dont 5 en outre-mer",
+      "L’État y est représenté par le préfet"
+    ],
+    "sample": "Ce sont trois niveaux de collectivités territoriales. La commune gère par exemple les écoles primaires et l’état civil ; le département s’occupe des collèges et de l’action sociale ; la région, des lycées, des transports et du développement économique. J’habite à [votre commune], dans le département [nom] et la région [nom].",
+    "readingIds": [
+      "lec-inst-06",
+      "lec-inst-07"
+    ]
+  },
+  {
+    "id": "int-028",
+    "theme": "Système institutionnel et politique",
+    "question": "Que feriez-vous si le candidat pour lequel vous avez voté perdait l’élection ?",
+    "question_en": "What would you do if the candidate you voted for lost the election?",
+    "tips": [
+      "Les résultats s’imposent à tous, quelles que soient ses opinions",
+      "Le Conseil constitutionnel contrôle la régularité des élections nationales",
+      "On peut rester engagé : parti, association, manifestation déclarée",
+      "Le débat continue jusqu’à la prochaine élection",
+      "Jamais de violence ni de dégradations"
+    ],
+    "sample": "Je serais peut-être déçu(e), mais j’accepterais le résultat, parce que c’est le choix de la majorité et que c’est le principe même de la démocratie. Je pourrais continuer à défendre mes idées de façon pacifique, par exemple dans une association ou un parti. Et je voterais de nouveau à la prochaine élection.",
+    "readingIds": [
+      "lec-drt-11",
+      "lec-inst-03",
+      "lec-drt-08"
+    ]
+  },
+  {
+    "id": "int-029",
+    "theme": "Droits et devoirs",
+    "question": "Pourquoi est-il important de payer ses impôts ?",
+    "question_en": "Why is it important to pay your taxes?",
+    "tips": [
+      "Devoir constitutionnel (DDHC, article 13)",
+      "Chacun contribue selon ses moyens",
+      "Finance les services publics : école, santé, sécurité, transports",
+      "Déclaration de revenus chaque année ; fausse déclaration sanctionnée",
+      "Un acte de solidarité, lié à la fraternité"
+    ],
+    "sample": "Payer ses impôts, c’est un devoir, mais aussi un acte de solidarité. Chacun contribue selon ses moyens, et cet argent finance les écoles, les hôpitaux, la sécurité ou les transports, qui profitent à tout le monde. Chaque année, je déclare tous mes revenus, comme la loi l’exige.",
+    "readingIds": [
+      "lec-drt-11",
+      "lec-val-03",
+      "lec-ann-02"
+    ]
+  },
+  {
+    "id": "int-030",
+    "theme": "Droits et devoirs",
+    "question": "Peut-on tout dire en France ? Quelles sont les limites de la liberté d’expression ?",
+    "question_en": "Can you say anything in France? What are the limits of freedom of expression?",
+    "tips": [
+      "Droit fondamental, y compris la critique et la caricature",
+      "Interdit : injure, diffamation, menaces, appel à la violence",
+      "Interdit : incitation à la haine ou à la discrimination",
+      "Interdit : nier des crimes contre l’humanité, comme la Shoah",
+      "Les mêmes règles s’appliquent sur les réseaux sociaux"
+    ],
+    "sample": "La liberté d’expression est un droit fondamental, mais elle a des limites pour protéger les autres. On n’a pas le droit d’injurier ou de diffamer quelqu’un, d’appeler à la violence ou d’inciter à la haine, ni de nier des crimes contre l’humanité. Ces règles s’appliquent aussi sur les réseaux sociaux.",
+    "readingIds": [
+      "lec-drt-03",
+      "lec-val-09"
+    ]
+  },
+  {
+    "id": "int-031",
+    "theme": "Droits et devoirs",
+    "question": "Quels sont les devoirs des parents envers leurs enfants ?",
+    "question_en": "What are parents’ duties towards their children?",
+    "tips": [
+      "Instruction obligatoire de 3 à 16 ans",
+      "Autorité parentale exercée en commun, dans l’intérêt de l’enfant",
+      "Sans violences : châtiments corporels et excision interdits",
+      "Veiller à sa santé, sa sécurité, ses usages numériques",
+      "Transmettre les valeurs de la République, notamment l’égalité"
+    ],
+    "sample": "Les parents doivent protéger leur enfant, veiller à sa santé et à sa sécurité, et l’envoyer à l’école de 3 à 16 ans. L’autorité parentale s’exerce sans aucune violence, physique ou psychologique. Je pense aussi que c’est aux parents de transmettre les valeurs de la République, comme le respect et l’égalité entre filles et garçons.",
+    "readingIds": [
+      "lec-soc-15",
+      "lec-soc-16",
+      "lec-drt-13"
+    ]
+  },
+  {
+    "id": "int-032",
+    "theme": "Droits et devoirs",
+    "question": "Que feriez-vous si vous appreniez qu’une voisine est victime de violences conjugales ?",
+    "question_en": "What would you do if you learned that a neighbour was a victim of domestic violence?",
+    "tips": [
+      "Devoir d’assistance à personne en danger",
+      "Non-assistance à personne en danger : un délit",
+      "En urgence, appeler le 17 (Police secours) ou le 112",
+      "Le 3919 écoute les victimes de violences conjugales",
+      "La victime peut porter plainte et être aidée par des associations"
+    ],
+    "sample": "Je ne fermerais pas les yeux. En cas de danger immédiat, j’appellerais le 17. Sinon, j’essaierais de parler à ma voisine et je lui donnerais le numéro 3919, en lui expliquant qu’elle peut porter plainte et se faire aider par des associations. En France, ne pas porter secours à une personne en danger est un délit.",
+    "readingIds": [
+      "lec-drt-13",
+      "lec-soc-09"
+    ]
+  },
+  {
+    "id": "int-033",
+    "theme": "Droits et devoirs",
+    "question": "Comment un citoyen participe-t-il à la défense du pays ?",
+    "question_en": "How does a citizen take part in the defence of the country?",
+    "tips": [
+      "Armée de métier et dissuasion nucléaire",
+      "Plus de service militaire obligatoire depuis 1997",
+      "Recensement dès 16 ans et Journée défense et citoyenneté (JDC)",
+      "Réserves : militaire, police, citoyenne, sanitaire",
+      "En cas de crise ou de guerre, tout citoyen peut être appelé"
+    ],
+    "sample": "Aujourd’hui, la France a une armée de métier et il n’y a plus de service militaire obligatoire depuis 1997. Les jeunes se font recenser à 16 ans et participent à la Journée défense et citoyenneté. On peut aussi s’engager dans la réserve, et en cas de crise ou de guerre, chaque citoyen peut être appelé à défendre le pays.",
+    "readingIds": [
+      "lec-drt-12"
+    ]
+  },
+  {
+    "id": "int-034",
+    "theme": "Droits et devoirs",
+    "question": "Quels sont, selon vous, les principaux droits et devoirs d’un citoyen français ?",
+    "question_en": "In your view, what are the main rights and duties of a French citizen?",
+    "tips": [
+      "Droits : libertés fondamentales, vote, candidature, justice équitable",
+      "Devoirs : respecter les lois, les institutions et les symboles",
+      "Contribuer aux charges publiques par l’impôt",
+      "Défense nationale et jury d’assises, propres aux citoyens",
+      "Protéger l’environnement, scolariser ses enfants, s’entraider"
+    ],
+    "sample": "Le citoyen a des droits, comme la liberté d’expression, le droit de vote ou le droit à un procès équitable. Mais il a aussi des devoirs : respecter les lois et les institutions, payer ses impôts, scolariser ses enfants et protéger l’environnement. Certains devoirs sont propres aux Français, comme participer à la défense du pays ou à un jury d’assises.",
+    "readingIds": [
+      "lec-ann-03",
+      "lec-drt-01",
+      "lec-drt-10"
+    ]
+  },
+  {
+    "id": "int-035",
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle période de l’histoire de France vous a le plus marqué(e), et pourquoi ?",
+    "question_en": "Which period of French history has made the biggest impression on you, and why?",
+    "tips": [
+      "Choisir une période que l’on connaît vraiment",
+      "Donner deux ou trois faits précis et des dates",
+      "Révolution de 1789 : fin de la monarchie absolue, DDHC",
+      "Ou la Résistance et la Libération (1940-1944)",
+      "Expliquer le lien avec les valeurs d’aujourd’hui"
+    ],
+    "sample": "La période qui m’a le plus marqué(e), c’est [par exemple : la Révolution française]. Le 14 juillet 1789, les Parisiens ont pris la Bastille, et la même année a été adoptée la Déclaration des droits de l’homme et du citoyen. Je trouve important que nos valeurs actuelles, comme la liberté et l’égalité, viennent de cette époque.",
+    "readingIds": [
+      "lec-hist-02",
+      "lec-hist-08"
+    ]
+  },
+  {
+    "id": "int-036",
+    "theme": "Histoire, géographie et culture",
+    "question": "Que célèbre-t-on le 14 juillet ?",
+    "question_en": "What is celebrated on 14 July?",
+    "tips": [
+      "Fête nationale depuis 1880",
+      "Prise de la Bastille, 14 juillet 1789 : début de la Révolution",
+      "Fête de la Fédération, 14 juillet 1790",
+      "Défilé militaire sur les Champs-Élysées, avec le Président",
+      "Fête populaire : bals, concerts, feux d’artifice"
+    ],
+    "sample": "Le 14 juillet, c’est la fête nationale depuis 1880. On commémore la prise de la Bastille en 1789, qui marque le début de la Révolution, et la fête de la Fédération en 1790. Il y a un défilé militaire sur les Champs-Élysées et, partout en France, des bals et des feux d’artifice ; à [votre ville], [ce que vous faites ce jour-là].",
+    "readingIds": [
+      "lec-val-04",
+      "lec-cult-05"
+    ]
+  },
+  {
+    "id": "int-037",
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel personnage de l’histoire de France admirez-vous ?",
+    "question_en": "Which figure from French history do you admire?",
+    "tips": [
+      "Choisir une personne que l’on peut vraiment présenter",
+      "Ex. : Simone Veil, loi de 1975 sur l’avortement",
+      "Ex. : Marie Curie, née en Pologne, deux prix Nobel, au Panthéon",
+      "Ex. : Joséphine Baker, artiste et résistante",
+      "Expliquer pourquoi : ses valeurs, son parcours, son engagement"
+    ],
+    "sample": "J’admire particulièrement [par exemple : Marie Curie]. Née en Pologne, elle a choisi la France et elle a reçu deux prix Nobel, en physique en 1903 puis en chimie en 1911. Elle repose aujourd’hui au Panthéon, et son parcours montre que les personnes venues d’ailleurs peuvent beaucoup apporter à la France.",
+    "readingIds": [
+      "lec-hist-13",
+      "lec-hist-14",
+      "lec-hist-11"
+    ]
+  },
+  {
+    "id": "int-038",
+    "theme": "Histoire, géographie et culture",
+    "question": "Quelle région de France connaissez-vous le mieux ? Parlez-m’en.",
+    "question_en": "Which region of France do you know best? Tell me about it.",
+    "tips": [
+      "Parler de sa région de résidence ou d’une région visitée",
+      "Citer son chef-lieu, un fleuve, des montagnes ou la mer",
+      "Mentionner un monument, une spécialité, une activité économique",
+      "France : 13 régions métropolitaines et 5 en outre-mer",
+      "Ajouter une expérience personnelle"
+    ],
+    "sample": "Je connais bien la région [nom de la région], où j’habite. Son chef-lieu est [ville], et elle est connue pour [un paysage, un fleuve, un monument ou une spécialité]. J’aime particulièrement [un lieu ou une activité], parce que [raison personnelle].",
+    "readingIds": [
+      "lec-geo-03",
+      "lec-geo-02",
+      "lec-inst-06"
+    ]
+  },
+  {
+    "id": "int-039",
+    "theme": "Histoire, géographie et culture",
+    "question": "Qui était le général de Gaulle ?",
+    "question_en": "Who was General de Gaulle?",
+    "tips": [
+      "Appel du 18 juin 1940 sur la BBC : début de la Résistance",
+      "Chef de la France libre, artisan de la Libération avec les Alliés",
+      "Dirige le gouvernement à la Libération, jusqu’en janvier 1946",
+      "Revient en 1958 ; Constitution adoptée par référendum",
+      "Premier Président de la Ve République"
+    ],
+    "sample": "Charles de Gaulle était le chef de la France libre pendant la Seconde Guerre mondiale. Son appel du 18 juin 1940, à la radio britannique, a marqué le début de la Résistance, et il a participé à la libération du pays avec les Alliés. En 1958, il est revenu au pouvoir et il est devenu le premier Président de la Ve République.",
+    "readingIds": [
+      "lec-hist-08",
+      "lec-hist-09"
+    ]
+  },
+  {
+    "id": "int-040",
+    "theme": "Histoire, géographie et culture",
+    "question": "Quel monument ou quel lieu culturel français avez-vous visité, ou aimeriez-vous visiter ?",
+    "question_en": "Which French monument or cultural site have you visited, or would you like to visit?",
+    "tips": [
+      "Choisir un lieu réel et dire ce qu’on y a vu ou appris",
+      "Ex. : tour Eiffel, construite pour l’Exposition universelle de 1889",
+      "Ex. : Mont-Saint-Michel ou Palais des Papes, patrimoine de l’UNESCO",
+      "Ex. : le Louvre, l’un des musées les plus célèbres",
+      "Montrer son intérêt pour le patrimoine et la culture"
+    ],
+    "sample": "J’ai visité [par exemple : le Mont-Saint-Michel], en Normandie. C’est un îlot rocheux avec une abbaye au sommet, qui a été un grand lieu de pèlerinage et qui est inscrit au patrimoine mondial de l’UNESCO. J’aimerais aussi découvrir [un autre lieu], parce que [raison personnelle].",
+    "readingIds": [
+      "lec-cult-03",
+      "lec-cult-01"
+    ]
+  }
+]

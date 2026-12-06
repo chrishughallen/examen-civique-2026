@@ -4,16 +4,18 @@ import { Explanation, QuestionChips, TopBar } from '../components/ui';
 import { Options } from '../components/Options';
 import { Mascot } from '../components/Mascot';
 import { Confetti } from '../components/Confetti';
+import { RelireLink } from '../components/RelireLink';
 
 interface Props {
   result: ExamResult;
   xp: number;
+  onOpenReading: (id: string) => void;
   onReviewMistakes: () => void;
   onRetake: () => void;
   onExit: () => void;
 }
 
-export default function ExamResults({ result, xp, onReviewMistakes, onRetake, onExit }: Props) {
+export default function ExamResults({ result, xp, onOpenReading, onReviewMistakes, onRetake, onExit }: Props) {
   const { items, answers, correct, total, passMark, passed, elapsedMs, timedOut } = result;
 
   const byTheme = THEMES.map((theme) => {
@@ -75,6 +77,7 @@ export default function ExamResults({ result, xp, onReviewMistakes, onRetake, on
                 {chosen === null && <p className="small text-bad">Sans réponse</p>}
                 <Options item={it} selected={chosen} revealed />
                 <Explanation q={it.q} />
+                {it.q.readingId && <RelireLink id={it.q.readingId} onOpen={onOpenReading} />}
               </article>
             ))}
           </>

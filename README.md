@@ -34,7 +34,7 @@ Open it once while online; after that it works offline.
 
 ## Adding questions
 
-Edit `src/data/questions.json` and append objects with this shape:
+Questions live in `src/data/questions*.json` (`questions.json` plus `questions-livret-1.json` and `-2.json`, written from the livret). Append objects with this shape:
 
 ```json
 {
@@ -45,9 +45,12 @@ Edit `src/data/questions.json` and append objects with this shape:
   "options_fr": ["…", "…", "…", "…"],
   "correctIndex": 0,
   "explanation_fr": "…",
-  "explanation_en": "…"
+  "explanation_en": "…",
+  "readingId": "lec-val-07"
 }
 ```
+
+`readingId` is optional: the id of the Lecture page that explains the answer (shows the "Relire" button).
 
 - `theme` must be exactly one of: `Principes et valeurs de la République`, `Système institutionnel et politique`, `Droits et devoirs`, `Histoire, géographie et culture`, `Vivre dans la société française`.
 - `type` is `"knowledge"` or `"situation"`.
@@ -61,10 +64,16 @@ Then `npm run build` / redeploy. Each build stamps a new service-worker version,
 
 | Mode | Behaviour |
 | --- | --- |
-| **Examen blanc** | Up to 40 random questions, 45-minute countdown, no feedback until the end (you can go back and change answers). Pass mark is 80 % (32/40). Auto-submits when time runs out. Results show pass/fail, score per theme and every missed question with explanations. |
-| **Entraînement** | Filter by theme and/or *connaissances* vs *mises en situation*. Instant feedback and explanation after each answer. |
-| **Mes erreurs** | Every question you've got wrong (in any mode). Answering it correctly in practice removes it from the list. |
-| **Lecture** | 80 short pages summarising the *Livret du citoyen* (May 2026 edition), written in plain French with an "À retenir" box, an optional English summary and the livret page number. *Continuer* opens the next unread page; on each page choose *J'ai lu* (+5 XP the first time), *Passer* or *Archiver* (hidden from the queue, restorable from the list). Filter by part; after finishing a theme you can jump straight into a drill on it. |
+| **Révision du jour** | 15 questions picked for you: mistakes first, then questions you haven't seen, weak themes and questions not seen for a while. |
+| **Examen blanc** | 40 questions in the official split (arrêté du 10 octobre 2025, art. 3): Principes 11 (6 mises en situation), Institutions 6, Droits et devoirs 11 (6 mises en situation), Histoire 8, Vivre en société 4. 45-minute countdown, pass mark 32/40, results by theme and a review of every miss. |
+| **Entraînement** | Filter by theme, by *connaissances* vs *mises en situation*, or "Dates et chiffres" only (questions whose answer is a year or number). |
+| **Lecture** | 80 short pages summarising the *Livret du citoyen* (May 2026), with tap-to-translate vocabulary, key points, English summary and read-aloud (🔊, uses the phone's French voice). *J'ai lu* (+5 XP), *Passer* or *Archiver*. |
+| **Entretien** | 40 likely interview questions. Record yourself answering (audio stays on the phone, not saved), then compare with tips, a model answer and links to the relevant pages. +5 XP per question practised. |
+| **Mes erreurs** | Questions you got wrong. A mistake is cleared after 2 correct answers in a row in practice. |
+
+- **Links to reading pages:** most questions have a "📖 Relire la page" button in the feedback panel and in exam review; it opens the page on top without leaving the quiz.
+- **Réglages:** exam date (home shows a countdown and readiness = average of the last 3 mock exams, else practice accuracy), daily goal, sounds, English explanations, vocabulary underline, backup export/import, reset.
+- **Backup:** *Exporter* saves a JSON file (on Android the share sheet can send it straight to Google Drive); *Importer* restores it after a confirmation.
 
 ### Adding or editing reading pages
 
@@ -117,10 +126,11 @@ src/data/reading-*.json    Lecture pages (Livret du citoyen summaries)
 src/data/reading.ts        loads + validates the reading pages
 src/data/glossary.json     vocabulary for tap-to-translate
 src/data/glossary.ts       glossary matcher and lookups
+src/data/interview.json    interview questions, tips and model answers
 src/lib/quiz.ts            shuffling, exam constants, scoring
 src/lib/storage.ts         localStorage progress, XP, levels, streak, prefs
 src/lib/sound.ts           synthesised sound effects
-src/screens/               Home, DrillSetup, Practice, Exam, ExamResults, ReadingHub, Reader, Words
+src/screens/               Home, DrillSetup, Practice, Exam, ExamResults, ReadingHub, Reader, Words, Interview, Settings
 src/components/            shared UI, Mascot (Coco), Confetti
 src/styles.css             all styles (light + dark mode)
 ```

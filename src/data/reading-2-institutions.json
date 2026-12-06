@@ -76,14 +76,14 @@
       "Le vote est personnel et secret. Au bureau de vote, on passe par l’isoloir pour mettre son bulletin dans une enveloppe, puis on la glisse dans l’urne. On ne peut pas entrer à plusieurs dans un isoloir ni parler à quelqu’un dans l’isoloir voisin.",
       "Il faut présenter une pièce d’identité. Dans les communes de moins de 1 000 habitants, ce n’est pas obligatoire, mais le président du bureau peut demander de prouver son identité en cas de doute.",
       "Pendant les campagnes, chaque commune installe des panneaux d’affichage pour présenter les candidats. Les dégrader est interdit.",
-      "Les citoyens élisent directement le Président (5 ans), les députés (5 ans), les conseillers municipaux et le maire, les conseillers départementaux et régionaux (6 ans). Les sénateurs, eux, sont élus par des élus."
+      "Les citoyens élisent directement le Président (5 ans), les députés (5 ans), et les conseillers municipaux, départementaux et régionaux (6 ans). Le maire, lui, est ensuite élu par le conseil municipal, et les sénateurs par des élus."
     ],
     "keyPoints": [
       "Vote personnel et secret : isoloir, enveloppe, urne",
       "Pièce d’identité obligatoire (sauf communes de moins de 1 000 habitants)",
       "Municipales, départementales, régionales : mandats de 6 ans"
     ],
-    "summary_en": "Voting is personal and secret: booth, envelope, ballot box. You must show ID except in communes under 1,000 inhabitants. Citizens directly elect the President and deputies (5 years) and local councils (6 years); senators are elected by elected officials."
+    "summary_en": "Voting is personal and secret: booth, envelope, ballot box. You must show ID except in communes under 1,000 inhabitants. Citizens directly elect the President and deputies (5 years) and local councils (6 years); the mayor is then elected by the municipal council, and senators by elected officials."
   },
   {
     "id": "lec-inst-06",
@@ -92,7 +92,7 @@
     "page": 19,
     "body": [
       "Avec la décentralisation, l’État confie des compétences à des collectivités territoriales. Il y reste représenté par les préfets de région et de département.",
-      "Les communes : on en compte 34 875 au 1er janvier 2025. Chacune est dirigée par un maire et un conseil municipal élus pour six ans ; les citoyens européens peuvent y voter et être candidats. Elles gèrent les écoles maternelles et élémentaires, le sport et la culture, les routes communales et l’état civil (naissances, mariages, décès). Elles se regroupent en intercommunalités pour l’eau, les déchets ou les transports.",
+      "Les communes : on en compte 34 875 au 1er janvier 2025. Chacune est dirigée par un conseil municipal élu pour six ans, qui élit le maire ; les citoyens européens peuvent y voter et être candidats. Elles gèrent les écoles maternelles et élémentaires, le sport et la culture, les routes communales et l’état civil (naissances, mariages, décès). Elles se regroupent en intercommunalités pour l’eau, les déchets ou les transports.",
       "Les départements : 101 au total (96 en métropole, 5 en outre-mer ; Mayotte est le plus récent, depuis 2011). Ils gèrent les collèges, l’action sociale, les routes départementales, la protection de l’enfance et l’aide aux personnes âgées.",
       "Les régions : 18 au total (13 en métropole, 5 en outre-mer). Elles s’occupent des transports, du développement économique, de la formation professionnelle et des lycées."
     ],

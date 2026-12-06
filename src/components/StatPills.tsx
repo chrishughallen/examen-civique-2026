@@ -75,7 +75,7 @@ export function StatPills({ progress }: { progress: Progress }) {
                 {streak > 0
                   ? `Vous avez étudié ${plural(streak, 'jour')} d’affilée.`
                   : 'Aucune série en cours pour l’instant.'}{' '}
-                Répondez à une question ou lisez une page chaque jour pour la prolonger. Un jour sans étudier, et elle repart à zéro.
+                Répondez à une question, lisez une page ou pratiquez l’entretien chaque jour pour la prolonger. Un jour sans étudier, et elle repart à zéro.
               </p>
               <p className={`tip-status ${doneToday ? 'ok' : 'todo'}`}>
                 {doneToday ? '✓ Déjà étudié aujourd’hui' : '⏳ Pas encore étudié aujourd’hui'}
@@ -90,6 +90,7 @@ export function StatPills({ progress }: { progress: Progress }) {
               <ul className="tip-list">
                 <li>+10 par bonne réponse à l’entraînement (+5 en combo de 3 ou plus)</li>
                 <li>+5 par page lue dans Lecture</li>
+                <li>+5 par question d’entretien pratiquée</li>
                 <li>Examen blanc : +2 par bonne réponse, +25 si réussi</li>
               </ul>
               <p className="tip-foot">

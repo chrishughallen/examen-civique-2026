@@ -1,4 +1,5 @@
 import type { Question, QuestionType, Theme } from '../types';
+import { isNumbersQuestion } from '../data';
 
 export const EXAM_SIZE = 40;
 export const EXAM_DURATION_MS = 45 * 60 * 1000;
@@ -14,7 +15,21 @@ export interface SessionItem {
 export interface DrillFilter {
   theme: Theme | 'all';
   type: QuestionType | 'all';
+  /** only questions whose answer is a date or number */
+  numbers?: boolean;
 }
+
+/**
+ * Official split (arrêté du 10 octobre 2025, art. 3): 40 questions,
+ * mises en situation only in themes 1 and 3.
+ */
+export const EXAM_SPEC: { theme: Theme; knowledge: number; situation: number }[] = [
+  { theme: 'Principes et valeurs de la République', knowledge: 5, situation: 6 },
+  { theme: 'Système institutionnel et politique', knowledge: 6, situation: 0 },
+  { theme: 'Droits et devoirs', knowledge: 5, situation: 6 },
+  { theme: 'Histoire, géographie et culture', knowledge: 8, situation: 0 },
+  { theme: 'Vivre dans la société française', knowledge: 4, situation: 0 },
+];
 
 export function shuffle<T>(arr: readonly T[]): T[] {
   const a = arr.slice();
@@ -38,8 +53,73 @@ export const isCorrect = (item: SessionItem, displayIndex: number | null) =>
 
 export function filterQuestions(questions: readonly Question[], f: DrillFilter): Question[] {
   return questions.filter(
-    (q) => (f.theme === 'all' || q.theme === f.theme) && (f.type === 'all' || q.type === f.type),
+    (q) =>
+      (f.theme === 'all' || q.theme === f.theme) &&
+      (f.type === 'all' || q.type === f.type) &&
+      (!f.numbers || isNumbersQuestion(q)),
   );
+}
+
+/**
+ * Draws a mock exam following EXAM_SPEC. If a slot can't be filled (small
+ * bank), it falls back to the same theme, then to any unused question.
+ */
+export function drawExam(questions: readonly Question[]): Question[] {
+  const used = new Set<string>();
+  const take = (pool: Question[], n: number) => {
+    const picked = shuffle(pool.filter((q) => !used.has(q.id))).slice(0, n);
+    picked.forEach((q) => used.add(q.id));
+    return picked;
+  };
+  const out: Question[] = [];
+  for (const { theme, knowledge, situation } of EXAM_SPEC) {
+    const inTheme = questions.filter((q) => q.theme === theme);
+    const part = [
+      ...take(inTheme.filter((q) => q.type === 'situation'), situation),
+      ...take(inTheme.filter((q) => q.type === 'knowledge'), knowledge),
+    ];
+    part.push(...take(inTheme, knowledge + situation - part.length));
+    out.push(...part);
+  }
+  out.push(...take([...questions], Math.min(EXAM_SIZE, questions.length) - out.length));
+  return out;
+}
+
+export interface QStat {
+  /** times answered */
+  n: number;
+  /** consecutive correct answers */
+  run: number;
+  /** last answered, YYYY-MM-DD */
+  last: string;
+}
+
+export const MASTERY_RUN = 2;
+export const REVIEW_SIZE = 15;
+
+/**
+ * Daily review: mistakes first, then unseen questions, weak themes and
+ * questions not seen for a while — with a little randomness.
+ */
+export function pickReview(
+  questions: readonly Question[],
+  stats: Record<string, QStat>,
+  missed: ReadonlySet<string>,
+  themeAccuracy: (t: Theme) => number,
+  today: string,
+  n = REVIEW_SIZE,
+): Question[] {
+  const days = (d: string) => (Date.parse(today) - Date.parse(d)) / 86_400_000;
+  const scored = questions.map((q) => {
+    const s = stats[q.id];
+    let score = Math.random() * 10;
+    if (missed.has(q.id)) score += 100;
+    if (!s) score += 40;
+    else score += Math.min(days(s.last), 14) * 2 - s.run * 5;
+    score += (1 - themeAccuracy(q.theme)) * 30;
+    return { q, score };
+  });
+  return scored.sort((a, b) => b.score - a.score).slice(0, n).map((x) => x.q);
 }
 
 export const passMarkFor = (total: number) => Math.ceil(total * PASS_RATIO);

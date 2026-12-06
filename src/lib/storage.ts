@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import type { Mode, Question } from '../types';
+import { MASTERY_RUN, type QStat } from './quiz';
 
 const PROGRESS_KEY = 'examen-civique:progress:v1';
 const SHOW_EN_KEY = 'examen-civique:show-en';
@@ -35,6 +36,14 @@ export interface Progress {
   archivedIds: string[];
   /** saved vocabulary: glossary headwords or raw words, newest last */
   savedWords: string[];
+  /** per-question history, used by the daily review and mistake mastery */
+  qStats: Record<string, QStat>;
+  /** last day the daily review was completed (YYYY-MM-DD) */
+  lastReviewDate: string | null;
+  /** date of the real exam (YYYY-MM-DD), if set */
+  examDate: string | null;
+  /** interview questions marked as practised */
+  practisedIds: string[];
 }
 
 export const DAILY_GOALS = [20, 50, 100, 200];
@@ -53,6 +62,10 @@ export const emptyProgress = (): Progress => ({
   readIds: [],
   archivedIds: [],
   savedWords: [],
+  qStats: {},
+  lastReviewDate: null,
+  examDate: null,
+  practisedIds: [],
 });
 
 function safeGet(key: string): string | null {
@@ -76,9 +89,20 @@ export function loadProgress(): Progress {
   const raw = safeGet(PROGRESS_KEY);
   if (!raw) return emptyProgress();
   try {
-    const p = JSON.parse(raw) as Partial<Progress>;
-    const base = emptyProgress();
-    return {
+    return normaliseProgress(JSON.parse(raw));
+  } catch {
+    return emptyProgress();
+  }
+}
+
+const strList = (v: unknown): string[] => (Array.isArray(v) ? v.filter((x) => typeof x === 'string') : []);
+const dateOrNull = (v: unknown): string | null => (typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : null);
+
+/** Fills in defaults for anything missing (older saves, imported backups). */
+export function normaliseProgress(raw: unknown): Progress {
+  const p = (typeof raw === 'object' && raw !== null ? raw : {}) as Partial<Progress>;
+  const base = emptyProgress();
+  return {
       ...base,
       ...p,
       streak: { ...base.streak, ...p.streak },
@@ -88,13 +112,14 @@ export function loadProgress(): Progress {
       xp: typeof p.xp === 'number' ? p.xp : 0,
       dailyXp: p.dailyXp ?? {},
       dailyGoal: typeof p.dailyGoal === 'number' ? p.dailyGoal : base.dailyGoal,
-      readIds: Array.isArray(p.readIds) ? p.readIds : [],
-      archivedIds: Array.isArray(p.archivedIds) ? p.archivedIds : [],
-      savedWords: Array.isArray(p.savedWords) ? p.savedWords : [],
+      readIds: strList(p.readIds),
+      archivedIds: strList(p.archivedIds),
+      savedWords: strList(p.savedWords),
+      qStats: typeof p.qStats === 'object' && p.qStats !== null ? p.qStats : {},
+      lastReviewDate: dateOrNull(p.lastReviewDate),
+      examDate: dateOrNull(p.examDate),
+      practisedIds: strList(p.practisedIds),
     };
-  } catch {
-    return emptyProgress();
-  }
 }
 
 export const saveProgress = (p: Progress) => safeSet(PROGRESS_KEY, JSON.stringify(p));
@@ -102,7 +127,7 @@ export const clearProgress = () => safeSet(PROGRESS_KEY, null);
 
 /* ---------- streak (consecutive study days, local time) ---------- */
 
-const dayKey = (d: Date) =>
+export const dayKey = (d: Date) =>
   `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
 const yesterdayKey = () => {
@@ -136,15 +161,21 @@ export function recordAnswers(
   if (results.length === 0) return p;
   const byTheme = { ...p.byTheme };
   const missed = new Set(p.missedIds);
+  const qStats = { ...p.qStats };
+  const today = dayKey(new Date());
   let correctCount = 0;
 
   for (const { q, correct } of results) {
     const t = byTheme[q.theme] ?? { answered: 0, correct: 0 };
     byTheme[q.theme] = { answered: t.answered + 1, correct: t.correct + (correct ? 1 : 0) };
+    const st = qStats[q.id] ?? { n: 0, run: 0, last: today };
+    const run = correct ? st.run + 1 : 0;
+    qStats[q.id] = { n: st.n + 1, run, last: today };
     if (correct) {
       correctCount++;
-      // Getting it right in practice clears it; an exam only ever adds mistakes.
-      if (mode !== 'exam') missed.delete(q.id);
+      // A mistake is cleared after MASTERY_RUN correct answers in a row,
+      // and only in practice: an exam only ever adds mistakes.
+      if (mode !== 'exam' && run >= MASTERY_RUN) missed.delete(q.id);
     } else {
       missed.add(q.id);
     }
@@ -156,8 +187,49 @@ export function recordAnswers(
     totalCorrect: p.totalCorrect + correctCount,
     byTheme,
     missedIds: [...missed],
+    qStats,
     streak: bumpStreak(p.streak),
   };
+}
+
+/** How many more correct answers in a row a mistake needs before it's cleared. */
+export const toMaster = (p: Progress, id: string) => Math.max(1, MASTERY_RUN - (p.qStats[id]?.run ?? 0));
+
+export const markReviewDone = (p: Progress): Progress => ({ ...p, lastReviewDate: dayKey(new Date()) });
+export const reviewDoneToday = (p: Progress) => p.lastReviewDate === dayKey(new Date());
+
+/** Accuracy for a theme, 0.5 when nothing answered yet. */
+export const themeAccuracy = (p: Progress, theme: string) => {
+  const s = p.byTheme[theme];
+  return s && s.answered ? s.correct / s.answered : 0.5;
+};
+
+/* ---------- interview practice ---------- */
+
+export function markPractised(p: Progress, id: string): Progress {
+  const practisedIds = p.practisedIds.includes(id) ? p.practisedIds : [...p.practisedIds, id];
+  return { ...p, practisedIds, streak: bumpStreak(p.streak) };
+}
+
+/* ---------- exam date & readiness ---------- */
+
+export const setExamDate = (p: Progress, date: string | null): Progress => ({ ...p, examDate: dateOrNull(date) });
+
+/** Whole days from today until the exam (negative if past). */
+export function daysUntil(date: string): number {
+  const [y, m, d] = date.split('-').map(Number);
+  const target = new Date(y, m - 1, d).getTime();
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+  return Math.round((target - today) / 86_400_000);
+}
+
+/** Readiness 0-1: average of the last 3 mock exams, else practice accuracy. */
+export function readiness(p: Progress): { value: number; basis: 'exams' | 'practice' | 'none'; count: number } {
+  const last = p.exams.slice(-3);
+  if (last.length) return { value: last.reduce((a, e) => a + e.correct / e.total, 0) / last.length, basis: 'exams', count: last.length };
+  if (p.totalAnswered) return { value: p.totalCorrect / p.totalAnswered, basis: 'practice', count: p.totalAnswered };
+  return { value: 0, basis: 'none', count: 0 };
 }
 
 export function recordExam(p: Progress, rec: Omit<ExamRecord, 'date'>): Progress {
@@ -241,3 +313,33 @@ export function usePref(pref: Pref): [boolean, () => void] {
 }
 
 export const useShowEnglish = () => usePref(showEnglishPref);
+
+/* ---------- backup ---------- */
+
+const PREF_KEYS = ['examen-civique:show-en', 'examen-civique:sound', 'examen-civique:gloss-underline'];
+
+export function exportBackup(p: Progress): string {
+  const prefs = Object.fromEntries(PREF_KEYS.map((k) => [k, safeGet(k)]));
+  return JSON.stringify({ app: 'examen-civique', version: 1, exportedAt: new Date().toISOString(), progress: p, prefs }, null, 2);
+}
+
+/** Validates a backup file; returns the progress it holds, or an error message. */
+export function readBackup(text: string): { progress: Progress; prefs: Record<string, string | null> } | { error: string } {
+  let data: unknown;
+  try {
+    data = JSON.parse(text);
+  } catch {
+    return { error: 'Ce fichier n’est pas une sauvegarde valide (JSON illisible).' };
+  }
+  const d = data as { app?: string; progress?: unknown; prefs?: Record<string, string | null> };
+  if (d?.app !== 'examen-civique' || typeof d.progress !== 'object') {
+    return { error: 'Ce fichier ne vient pas de cette application.' };
+  }
+  return { progress: normaliseProgress(d.progress), prefs: d.prefs ?? {} };
+}
+
+/** Writes an imported backup to storage; the caller reloads the page. */
+export function applyBackup(p: Progress, prefs: Record<string, string | null>) {
+  saveProgress(p);
+  for (const k of PREF_KEYS) if (k in prefs) safeSet(k, prefs[k]);
+}
