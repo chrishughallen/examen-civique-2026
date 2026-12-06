@@ -37,3 +37,21 @@ export interface Question {
 }
 
 export type Mode = 'exam' | 'drill' | 'mistakes';
+
+/* ---------- Reading (Livret du citoyen) ---------- */
+
+export const READING_SECTIONS = [...THEMES, 'Annexes'] as const;
+export type ReadingSection = (typeof READING_SECTIONS)[number];
+
+export const SECTION_SHORT: Record<ReadingSection, string> = { ...THEME_SHORT, Annexes: 'Annexes' };
+
+export interface ReadingCard {
+  id: string;
+  section: ReadingSection;
+  title: string;
+  /** page in the Livret du citoyen (May 2026 edition) */
+  page: number;
+  body: string[];
+  keyPoints: string[];
+  summary_en: string;
+}

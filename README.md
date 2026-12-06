@@ -64,6 +64,25 @@ Then `npm run build` / redeploy. Each build stamps a new service-worker version,
 | **Examen blanc** | Up to 40 random questions, 45-minute countdown, no feedback until the end (you can go back and change answers). Pass mark is 80 % (32/40). Auto-submits when time runs out. Results show pass/fail, score per theme and every missed question with explanations. |
 | **Entraînement** | Filter by theme and/or *connaissances* vs *mises en situation*. Instant feedback and explanation after each answer. |
 | **Mes erreurs** | Every question you've got wrong (in any mode). Answering it correctly in practice removes it from the list. |
+| **Lecture** | 80 short pages summarising the *Livret du citoyen* (May 2026 edition), written in plain French with an "À retenir" box, an optional English summary and the livret page number. *Continuer* opens the next unread page; on each page choose *J'ai lu* (+5 XP the first time), *Passer* or *Archiver* (hidden from the queue, restorable from the list). Filter by part; after finishing a theme you can jump straight into a drill on it. |
+
+### Adding or editing reading pages
+
+Reading pages live in `src/data/reading-*.json` (one file per part, loaded in file-name order). Each page:
+
+```json
+{
+  "id": "lec-val-01",
+  "section": "Principes et valeurs de la République",
+  "title": "La devise : Liberté",
+  "page": 6,
+  "body": ["Paragraph 1…", "Paragraph 2…"],
+  "keyPoints": ["Fact to remember", "…"],
+  "summary_en": "One or two sentences in English."
+}
+```
+
+`section` is one of the five exam themes or `"Annexes"`. Reading time is calculated automatically.
 
 - **Game layer:** +10 XP per correct practice answer (+5 bonus once you're on a 3+ combo), exam XP = 2 per correct + 25 for passing. Levels, a daily XP goal (tap the card to cycle 20/50/100/200), daily streak, combo counter, confetti, and Coco the rooster mascot.
 - **Practice flow:** pick an answer → *Vérifier* → feedback panel slides up → *Continuer*.
@@ -84,10 +103,12 @@ public/icons/              app icons (regenerate with `npm run icons`)
 scripts/generate-icons.mjs icon generator (no dependencies)
 src/data/questions.json    question bank  ← edit this
 src/data/index.ts          loads + validates all questions*.json files
+src/data/reading-*.json    Lecture pages (Livret du citoyen summaries)
+src/data/reading.ts        loads + validates the reading pages
 src/lib/quiz.ts            shuffling, exam constants, scoring
 src/lib/storage.ts         localStorage progress, XP, levels, streak, prefs
 src/lib/sound.ts           synthesised sound effects
-src/screens/               Home, DrillSetup, Practice, Exam, ExamResults
+src/screens/               Home, DrillSetup, Practice, Exam, ExamResults, ReadingHub, Reader
 src/components/            shared UI, Mascot (Coco), Confetti
 src/styles.css             all styles (light + dark mode)
 ```

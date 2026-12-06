@@ -1,0 +1,235 @@
+[
+  {
+    "id": "lec-drt-01",
+    "section": "Droits et devoirs",
+    "title": "D’où viennent nos droits ?",
+    "page": 25,
+    "body": [
+      "Être citoyen, c’est avoir la nationalité d’un État, avec des droits et des devoirs. Certains sont réservés aux Français, comme le droit de vote, la défense nationale ou le jury d’assises. Mais la plupart s’appliquent à toute personne qui vit en France, quelle que soit sa nationalité.",
+      "La loi s’applique à tous. Le Code civil, promulgué par Napoléon Bonaparte en 1804, fixe les règles entre les personnes ; le Code pénal définit les infractions et leurs peines.",
+      "Les droits fondamentaux sont garantis par la Constitution de 1958 et son préambule, la DDHC de 1789, le préambule de la Constitution de 1946, la Charte de l’environnement de 2004 et des textes internationaux comme la Convention européenne des droits de l’homme (CEDH).",
+      "Pour connaître les lois : legifrance.gouv.fr ; pour comprendre les institutions : vie-publique.fr."
+    ],
+    "keyPoints": [
+      "Code civil : 1804, Napoléon Bonaparte",
+      "Sources : Constitution 1958, DDHC 1789, préambule 1946, Charte de l’environnement 2004, CEDH",
+      "Lois en ligne : legifrance.gouv.fr"
+    ],
+    "summary_en": "Citizenship means rights and duties; a few (voting, national defence, jury service) are for French citizens only, but most apply to everyone living in France. Fundamental rights come from the 1958 Constitution, the 1789 Declaration, the 1946 preamble, the 2004 Environment Charter and treaties such as the ECHR. The Civil Code dates from 1804."
+  },
+  {
+    "id": "lec-drt-02",
+    "section": "Droits et devoirs",
+    "title": "Liberté de choix, de pensée et de religion",
+    "page": 26,
+    "body": [
+      "La liberté de choix permet à chacun de décider de son mode de vie, de ses relations et de ses projets, dans les limites de la loi. Elle découle de l’article 4 de la DDHC.",
+      "La liberté de pensée et de conscience est totale : chacun peut croire, réfléchir, douter sans contrainte. L’article 10 de la DDHC précise que nul ne doit être inquiété pour ses opinions, même religieuses, tant que leur expression ne trouble pas l’ordre public.",
+      "On est donc libre de choisir sa religion et de la pratiquer, de croire en un ou plusieurs dieux, ou de ne pas croire. Même en prison, on garde la liberté de culte.",
+      "Chacun peut aussi adhérer librement à un parti politique."
+    ],
+    "keyPoints": [
+      "Liberté de pensée : totale",
+      "DDHC art. 10 : liberté d’opinion, même religieuse",
+      "Les détenus gardent leur liberté de culte"
+    ],
+    "summary_en": "Everyone may choose their way of life within the law. Freedom of thought and conscience is absolute; Article 10 of the 1789 Declaration protects opinions, including religious ones, as long as public order is respected. Prisoners keep freedom of worship, and anyone may join a political party."
+  },
+  {
+    "id": "lec-drt-03",
+    "section": "Droits et devoirs",
+    "title": "Liberté d’expression et liberté de la presse",
+    "page": 26,
+    "body": [
+      "Chacun est libre d’exprimer ses idées, dans les limites fixées par la loi. Les appels à la violence, les insultes, les menaces et les propos discriminatoires sont interdits, y compris sur les réseaux sociaux.",
+      "L’article 11 de la DDHC fait de la libre communication des pensées et des opinions un droit très précieux. La presse est donc libre : les journalistes peuvent informer et donner leur avis, même sur des institutions, des personnalités ou des religions.",
+      "La presse reste encadrée : publier des propos diffamatoires, inciter à des crimes ou contester des crimes contre l’humanité expose à des poursuites.",
+      "En résumé, on ne peut pas tout dire publiquement : injures, diffamation, provocation à la haine et apologie de crimes contre l’humanité sont interdites."
+    ],
+    "keyPoints": [
+      "DDHC art. 11 : libre communication des pensées et des opinions",
+      "Presse libre mais encadrée par la loi",
+      "Haine et violence interdites, en ligne comme ailleurs"
+    ],
+    "summary_en": "Free expression is protected (Article 11 of the 1789 Declaration) but limited by law: insults, threats, defamation, incitement to hatred or violence and glorifying crimes against humanity are banned, online too. The press is free to report and comment, including on religions, within those limits."
+  },
+  {
+    "id": "lec-drt-04",
+    "section": "Droits et devoirs",
+    "title": "La liberté d’aller et venir",
+    "page": 27,
+    "body": [
+      "Tout citoyen peut circuler librement en France et dans l’Union européenne, et entrer ou sortir du territoire. Les mineurs qui voyagent sans leurs parents ont besoin d’une autorisation de sortie du territoire.",
+      "L’espace Schengen supprime les contrôles aux frontières intérieures. Il réunit 23 pays de l’Union et 4 pays associés : Norvège, Islande, Suisse et Liechtenstein.",
+      "Il existe des exceptions : les détenus pendant leur peine ; les étrangers non européens, soumis aux conditions d’entrée fixées par chaque État (visas), qui doivent avoir un titre de séjour à l’expiration de leur visa ; et les crises exceptionnelles, comme l’état d’urgence, pendant lesquelles l’État peut restreindre les déplacements."
+    ],
+    "keyPoints": [
+      "Autorisation de sortie du territoire pour les mineurs voyageant seuls",
+      "Schengen : 23 pays de l’UE + 4 associés",
+      "Restrictions possibles : prison, visas, état d’urgence"
+    ],
+    "summary_en": "Citizens may move freely within France and the EU; minors travelling without parents need an exit authorisation. The Schengen area (23 EU states plus Norway, Iceland, Switzerland, Liechtenstein) has no internal border checks. Exceptions: prisoners, non-EU nationals (visa and residence permit rules) and emergencies."
+  },
+  {
+    "id": "lec-drt-05",
+    "section": "Droits et devoirs",
+    "title": "Vie privée et dignité humaine",
+    "page": 28,
+    "body": [
+      "Le respect de la vie privée est garanti par la Constitution, et le juge judiciaire y veille. Il comprend le secret médical, la protection de l’intimité (relations amoureuses, orientation sexuelle), le droit à l’image et des limites à la surveillance, comme les écoutes.",
+      "Il est interdit de photographier, filmer ou enregistrer quelqu’un sans son accord dans un lieu privé, ou dans un lieu public où il pouvait penser ne pas être observé. En cas d’atteinte, on peut porter plainte auprès de la police ou de la gendarmerie.",
+      "La dignité humaine, inscrite dans le préambule de 1946, signifie qu’une personne ne doit jamais être traitée comme un objet. La Charte des droits fondamentaux de l’UE cite cinq droits essentiels : la dignité, la vie, l’intégrité du corps et de l’esprit, l’interdiction de la torture et l’interdiction de l’esclavage et du travail forcé.",
+      "Faire travailler quelqu’un sans le payer, par exemple, est une atteinte à sa dignité."
+    ],
+    "keyPoints": [
+      "Vie privée : secret médical, intimité, droit à l’image",
+      "Atteinte → plainte auprès de la police ou de la gendarmerie",
+      "Dignité : interdiction de la torture, de l’esclavage, du travail forcé"
+    ],
+    "summary_en": "Privacy is constitutionally protected: medical confidentiality, intimacy and image rights; filming or recording someone without consent in private settings is illegal, and you can file a complaint with police. Human dignity means no one may be treated as an object; torture, slavery and forced or unpaid labour are forbidden."
+  },
+  {
+    "id": "lec-drt-06",
+    "section": "Droits et devoirs",
+    "title": "Disposer de son corps",
+    "page": 29,
+    "body": [
+      "Chacun fait ses propres choix sur son corps, notamment médicaux. Toute atteinte est interdite et sanctionnée : viol, mutilation, stérilisation forcée, excision…",
+      "On peut refuser un traitement ou un acte médical. En revanche, certaines vaccinations sont obligatoires pour les enfants.",
+      "La contraception est un droit, y compris pour les mineurs. Depuis le 8 mars 2024, la liberté de recourir à l’IVG (avortement) est garantie par la Constitution, y compris pour une mineure, dans les conditions fixées par la loi.",
+      "La loi de bioéthique du 2 août 2021 ouvre la PMA à toutes les femmes : couples hétérosexuels, couples de femmes et femmes seules. La gestation pour autrui (GPA) reste interdite : c’est un délit."
+    ],
+    "keyPoints": [
+      "Excision, mutilations, stérilisation forcée : interdites",
+      "IVG inscrite dans la Constitution le 8 mars 2024",
+      "PMA pour toutes depuis 2021 · GPA interdite"
+    ],
+    "summary_en": "Everyone decides about their own body; mutilation, excision and forced sterilisation are crimes. Patients may refuse treatment, but some child vaccinations are compulsory. Contraception is a right, abortion has been in the Constitution since 8 March 2024, assisted reproduction is open to all women since 2021, and surrogacy is illegal."
+  },
+  {
+    "id": "lec-drt-07",
+    "section": "Droits et devoirs",
+    "title": "Sûreté et accès à la justice",
+    "page": 29,
+    "body": [
+      "Le droit à la sûreté protège contre toute arrestation ou détention arbitraire. Toute privation de liberté est contrôlée par un juge.",
+      "La police et la gendarmerie maintiennent l’ordre, enquêtent et protègent. Sous le contrôle du juge, elles peuvent arrêter, interroger ou fouiller. En garde à vue, la personne apprend pourquoi elle est arrêtée et a le droit de se taire, d’avoir un avocat et de prévenir un proche.",
+      "Chacun a droit à un procès équitable, devant des juges indépendants et impartiaux, avec un avocat. La présomption d’innocence s’applique jusqu’à une condamnation définitive, et les peines doivent être prévues par la loi et proportionnées.",
+      "Des aides existent : l’aide juridictionnelle (l’État paie l’avocat des personnes aux revenus modestes), le Défenseur des droits (créé en 2011, pour les litiges avec l’administration et les discriminations) et les maisons de justice et du droit (conseils gratuits)."
+    ],
+    "keyPoints": [
+      "Garde à vue : droit au silence, à un avocat, de prévenir un proche",
+      "Présomption d’innocence jusqu’à condamnation définitive",
+      "Aide juridictionnelle · Défenseur des droits (2011)"
+    ],
+    "summary_en": "No one may be arrested or detained arbitrarily; a judge oversees any deprivation of liberty. In police custody you have the right to silence, a lawyer and to inform a relative. Everyone is presumed innocent and entitled to a fair trial. Help: legal aid, the Défenseur des droits (since 2011) and free legal advice centres."
+  },
+  {
+    "id": "lec-drt-08",
+    "section": "Droits et devoirs",
+    "title": "Se réunir, manifester, s’associer",
+    "page": 30,
+    "body": [
+      "Toute personne peut se réunir pacifiquement pour débattre ou défendre des intérêts communs. Le maire ou le préfet peut limiter ce droit en cas de risque de troubles graves, sous le contrôle du juge.",
+      "Manifester est une forme traditionnelle d’expression collective en France. Une manifestation doit être déclarée à l’avance à l’administration, avec son parcours et ses organisateurs.",
+      "La loi du 1er juillet 1901 permet de créer une association ou d’en rejoindre une. Une association qui ne respecte pas les principes républicains peut être dissoute.",
+      "Chacun a aussi le droit de vivre dans un environnement équilibré et respectueux de la santé, selon la Charte de l’environnement de 2004, intégrée à la Constitution."
+    ],
+    "keyPoints": [
+      "Manifestation : déclaration préalable obligatoire",
+      "Associations : loi du 1er juillet 1901",
+      "Droit à un environnement sain : Charte de 2004"
+    ],
+    "summary_en": "Peaceful assembly is a right, though authorities may restrict it for serious public-order risks. Demonstrations must be declared in advance with route and organisers. The 1901 law guarantees freedom of association; groups rejecting republican principles can be dissolved. The 2004 Environment Charter guarantees a healthy environment."
+  },
+  {
+    "id": "lec-drt-09",
+    "section": "Droits et devoirs",
+    "title": "Contraventions, délits, crimes",
+    "page": 32,
+    "body": [
+      "Toute personne vivant en France doit respecter les lois. Les infractions sont classées en trois catégories selon leur gravité.",
+      "Les contraventions sont les moins graves : un excès de vitesse, du tapage nocturne… Elles sont punies d’une amende, jamais de prison, et jugées par le tribunal de police.",
+      "Les délits sont plus graves : vol, fraude fiscale, harcèlement moral, agression sexuelle, homicide involontaire… Ils sont punis d’une amende d’au moins 3 750 € et jusqu’à 10 ans de prison, et jugés par le tribunal correctionnel.",
+      "Les crimes sont les plus graves : braquage, viol, meurtre, assassinat, terrorisme… Ils peuvent mener à la réclusion criminelle à perpétuité et sont jugés par la cour d’assises ou la cour criminelle. Certaines condamnations entraînent aussi la perte du droit de vote pendant plusieurs années."
+    ],
+    "keyPoints": [
+      "Contravention → amende → tribunal de police",
+      "Délit → jusqu’à 10 ans → tribunal correctionnel",
+      "Crime → jusqu’à la perpétuité → cour d’assises ou cour criminelle"
+    ],
+    "summary_en": "Offences come in three tiers: contraventions (fines only, police court), délits (fines from €3,750 and up to 10 years' prison, criminal court) and crimes (up to life imprisonment, assize or criminal court). Serious convictions can also remove voting rights for years."
+  },
+  {
+    "id": "lec-drt-10",
+    "section": "Droits et devoirs",
+    "title": "Respecter les institutions et les symboles",
+    "page": 33,
+    "body": [
+      "Respecter les institutions, c’est reconnaître l’autorité de l’État, des collectivités et de la justice, et respecter les agents publics, les élus et les juges dans leurs fonctions.",
+      "Le Code pénal punit plus sévèrement les violences contre les personnes chargées d’une mission de service public : policiers, gendarmes, juges, enseignants… L’outrage envers elles est aussi sanctionné (article 433-5 du Code pénal), encore plus s’il vise un policier, un magistrat ou un élu.",
+      "Refuser d’obéir à un ordre d’un policier ou d’un gendarme est un délit.",
+      "L’outrage au drapeau tricolore ou à l’hymne national est puni, notamment lors d’une manifestation publique. Enfin, chacun doit respecter les décisions de justice : c’est le principe de l’État de droit."
+    ],
+    "keyPoints": [
+      "Agresser un policier, un juge ou un enseignant : peines aggravées",
+      "Refus d’obtempérer : délit",
+      "Outrage au drapeau ou à la Marseillaise : puni"
+    ],
+    "summary_en": "Citizens must respect institutions, public officials, elected representatives and judges. Attacks on or insults to people serving the public (police, judges, teachers) carry heavier penalties, refusing a police order is an offence, insulting the flag or anthem is punishable, and court decisions must be obeyed."
+  },
+  {
+    "id": "lec-drt-11",
+    "section": "Droits et devoirs",
+    "title": "Voter et payer ses impôts",
+    "page": 34,
+    "body": [
+      "Être Français, c’est partager les valeurs de liberté, d’égalité et de fraternité et s’engager à les respecter au quotidien.",
+      "Le vote n’est pas obligatoire en France, contrairement à certains pays, mais c’est un devoir civique important : il donne leur légitimité aux élus. Et tout citoyen doit respecter les résultats des élections, quelles que soient ses opinions.",
+      "Financer les services publics est un devoir constitutionnel (article 13 de la DDHC) : chacun contribue selon ses moyens. Ce devoir concerne tous les résidents, pas seulement les Français.",
+      "Chaque année, toute personne majeure qui vit en France et n’est plus rattachée au foyer fiscal de ses parents doit déclarer tous ses revenus et payer ses impôts. Une fausse déclaration est sanctionnée."
+    ],
+    "keyPoints": [
+      "Voter : pas obligatoire, mais un devoir civique",
+      "Respecter les résultats électoraux",
+      "DDHC art. 13 : chacun contribue selon ses moyens ; déclaration de revenus annuelle"
+    ],
+    "summary_en": "Voting is not compulsory but is a civic duty, and election results must be respected. Funding public services is a constitutional duty (Article 13 of the 1789 Declaration) for all residents: every adult no longer in their parents' tax household must declare all income each year and pay taxes; false declarations are punished."
+  },
+  {
+    "id": "lec-drt-12",
+    "section": "Droits et devoirs",
+    "title": "Défendre le pays et protéger l’environnement",
+    "page": 35,
+    "body": [
+      "La défense nationale repose sur une armée de métier et sur la dissuasion nucléaire. Le service militaire obligatoire a été supprimé en 1997.",
+      "Dès 16 ans, les jeunes Français doivent se faire recenser à la mairie, puis participer à la Journée Défense et Citoyenneté (JDC), qui présente les missions des armées.",
+      "Depuis le 1er janvier 2026, un service militaire volontaire (SMV) de 8 mois s’adresse aux 18-25 ans, français ou étrangers, éloignés de l’emploi. Il existe aussi plusieurs réserves (militaire, police, citoyenne, sanitaire). En cas de crise ou de guerre, tout citoyen peut être appelé à défendre le pays.",
+      "Depuis 2004, la Charte de l’environnement impose à chacun de participer à la préservation et à l’amélioration de l’environnement, par égalité (un environnement sain pour tous) et par fraternité envers les générations futures."
+    ],
+    "keyPoints": [
+      "Fin du service militaire obligatoire : 1997",
+      "Recensement à 16 ans → Journée Défense et Citoyenneté",
+      "Service militaire volontaire (8 mois) depuis le 1er janvier 2026"
+    ],
+    "summary_en": "Defence relies on a professional army and nuclear deterrence; conscription ended in 1997. At 16, young people register at the town hall for the Defence and Citizenship Day. Since 1 January 2026 there is an 8-month voluntary military service for 18-25s. The 2004 Environment Charter makes protecting the environment everyone's duty."
+  },
+  {
+    "id": "lec-drt-13",
+    "section": "Droits et devoirs",
+    "title": "Éduquer, transmettre, s’entraider",
+    "page": 36,
+    "body": [
+      "L’instruction est obligatoire de 3 à 16 ans, dès la rentrée de l’année où l’enfant a 3 ans. Les parents qui ne respectent pas cette obligation peuvent être poursuivis.",
+      "Transmettre les valeurs de la République, dont la laïcité, n’est pas seulement le rôle de l’école : les parents en sont les premiers acteurs. Les parents étrangers s’engagent aussi à éduquer leurs enfants dans le respect de ces valeurs et à les aider à s’intégrer, notamment par la langue française (loi du 26 janvier 2024).",
+      "La fraternité se traduit aussi en droit : chacun doit porter secours à une personne en danger s’il peut le faire sans se mettre lui-même en péril. La non-assistance à personne en danger est un délit. Témoin d’un accident grave ? Il faut prévenir les secours.",
+      "Au-delà de la loi, l’entraide et l’engagement associatif renforcent le lien social."
+    ],
+    "keyPoints": [
+      "Instruction obligatoire de 3 à 16 ans",
+      "Les parents transmettent les valeurs républicaines",
+      "Non-assistance à personne en danger : délit"
+    ],
+    "summary_en": "Schooling is compulsory from 3 to 16. Parents are the first to pass on republican values, and foreign parents commit to raising their children in those values and helping them learn French (law of 26 January 2024). Failing to help a person in danger, when you can do so safely, is an offence."
+  }
+]

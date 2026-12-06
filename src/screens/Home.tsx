@@ -12,6 +12,8 @@ interface Props {
   onMistakes: () => void;
   onReset: () => void;
   onCycleGoal: () => void;
+  readingTotal: number;
+  onReading: () => void;
 }
 
 function greeting(p: Progress, streak: number, today: number, mistakes: number): { text: string; mood: Mood } {
@@ -32,7 +34,10 @@ export default function Home({
   onMistakes,
   onReset,
   onCycleGoal,
+  readingTotal,
+  onReading,
 }: Props) {
+  const readCount = progress.readIds.length;
   const [soundOn, toggleSound] = usePref(soundPref);
   const accuracy = progress.totalAnswered ? Math.round((progress.totalCorrect / progress.totalAnswered) * 100) : null;
   const streak = activeStreak(progress);
@@ -95,6 +100,17 @@ export default function Home({
             <span className="mode-text">
               <span className="mode-title">Entraînement</span>
               <span className="mode-sub">Par thème · +10 XP par bonne réponse</span>
+            </span>
+          </button>
+          <button className="mode-card mode-purple" onClick={onReading} disabled={readingTotal === 0}>
+            <span className="mode-icon" aria-hidden="true">
+              📖
+            </span>
+            <span className="mode-text">
+              <span className="mode-title">Lecture</span>
+              <span className="mode-sub">
+                Livret du citoyen · {Math.min(readCount, readingTotal)}/{readingTotal} pages lues
+              </span>
             </span>
           </button>
           <button className="mode-card mode-orange" onClick={onMistakes} disabled={mistakesAvailable === 0}>

@@ -2,7 +2,11 @@ import { useEffect, useRef, useState } from 'react';
 import { QUESTIONS, QUESTION_BY_ID } from './data';
 import type { Mode, Question } from './types';
 import { EXAM_SIZE, filterQuestions, isCorrect, makeItems, scoreExam, type DrillFilter, type ExamResult, type SessionItem } from './lib/quiz';
-import { addXp, clearProgress, cycleGoal, emptyProgress, loadProgress, recordAnswers, recordExam, saveProgress, type Progress } from './lib/storage';
+import { addXp, clearProgress, cycleGoal, emptyProgress, loadProgress, markRead, recordAnswers, recordExam, saveProgress, setArchived, type Progress } from './lib/storage';
+import { READING } from './data/reading';
+import type { ReadingCard } from './types';
+import ReadingHub, { type SectionFilter } from './screens/ReadingHub';
+import Reader, { READ_XP } from './screens/Reader';
 import { sfx } from './lib/sound';
 
 /** Exam XP: 2 per correct answer + 25 for passing. */
@@ -18,7 +22,9 @@ type Screen =
   | { name: 'drill-setup' }
   | { name: 'practice'; mode: 'drill' | 'mistakes'; items: SessionItem[]; run: number }
   | { name: 'exam'; items: SessionItem[]; run: number }
-  | { name: 'exam-results'; result: ExamResult };
+  | { name: 'exam-results'; result: ExamResult }
+  | { name: 'reading' }
+  | { name: 'reader'; queue: ReadingCard[]; start: number; run: number };
 
 const ALL_FILTER: DrillFilter = { theme: 'all', type: 'all' };
 
@@ -26,6 +32,7 @@ export default function App() {
   const [progress, setProgress] = useState<Progress>(loadProgress);
   const [screen, setScreen] = useState<Screen>({ name: 'home' });
   const [drillFilter, setDrillFilter] = useState<DrillFilter>(ALL_FILTER);
+  const [readingFilter, setReadingFilter] = useState<SectionFilter>('all');
   const run = useRef(0);
   const screenRef = useRef(screen);
   screenRef.current = screen;
@@ -119,6 +126,37 @@ export default function App() {
           onMistakes={() => startMistakes()}
           onReset={reset}
           onCycleGoal={() => setProgress(cycleGoal)}
+          readingTotal={READING.length}
+          onReading={() => open({ name: 'reading' })}
+        />
+      );
+    case 'reading':
+      return (
+        <ReadingHub
+          cards={READING}
+          progress={progress}
+          filter={readingFilter}
+          onFilter={setReadingFilter}
+          onOpen={(queue, start) => setScreen({ name: 'reader', queue, start, run: ++run.current })}
+          onUnarchive={(id) => setProgress((p) => setArchived(p, id, false))}
+          onExit={goHome}
+        />
+      );
+    case 'reader':
+      return (
+        <Reader
+          key={screen.run}
+          queue={screen.queue}
+          start={screen.start}
+          progress={progress}
+          onRead={(id, firstTime) => setProgress((p) => addXp(markRead(p, id), firstTime ? READ_XP : 0))}
+          onArchive={(id, archived) => setProgress((p) => setArchived(p, id, archived))}
+          onPractice={(theme) => startDrill({ theme, type: 'all' })}
+          onBack={() => {
+            setScreen({ name: 'reading' });
+            window.scrollTo(0, 0);
+          }}
+          onExit={goHome}
         />
       );
     case 'drill-setup':

@@ -29,6 +29,10 @@ export interface Progress {
   /** XP earned per local day (YYYY-MM-DD), last 30 days */
   dailyXp: Record<string, number>;
   dailyGoal: number;
+  /** reading cards marked as read */
+  readIds: string[];
+  /** reading cards hidden from the reading queue */
+  archivedIds: string[];
 }
 
 export const DAILY_GOALS = [20, 50, 100, 200];
@@ -44,6 +48,8 @@ export const emptyProgress = (): Progress => ({
   xp: 0,
   dailyXp: {},
   dailyGoal: 50,
+  readIds: [],
+  archivedIds: [],
 });
 
 function safeGet(key: string): string | null {
@@ -79,6 +85,8 @@ export function loadProgress(): Progress {
       xp: typeof p.xp === 'number' ? p.xp : 0,
       dailyXp: p.dailyXp ?? {},
       dailyGoal: typeof p.dailyGoal === 'number' ? p.dailyGoal : base.dailyGoal,
+      readIds: Array.isArray(p.readIds) ? p.readIds : [],
+      archivedIds: Array.isArray(p.archivedIds) ? p.archivedIds : [],
     };
   } catch {
     return emptyProgress();
@@ -148,6 +156,19 @@ export function recordAnswers(
 
 export function recordExam(p: Progress, rec: Omit<ExamRecord, 'date'>): Progress {
   return { ...p, exams: [...p.exams, { ...rec, date: new Date().toISOString() }].slice(-20) };
+}
+
+/* ---------- reading ---------- */
+
+/** Marks a card as read (counts as studying today for the streak). */
+export function markRead(p: Progress, id: string): Progress {
+  const readIds = p.readIds.includes(id) ? p.readIds : [...p.readIds, id];
+  return { ...p, readIds, streak: bumpStreak(p.streak) };
+}
+
+export function setArchived(p: Progress, id: string, archived: boolean): Progress {
+  const rest = p.archivedIds.filter((x) => x !== id);
+  return { ...p, archivedIds: archived ? [...rest, id] : rest };
 }
 
 /* ---------- XP, levels, daily goal ---------- */

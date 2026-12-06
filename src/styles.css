@@ -22,6 +22,9 @@
   --orange: #ff7a1a;
   --orange-shade: #d65c00;
   --orange-soft: #ffeedf;
+  --purple: #8b5cf6;
+  --purple-shade: #6d3fd6;
+  --purple-soft: #f1ebff;
   --on-colour: #ffffff;
 
   --radius: 16px;
@@ -54,6 +57,9 @@
     --orange: #ff8a33;
     --orange-shade: #c75f12;
     --orange-soft: #36220f;
+    --purple: #a07cff;
+    --purple-shade: #7451d6;
+    --purple-soft: #261d3d;
     color-scheme: dark;
   }
 }
@@ -1242,4 +1248,259 @@ p {
     animation: none !important;
     transition: none !important;
   }
+}
+
+/* ---------- reading (Livret du citoyen) ---------- */
+
+.mode-purple {
+  --c: var(--purple);
+  --shade: var(--purple-shade);
+}
+
+.chip-good {
+  background: var(--green-soft);
+  color: var(--green);
+}
+
+.fat-bar-fill.green {
+  background: var(--green);
+}
+
+.read-hero {
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  margin-bottom: 14px;
+}
+
+.read-hero-sub {
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.section-chips {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 2px 16px 8px;
+  margin: 0 -16px;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.section-chips::-webkit-scrollbar {
+  display: none;
+}
+
+.sec-chip {
+  flex: none;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 2px solid var(--border);
+  background: var(--surface);
+  font-weight: 800;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.sec-chip.is-on {
+  border-color: var(--purple);
+  background: var(--purple-soft);
+  color: var(--purple);
+}
+
+.sec-count {
+  font-size: 12px;
+  font-weight: 700;
+  opacity: 0.7;
+}
+
+.list-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.list-head .link-btn {
+  font-size: 14px;
+}
+
+.page-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.page-list li {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+}
+
+.page-row {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  padding: 10px 14px;
+  text-align: left;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 3px 0 var(--border-shade);
+  margin-bottom: 3px;
+}
+
+.page-row:active {
+  transform: translateY(3px);
+  box-shadow: 0 0 0 var(--border-shade);
+}
+
+.page-dot {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2.5px solid var(--border-shade);
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  font-weight: 900;
+  color: var(--on-colour);
+}
+
+.page-dot.is-read {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+.page-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.page-title {
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.page-meta {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.unarchive {
+  flex: none;
+  padding: 0 12px;
+  border-radius: var(--radius);
+  border: 2px solid var(--purple);
+  background: var(--purple-soft);
+  color: var(--purple);
+  font-weight: 800;
+  font-size: 14px;
+  margin-bottom: 3px;
+}
+
+.empty {
+  text-align: center;
+  padding: 24px 0;
+}
+
+.reading {
+  animation: fade-in 0.25s ease;
+}
+
+.reading-title {
+  font-size: 25px;
+  line-height: 1.2;
+  font-weight: 900;
+  margin-bottom: 6px;
+  text-wrap: balance;
+}
+
+.reading-meta {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.reading-p {
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 500;
+  margin-bottom: 14px;
+  text-wrap: pretty;
+}
+
+.keypoints,
+.summary-en {
+  margin-top: 6px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: var(--gold-soft);
+  border: 2px solid var(--gold);
+}
+
+.keypoints h2,
+.summary-en h2 {
+  font-size: 15px;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+.keypoints ul {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.keypoints li {
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.summary-en {
+  margin-top: 12px;
+  background: var(--blue-soft);
+  border-color: var(--blue);
+  font-style: italic;
+}
+
+.reading-tools {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.reader-secondary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.reader-secondary .btn {
+  min-height: 48px;
+  font-size: 14px;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
 }
