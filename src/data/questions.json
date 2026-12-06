@@ -15,22 +15,502 @@
     "explanation_en": "France's motto is 'Liberté, Égalité, Fraternité', enshrined in Article 2 of the 1958 Constitution."
   },
   {
-    "id": "nat-val-024",
+    "id": "nat-val-002",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quelle est la langue officielle de la République française ?",
+    "options_fr": [
+      "Le français",
+      "L'anglais",
+      "Le latin",
+      "Le breton"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Selon l'article 2 de la Constitution de 1958, la langue de la République est le français.",
+    "explanation_en": "Under Article 2 of the 1958 Constitution, French is the official language of the Republic."
+  },
+  {
+    "id": "nat-val-003",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quel est le nom de l'hymne national français ?",
+    "options_fr": [
+      "La Marseillaise",
+      "Le Chant des partisans",
+      "L'Hymne à la joie",
+      "La Carmagnole"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La Marseillaise, composée en 1792 par Rouget de Lisle, est l'hymne national de la France.",
+    "explanation_en": "La Marseillaise, composed in 1792 by Rouget de Lisle, is France's national anthem."
+  },
+  {
+    "id": "nat-val-004",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quelles sont les couleurs du drapeau français, dans l'ordre depuis la hampe (le mât) ?",
+    "options_fr": [
+      "Bleu, blanc, rouge",
+      "Rouge, blanc, bleu",
+      "Blanc, bleu, rouge",
+      "Bleu, rouge, blanc"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'emblème national est le drapeau tricolore bleu, blanc, rouge (article 2 de la Constitution).",
+    "explanation_en": "The national flag is blue, white, and red starting from the hoist."
+  },
+  {
+    "id": "nat-val-005",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quelle figure féminine symbolise la République française dans les mairies ?",
+    "options_fr": [
+      "Marianne",
+      "Jeanne d'Arc",
+      "Geneviève",
+      "Olympe de Gouges"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Marianne, coiffée du bonnet phrygien, incarne la République française et ses valeurs ; son buste figure dans toutes les mairies.",
+    "explanation_en": "Marianne, wearing the Phrygian cap, symbolizes the French Republic and appears in every town hall."
+  },
+  {
+    "id": "nat-val-006",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quel animal est un emblème traditionnel de la France ?",
+    "options_fr": [
+      "Le coq gaulois",
+      "L'aigle royal",
+      "Le lion",
+      "Le loup"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le coq est un emblème historique et sportif traditionnel de la France.",
+    "explanation_en": "The Gallic rooster (coq gaulois) is a traditional emblem of France."
+  },
+  {
+    "id": "nat-val-007",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quelle est la date de la fête nationale française ?",
+    "options_fr": [
+      "Le 14 juillet",
+      "Le 8 mai",
+      "Le 11 novembre",
+      "Le 1er mai"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La fête nationale est célébrée le 14 juillet, en mémoire de la prise de la Bastille (1789) et de la Fête de la Fédération (1790).",
+    "explanation_en": "Bastille Day is celebrated on July 14."
+  },
+  {
+    "id": "nat-val-008",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Que dit l'article 1er de la Constitution de 1958 sur la République française ?",
+    "options_fr": [
+      "La France est une République indivisible, laïque, démocratique et sociale",
+      "La France est une fédération de régions autonomes",
+      "La France est une monarchie parlementaire",
+      "La France reconnaît une religion officielle d'État"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'article 1er dispose que la France est une République indivisible, laïque, démocratique et sociale, assurant l'égalité devant la loi de tous les citoyens.",
+    "explanation_en": "Article 1 defines France as an indivisible, secular, democratic, and social Republic."
+  },
+  {
+    "id": "nat-val-009",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quel texte est considéré comme le texte fondateur de la laïcité en France ?",
+    "options_fr": [
+      "La loi du 9 décembre 1905 concernant la séparation des Églises et de l'État",
+      "L'édit de Nantes de 1598",
+      "Le Code civil de 1804",
+      "Le traité de Rome de 1957"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La loi du 9 décembre 1905 établit la séparation des Églises et de l'État et garantit la liberté de conscience et le libre exercice des cultes.",
+    "explanation_en": "The December 9, 1905 law on the separation of Church and State is the foundational text of French laïcité."
+  },
+  {
+    "id": "nat-val-010",
     "theme": "Principes et valeurs de la République",
     "type": "knowledge",
     "question_fr": "Selon le principe de laïcité, que signifie la neutralité de l'État ?",
     "options_fr": [
       "L'État ne reconnaît, ne salarie ni ne subventionne aucun culte, et garantit la liberté de conscience",
-      "L'État interdit toute pratique religieuse sur le territoire",
+      "L'État interdit toute croyance religieuse sur le territoire",
       "L'État finance uniquement les religions historiques",
-      "Les usagers des services publics n'ont aucun droit d'expression"
+      "Les usagers des services publics perdent leur liberté de conscience"
     ],
     "correctIndex": 0,
-    "explanation_fr": "La laïcité repose sur la séparation des Églises et de l'État (loi de 1905) et l'article 1er de la Constitution : l'État est neutre et garantit le libre exercice des cultes.",
-    "explanation_en": "Laïcité centers on state neutrality, separation of church and state (1905 law), and freedom of conscience/worship."
+    "explanation_fr": "L'État est neutre : il n'a pas de religion officielle et assure l'égalité de tous devant la loi quelle que soit leur croyance ou absence de croyance.",
+    "explanation_en": "State neutrality means the state favors or funds no religion and guarantees freedom of conscience for all."
+  },
+  {
+    "id": "nat-val-011",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quel jour célèbre-t-on officiellement la Journée nationale de la laïcité en France ?",
+    "options_fr": [
+      "Le 9 décembre",
+      "Le 14 juillet",
+      "Le 8 mars",
+      "Le 21 juin"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le 9 décembre commémore l'adoption de la loi du 9 décembre 1905 sur la séparation des Églises et de l'État.",
+    "explanation_en": "December 9 marks the anniversary of the 1905 law separating Church and State."
+  },
+  {
+    "id": "nat-val-012",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Une personne peut-elle changer librement de religion ou ne pas en avoir en France ?",
+    "options_fr": [
+      "Oui, la liberté de conscience garantit le droit de croire, de ne pas croire ou de changer de religion",
+      "Non, la religion déclarée à la naissance est définitive",
+      "Uniquement sur autorisation du préfet",
+      "Uniquement à partir de 25 ans"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La liberté de conscience implique le droit de pratiquer une religion, de ne pas en avoir ou d'en changer librement.",
+    "explanation_en": "Freedom of conscience guarantees the right to practice a religion, have none, or change religion freely."
+  },
+  {
+    "id": "nat-val-013",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quel symbole religieux peut être porté dans une école publique par un élève dans le respect de la laïcité ?",
+    "options_fr": [
+      "Un signe discret qui ne manifeste pas ostensiblement une appartenance religieuse",
+      "Tout signe ou vêtement religieux ostensible sans limite",
+      "Uniquement les symboles des religions reconnues par la commune",
+      "Aucun bijou d'aucune sorte"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La loi du 15 mars 2004 interdit les signes ou tenues manifestant ostensiblement une appartenance religieuse dans les écoles, collèges et lycées publics, mais autorise les signes discrets.",
+    "explanation_en": "Under the 2004 law, conspicuous religious symbols are barred in public K-12 schools, whereas discreet signs are permitted."
+  },
+  {
+    "id": "nat-val-014",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quelle institution ou personne doit rester strictement neutre en matière de religion dans les services publics ?",
+    "options_fr": [
+      "Les agents publics et fonctionnaires dans l'exercice de leurs fonctions",
+      "Uniquement les ministres du gouvernement",
+      "Uniquement les usagers qui entrent dans une mairie",
+      "Uniquement les entreprises privées"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les agents publics sont soumis à un devoir strict de neutralité religieuse, politique et philosophique dans l'exercice de leur mission.",
+    "explanation_en": "Public servants must maintain strict religious neutrality while carrying out their duties."
+  },
+  {
+    "id": "nat-val-015",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quel terme désigne précisément la haine ou les préjugés envers les personnes juives ?",
+    "options_fr": [
+      "L'antisémitisme",
+      "Le chauvinisme",
+      "Le régionalisme",
+      "L'abstentionnisme"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'antisémitisme désigne l'hostilité, la haine ou les discriminations dirigées contre les Juifs ; c'est un délit réprimé par la loi française.",
+    "explanation_en": "Antisemitism is hostility, prejudice, or discrimination against Jewish people and is a criminal offense in France."
+  },
+  {
+    "id": "nat-val-016",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Que signifie le principe d'égalité en droit français ?",
+    "options_fr": [
+      "Tous les citoyens ont les mêmes droits et les mêmes devoirs devant la loi, sans distinction d'origine, de race ou de religion",
+      "Tous les citoyens perçoivent exactement le même salaire",
+      "Les règles de droit varient selon le quartier de résidence",
+      "Seuls les personnes nées en France bénéficient de la protection de la loi"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'égalité devant la loi signifie que les mêmes règles s'appliquent à tous, sans privilège ni discrimination.",
+    "explanation_en": "Equality before the law means the same rights, duties, and legal rules apply to everyone without discrimination."
+  },
+  {
+    "id": "nat-val-017",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Qu'est-ce qui caractérise la fraternité comme valeur républicaine ?",
+    "options_fr": [
+      "La solidarité entre les citoyens, l'entraide et le sentiment d'appartenance à une même communauté nationale",
+      "L'obligation d'adhérer à un parti politique",
+      "La suppression de tout impôt",
+      "L'interdiction de créer des associations"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La fraternité se traduit concrètement par la solidarité nationale (Sécurité sociale, aides sociales, impôt progressif) et l'engagement citoyen.",
+    "explanation_en": "Fraternity expresses solidarity, mutual aid, and social cohesion within the national community."
+  },
+  {
+    "id": "nat-val-018",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "L'égalité entre les femmes et les hommes est-elle garantie en France ?",
+    "options_fr": [
+      "Oui, la Constitution et la loi garantissent l'égalité des droits civils, politiques et professionnels",
+      "Non, uniquement pour le droit de vote",
+      "Uniquement dans la fonction publique",
+      "Seulement avec l'accord du conjoint"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les femmes et les hommes ont strictement les mêmes droits en France dans la famille, au travail et dans la vie politique.",
+    "explanation_en": "Women and men have equal civil, political, and workplace rights under French law."
+  },
+  {
+    "id": "nat-val-019",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Que signifie le caractère « indivisible » de la République française ?",
+    "options_fr": [
+      "La souveraineté appartient au peuple français dans son ensemble et la même loi s'applique sur tout le territoire",
+      "La France ne peut pas signer de traités internationaux",
+      "Il n'existe ni communes ni départements",
+      "Une seule personne détient tous les pouvoirs"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'indivisibilité signifie qu'aucune fraction du peuple ni aucun individu ne peut s'attribuer l'exercice de la souveraineté et que l'unité juridique du territoire est garantie.",
+    "explanation_en": "Indivisibility means national sovereignty belongs to the entire French people as one body and uniform law applies nationwide."
+  },
+  {
+    "id": "nat-val-020",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "A-t-on le droit de brûler ou d'outrager publiquement le drapeau français ?",
+    "options_fr": [
+      "Non, l'outrage public au drapeau tricolore ou à l'hymne national est puni par la loi",
+      "Oui, sans aucune restriction",
+      "Oui, lors des manifestations sportives",
+      "Uniquement en dehors de Paris"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le Code pénal et le Code civil répriment l'outrage public commis envers l'hymne national ou le drapeau tricolore.",
+    "explanation_en": "Publicly desecrating or insulting the French flag or national anthem is punishable under French law."
+  },
+  {
+    "id": "nat-val-021",
+    "theme": "Principes et valeurs de la République",
+    "type": "situation",
+    "question_fr": "Un usager dans une mairie demande à être reçu uniquement par un agent du même sexe que lui. Que répond l'administration ?",
+    "options_fr": [
+      "Elle refuse, car le service public fonctionne selon les principes d'égalité et de neutralité sans distinction de sexe",
+      "Elle accepte systématiquement par courtoisie",
+      "Elle fait payer un supplément pour ce choix",
+      "Elle suspend le traitement de son dossier pendant un an"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "En vertu des principes d'égalité et de neutralité du service public, un usager ne peut pas choisir l'agent qui le reçoit en fonction de son sexe ou de sa religion.",
+    "explanation_en": "Public service users cannot demand a specific clerk based on gender or religion; services operate under equality and neutrality."
+  },
+  {
+    "id": "nat-val-022",
+    "theme": "Principes et valeurs de la République",
+    "type": "situation",
+    "question_fr": "Sur les réseaux sociaux, une personne publie des messages appelant à la haine contre un groupe en raison de son origine ou de sa religion. Est-ce protégé par la liberté d'expression ?",
+    "options_fr": [
+      "Non, l'incitation à la haine, à la discrimination ou à la violence est un délit puni par la loi",
+      "Oui, car internet est un espace sans règles juridiques",
+      "Oui, si le compte utilise un pseudonyme",
+      "Uniquement si moins de 100 personnes lisent le message"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La liberté d'expression est garantie par la loi, mais s'arrête là où commencent l'injure, la diffamation et la provocation à la haine ou à la discrimination.",
+    "explanation_en": "Freedom of expression does not protect hate speech or incitement to discrimination or violence online or offline."
+  },
+  {
+    "id": "nat-val-023",
+    "theme": "Principes et valeurs de la République",
+    "type": "situation",
+    "question_fr": "À l'hôpital public, un patient refuse d'être soigné par une femme médecin pour des raisons religieuses. Quelle est la règle ?",
+    "options_fr": [
+      "En dehors d'une urgence vitale, le libre choix du praticien ne doit pas perturber le fonctionnement du service public ni remettre en cause l'égalité entre professionnels",
+      "L'hôpital doit exclure les femmes médecins des gardes",
+      "Le patient est condamné immédiatement à une peine de prison",
+      "La laïcité interdit tout soin médical à l'hôpital public"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La charte de la laïcité dans les services publics rappelle que le fonctionnement du service et l'égalité femmes-hommes s'imposent, tout en garantissant la continuité des soins en cas d'urgence.",
+    "explanation_en": "Public hospitals uphold equality and service continuity; patients cannot discriminate against medical staff."
+  },
+  {
+    "id": "nat-val-024",
+    "theme": "Principes et valeurs de la République",
+    "type": "situation",
+    "question_fr": "Une entreprise privée refuse d'embaucher une candidate qualifiée uniquement parce qu'elle est une femme ou en raison de son nom de famille. Comment qualifie-t-on cet acte ?",
+    "options_fr": [
+      "Une discrimination prohibée et sanctionnée par le Code pénal et le Code du travail",
+      "Un simple choix commercial libre",
+      "Une pratique autorisée dans les entreprises de moins de 50 salariés",
+      "Une règle d'ancienneté"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Toute discrimination à l'embauche fondée sur le sexe, l'origine, le patronyme, la religion ou le handicap est illégale.",
+    "explanation_en": "Refusing to hire someone based on gender, origin, or surname is illegal discrimination."
+  },
+  {
+    "id": "nat-val-025",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Complétez les paroles de La Marseillaise : « Allons enfants de la Patrie, le jour de gloire est... »",
+    "options_fr": [
+      "Arrivé !",
+      "Levé !",
+      "Venu !",
+      "Éclairé !"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le premier vers de La Marseillaise dit : « Allons enfants de la Patrie, le jour de gloire est arrivé ! ».",
+    "explanation_en": "The opening line of La Marseillaise ends with 'le jour de gloire est arrivé !'."
+  },
+  {
+    "id": "nat-val-026",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "En quelle année La Marseillaise a-t-elle été adoptée comme chant national (puis inscrite dans la Constitution de 1958) ?",
+    "options_fr": [
+      "1795 (sous la Convention, puis confirmée en 1879 et par la Constitution de 1958)",
+      "1848",
+      "1905",
+      "1945"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Composée en 1792, La Marseillaise a été déclarée chant national en 1795, réaffirmée sous la IIIe République en 1879 et consacrée par l'article 2 de la Constitution de 1958.",
+    "explanation_en": "Adopted as national song in 1795 and enshrined in the 1958 Constitution."
+  },
+  {
+    "id": "nat-val-027",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quel est le rôle de la loi de 1901 sur les associations ?",
+    "options_fr": [
+      "Garantir la liberté de créer et faire fonctionner des associations à but non lucratif librement, sans autorisation préalable",
+      "Interdire toute association culturelle ou sportive",
+      "Obliger les associations à verser un impôt sur le bénéfice",
+      "Subordonner toute association à l'accord du ministre de l'Intérieur"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La loi du 1er juillet 1901 consacre la liberté d'association, pilier essentiel de la vie démocratique et associative en France.",
+    "explanation_en": "The 1901 law guarantees freedom of association in France."
+  },
+  {
+    "id": "nat-val-028",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Que signifie le caractère « démocratique » de la République française ?",
+    "options_fr": [
+      "Le pouvoir provient du peuple par des élections libres, pluralistes et régulières et le respect des libertés publiques",
+      "Un seul parti politique est autorisé à se présenter",
+      "Les citoyens ne peuvent jamais contester une décision publique",
+      "Les dirigeants sont désignés par hérédité"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Une démocratie repose sur la souveraineté populaire, le pluralisme politique, des élections libres et le respect de l'État de droit.",
+    "explanation_en": "A democracy means power derives from the people through free elections, political pluralism, and the rule of law."
+  },
+  {
+    "id": "nat-val-029",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Que signifie le caractère « social » de la République française ?",
+    "options_fr": [
+      "L'État promeut la solidarité nationale, la protection sociale et l'accès aux services essentiels pour réduire les inégalités",
+      "L'État n'intervient jamais dans la protection de la santé ou du travail",
+      "Seules les personnes fortunées ont accès aux soins",
+      "La solidarité relève uniquement de la charité privée"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le caractère social de la République se manifeste par la Sécurité sociale, le droit du travail, les aides sociales et l'accès à l'école et aux soins.",
+    "explanation_en": "France being a 'social' Republic reflects national solidarity, social protection, and access to health, education, and welfare."
+  },
+  {
+    "id": "nat-val-030",
+    "theme": "Principes et valeurs de la République",
+    "type": "situation",
+    "question_fr": "Un groupe de personnes manifeste sur la voie publique en tenant des propos racistes et xénophobes. Quelle est la position de la République ?",
+    "options_fr": [
+      "Le racisme et la xénophobie sont contraires aux valeurs républicaines et punis par la loi pénale",
+      "Ces propos sont autorisés tant qu'ils sont prononcés dans la rue",
+      "La police doit protéger ces propos comme une opinion ordinaire",
+      "Seule l'injure privée est interdite, jamais en groupe"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La République rejette toute discrimination fondée sur l'origine, l'ethnie ou la race ; la provocation à la haine raciale est un délit.",
+    "explanation_en": "Racism and xenophobia contradict republican values and are punishable offenses under French law."
+  },
+  {
+    "id": "nat-val-031",
+    "theme": "Principes et valeurs de la République",
+    "type": "situation",
+    "question_fr": "Dans un service public, un collègue ou un usager refuse de serrer la main ou de travailler avec une personne en raison de son sexe. Que prévoit le cadre républicain ?",
+    "options_fr": [
+      "L'égalité entre les femmes et les hommes s'impose et tout refus fondé sur le sexe constitue une atteinte au principe d'égalité",
+      "Chacun peut imposer sa propre règle de séparation des sexes au guichet",
+      "L'égalité femmes-hommes ne s'applique qu'aux salaires",
+      "L'agent doit quitter son poste"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'égalité femmes-hommes est un principe fondamental dans les administrations et la vie professionnelle.",
+    "explanation_en": "Gender equality applies across public services and workplaces; discrimination based on sex is prohibited."
+  },
+  {
+    "id": "nat-val-032",
+    "theme": "Principes et valeurs de la République",
+    "type": "knowledge",
+    "question_fr": "Quel bonnet coiffe généralement Marianne comme symbole de liberté ?",
+    "options_fr": [
+      "Le bonnet phrygien",
+      "Le bicorne militaire",
+      "La couronne royale",
+      "Le chapeau melon"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le bonnet phrygien, porté par les affranchis dans l'Antiquité puis adopté par les révolutionnaires de 1789, symbolise la liberté.",
+    "explanation_en": "The Phrygian cap (bonnet phrygien) is a symbol of liberty associated with Marianne."
   },
   {
     "id": "nat-inst-001",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "À qui appartient la souveraineté nationale en France ?",
+    "options_fr": [
+      "Au peuple français",
+      "Au président de la République seul",
+      "Aux juges constitutionnels",
+      "Aux préfets des départements"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'article 3 de la Constitution dispose que « la souveraineté nationale appartient au peuple qui l'exerce par ses représentants et par la voie du référendum ».",
+    "explanation_en": "Article 3 of the Constitution states that national sovereignty belongs to the French people."
+  },
+  {
+    "id": "nat-inst-002",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Comment est désigné le président de la République française ?",
+    "options_fr": [
+      "Il est élu au suffrage universel direct par les citoyens pour 5 ans",
+      "Il est élu par les députés et les sénateurs",
+      "Il est nommé par le Premier ministre",
+      "Il est désigné par le Conseil constitutionnel"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Depuis 1962, le président de la République est élu au suffrage universel direct à deux tours, pour un mandat de 5 ans (quinquennat).",
+    "explanation_en": "The President is elected by direct universal suffrage for a 5-year term."
+  },
+  {
+    "id": "nat-inst-003",
     "theme": "Système institutionnel et politique",
     "type": "knowledge",
     "question_fr": "Qui nomme le Premier ministre en France ?",
@@ -38,14 +518,119 @@
       "Le président de la République",
       "Le président de l'Assemblée nationale",
       "Le président du Sénat",
-      "Les citoyens par suffrage universel direct"
+      "Les citoyens lors des élections municipales"
     ],
     "correctIndex": 0,
-    "explanation_fr": "En vertu de l'article 8 de la Constitution de la Ve République, le président de la République nomme le Premier ministre.",
-    "explanation_en": "Under Article 8 of the Fifth Republic Constitution, the President of the Republic appoints the Prime Minister."
+    "explanation_fr": "Conformément à l'article 8 de la Constitution, le président de la République nomme le Premier ministre et, sur proposition de celui-ci, les autres membres du gouvernement.",
+    "explanation_en": "Under Article 8 of the Constitution, the President appoints the Prime Minister."
   },
   {
-    "id": "nat-inst-050",
+    "id": "nat-inst-004",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Où réside et travaille officiellement le président de la République française ?",
+    "options_fr": [
+      "Au palais de l'Élysée (à Paris)",
+      "À l'hôtel de Matignon",
+      "Au palais Bourbon",
+      "Au palais du Luxembourg"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le palais de l'Élysée est la résidence officielle du président de la République ; Matignon est celle du Premier ministre.",
+    "explanation_en": "The Élysée Palace is the official residence of the French President (Matignon is the Prime Minister's residence)."
+  },
+  {
+    "id": "nat-inst-005",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "De quelles deux chambres le Parlement français est-il composé ?",
+    "options_fr": [
+      "L'Assemblée nationale et le Sénat",
+      "L'Assemblée nationale et le Conseil d'État",
+      "Le Sénat et la Cour des comptes",
+      "Le Conseil constitutionnel et le CESE"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le Parlement français comprend l'Assemblée nationale (palais Bourbon) et le Sénat (palais du Luxembourg).",
+    "explanation_en": "Parliament consists of the National Assembly and the Senate."
+  },
+  {
+    "id": "nat-inst-006",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Combien y a-t-il de députés à l'Assemblée nationale ?",
+    "options_fr": [
+      "577 députés",
+      "348 députés",
+      "101 députés",
+      "250 députés"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'Assemblée nationale compte 577 députés élus au suffrage universel direct pour 5 ans.",
+    "explanation_en": "There are 577 deputies in the National Assembly."
+  },
+  {
+    "id": "nat-inst-007",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Combien de sénateurs compte le Sénat français ?",
+    "options_fr": [
+      "348 sénateurs",
+      "577 sénateurs",
+      "150 sénateurs",
+      "450 sénateurs"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le Sénat comprend 348 sénateurs élus au suffrage universel indirect par les grands électeurs pour 6 ans.",
+    "explanation_en": "The Senate has 348 senators elected by indirect universal suffrage for 6-year terms."
+  },
+  {
+    "id": "nat-inst-008",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Quel est le rôle principal du Parlement ?",
+    "options_fr": [
+      "Voter la loi et contrôler l'action du gouvernement",
+      "Nommer les juges des tribunaux",
+      "Diriger les armées en temps de guerre",
+      "Délivrer les cartes nationales d'identité"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Selon l'article 24 de la Constitution, le Parlement vote la loi, contrôle l'action du gouvernement et évalue les politiques publiques.",
+    "explanation_en": "Parliament debates and passes laws and oversees the government's actions."
+  },
+  {
+    "id": "nat-inst-009",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Quelle institution vérifie qu'une loi votée par le Parlement est conforme à la Constitution ?",
+    "options_fr": [
+      "Le Conseil constitutionnel",
+      "La Cour des comptes",
+      "Le Conseil d'État uniquement",
+      "L'Assemblée nationale"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le Conseil constitutionnel veille à la régularité des élections nationales et contrôle la constitutionnalité des lois.",
+    "explanation_en": "The Constitutional Council (Conseil constitutionnel) reviews whether laws comply with the Constitution."
+  },
+  {
+    "id": "nat-inst-010",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Quels sont les trois pouvoirs séparés dans une démocratie comme la France ?",
+    "options_fr": [
+      "Le pouvoir législatif, le pouvoir exécutif et l'autorité judiciaire",
+      "Le pouvoir municipal, départemental et régional",
+      "Le pouvoir fiscal, militaire et médiatique",
+      "Le pouvoir présidentiel, sénatorial et préfectoral"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La séparation des pouvoirs évite la concentration des pouvoirs entre les mêmes mains : le législatif fait la loi, l'exécutif l'applique, le judiciaire juge.",
+    "explanation_en": "Separation of powers divides state functions among the legislative, executive, and judicial branches."
+  },
+  {
+    "id": "nat-inst-011",
     "theme": "Système institutionnel et politique",
     "type": "knowledge",
     "question_fr": "À quel âge devient-on électeur en France ?",
@@ -56,52 +641,1762 @@
       "20 ans"
     ],
     "correctIndex": 0,
-    "explanation_fr": "La majorité électorale et civile est fixée à 18 ans accomplis.",
-    "explanation_en": "Voting eligibility in France begins at age 18."
+    "explanation_fr": "La majorité électorale est fixée à 18 ans accomplis.",
+    "explanation_en": "Voting age in France is 18."
   },
   {
-    "id": "nat-drt-098",
+    "id": "nat-inst-012",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "En France, le vote est-il secret et personnel ?",
+    "options_fr": [
+      "Oui, le scrutin est secret (isoloir et enveloppe) et libre",
+      "Non, on vote à main levée dans la mairie",
+      "Non, l'employeur reçoit la liste des choix de ses salariés",
+      "Uniquement lors de l'élection présidentielle"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'article 3 de la Constitution garantit que le suffrage est toujours universel, égal et secret.",
+    "explanation_en": "Voting in France is universal, equal, and strictly secret."
+  },
+  {
+    "id": "nat-inst-013",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Qui est élu lors des élections municipales ?",
+    "options_fr": [
+      "Les conseillers municipaux (qui élisent ensuite le maire)",
+      "Les députés",
+      "Les préfets",
+      "Les conseillers régionaux"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les électeurs élisent pour 6 ans les conseillers municipaux, qui élisent ensuite le maire et ses adjoints lors de la première réunion du conseil municipal.",
+    "explanation_en": "Municipal elections elect city councilors, who then elect the mayor."
+  },
+  {
+    "id": "nat-inst-014",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Quels sont les trois principaux niveaux de collectivités territoriales en France métropolitaine ?",
+    "options_fr": [
+      "La commune, le département et la région",
+      "Le canton, l'arrondissement et la paroisse",
+      "La préfecture, le tribunal et le rectorat",
+      "Le quartier, la province et l'État"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les collectivités territoriales de droit commun sont les communes, les départements et les régions.",
+    "explanation_en": "France's three primary local government tiers are the commune, department, and region."
+  },
+  {
+    "id": "nat-inst-015",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Qui représente l'État dans un département ?",
+    "options_fr": [
+      "Le préfet",
+      "Le maire du chef-lieu",
+      "Le président du conseil régional",
+      "Le bâtonnier"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Nommé par le président de la République en Conseil des ministres, le préfet représente l'État et veille au respect des lois et à l'ordre public dans le département.",
+    "explanation_en": "The préfet is the state's representative in each department."
+  },
+  {
+    "id": "nat-inst-016",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Combien d'États membres composent l'Union européenne ?",
+    "options_fr": [
+      "27 États membres",
+      "15 États membres",
+      "32 États membres",
+      "19 États membres"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Depuis le retrait du Royaume-Uni en 2020, l'Union européenne compte 27 États membres.",
+    "explanation_en": "The European Union has 27 member states."
+  },
+  {
+    "id": "nat-inst-017",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "En quelle année le traité de Maastricht, qui a institué l'Union européenne et la citoyenneté européenne, a-t-il été signé ?",
+    "options_fr": [
+      "1992",
+      "1957",
+      "2002",
+      "1945"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le traité de Maastricht a été signé en février 1992 (entré en vigueur en 1993), créant l'Union européenne et préparant la monnaie unique.",
+    "explanation_en": "The Maastricht Treaty was signed in 1992."
+  },
+  {
+    "id": "nat-inst-018",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Quelle est la devise de l'Union européenne ?",
+    "options_fr": [
+      "Unie dans la diversité",
+      "Liberté, Égalité, Fraternité",
+      "La paix par le commerce",
+      "Un pour tous, tous pour un"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La devise de l'Union européenne est « Unie dans la diversité » et son drapeau est bleu orné de douze étoiles d'or en cercle.",
+    "explanation_en": "The EU's motto is 'United in diversity' ('Unie dans la diversité')."
+  },
+  {
+    "id": "nat-inst-019",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Pour quelle durée les députés européens (au Parlement européen) sont-ils élus ?",
+    "options_fr": [
+      "5 ans",
+      "6 ans",
+      "4 ans",
+      "7 ans"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les membres du Parlement européen sont élus au suffrage universel direct tous les 5 ans.",
+    "explanation_en": "Members of the European Parliament are elected every 5 years."
+  },
+  {
+    "id": "nat-inst-020",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Quelle est la monnaie officielle de la France ?",
+    "options_fr": [
+      "L'euro",
+      "Le franc français",
+      "La livre",
+      "L'écu"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'euro est la monnaie officielle de la France (pièces et billets mis en circulation en janvier 2002).",
+    "explanation_en": "The euro is France's official currency."
+  },
+  {
+    "id": "nat-inst-021",
+    "theme": "Système institutionnel et politique",
+    "type": "situation",
+    "question_fr": "Une personne n'ayant pas accès à internet souhaite s'inscrire sur les listes électorales pour voter aux prochaines élections. Où peut-elle le faire ?",
+    "options_fr": [
+      "En se rendant directement à la mairie de sa commune (ou par courrier)",
+      "Au commissariat de police",
+      "À la poste uniquement",
+      "Elle ne peut plus voter sans accès à internet"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'inscription sur les listes électorales peut se faire en ligne sur service-public.gouv.fr, mais aussi directement au guichet de la mairie ou par voie postale.",
+    "explanation_en": "Citizens without internet access can register to vote in person at their town hall (mairie) or by mail."
+  },
+  {
+    "id": "nat-inst-022",
+    "theme": "Système institutionnel et politique",
+    "type": "situation",
+    "question_fr": "Un citoyen français est absent de sa commune le jour d'une élection. Comment peut-il tout de même participer au scrutin ?",
+    "options_fr": [
+      "En établissant une procuration à un autre électeur inscrit sur les listes électorales",
+      "En envoyant son bulletin par SMS au maire",
+      "En demandant à un voisin de voter deux fois sans démarche préalable",
+      "Il est obligé de payer une amende"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le vote par procuration permet à un électeur absent de confier son vote à un mandataire inscrit sur une liste électorale.",
+    "explanation_en": "An absent voter can appoint another registered voter via a proxy vote (vote par procuration)."
+  },
+  {
+    "id": "nat-inst-023",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Qui exerce le pouvoir exécutif en France ?",
+    "options_fr": [
+      "Le président de la République et le gouvernement (dirigé par le Premier ministre)",
+      "Uniquement l'Assemblée nationale",
+      "Le Conseil constitutionnel",
+      "Les maires des communes"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le pouvoir exécutif est partagé entre le président de la République et le gouvernement, conduit par le Premier ministre.",
+    "explanation_en": "Executive power is exercised by the President of the Republic and the Government led by the Prime Minister."
+  },
+  {
+    "id": "nat-inst-024",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Quel est le rôle du gouvernement en France ?",
+    "options_fr": [
+      "Déterminer et conduire la politique de la nation et disposer de l'administration et de la force armée",
+      "Rendre les jugements civils et pénaux",
+      "Vérifier la régularité de l'élection présidentielle",
+      "Écrire la Constitution de l'Union européenne"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Selon l'article 20 de la Constitution, le gouvernement détermine et conduit la politique de la nation.",
+    "explanation_en": "Under Article 20 of the Constitution, the Government determines and conducts national policy."
+  },
+  {
+    "id": "nat-inst-025",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Comment les sénateurs sont-ils élus en France ?",
+    "options_fr": [
+      "Au suffrage universel indirect par un collège de grands électeurs (élus locaux et députés)",
+      "Au suffrage universel direct par tous les citoyens de 18 ans",
+      "Nommés par le Premier ministre",
+      "Tirés au sort dans chaque département"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les sénateurs sont élus au suffrage universel indirect par les grands électeurs (conseillers municipaux, départementaux, régionaux et députés) pour 6 ans.",
+    "explanation_en": "Senators are chosen by indirect universal suffrage via an electoral college of local and national officials."
+  },
+  {
+    "id": "nat-inst-026",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Que signifie « suffrage universel direct » ?",
+    "options_fr": [
+      "Tous les citoyens majeurs jouissant de leurs droits civils et politiques élisent directement leurs représentants sans intermédiaire électoral",
+      "Seuls les propriétaires fonciers peuvent voter",
+      "Les électeurs votent par l'intermédiaire de grands électeurs",
+      "Le vote est réservé aux personnes nées dans le département"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le suffrage universel direct signifie que chaque électeur vote directement pour le candidat ou la liste de son choix.",
+    "explanation_en": "Direct universal suffrage means eligible citizens vote directly for candidates/lists without an electoral college."
+  },
+  {
+    "id": "nat-inst-027",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Quel est le rôle des partis et groupements politiques selon l'article 4 de la Constitution ?",
+    "options_fr": [
+      "Concourir à l'expression du suffrage dans le respect des principes de la souveraineté nationale et de la démocratie",
+      "Exercer seuls le pouvoir judiciaire",
+      "Remplacer le vote des citoyens par des sondages",
+      "Toucher une taxe obligatoire prélevée sur chaque citoyen"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les partis politiques se forment et exercent leur activité librement, dans le respect des principes démocratiques et de la Constitution.",
+    "explanation_en": "Political parties help express voter choice freely while respecting national sovereignty and democratic principles."
+  },
+  {
+    "id": "nat-inst-028",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Quelle juridiction est la plus haute juridiction de l'ordre judiciaire en France ?",
+    "options_fr": [
+      "La Cour de cassation",
+      "Le Conseil constitutionnel",
+      "La Cour des comptes",
+      "Le tribunal administratif"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La Cour de cassation est la juridiction suprême de l'ordre judiciaire (civil et pénal), tandis que le Conseil d'État est la plus haute juridiction administrative.",
+    "explanation_en": "The Cour de cassation is France's highest court in the judicial (civil and criminal) hierarchy."
+  },
+  {
+    "id": "nat-inst-029",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Combien y a-t-il de départements en France (incluant les départements d'outre-mer) ?",
+    "options_fr": [
+      "101 départements",
+      "96 départements",
+      "83 départements",
+      "110 départements"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La France compte 101 départements (96 en France métropolitaine et 5 départements d'outre-mer : Guadeloupe, Martinique, Guyane, La Réunion et Mayotte).",
+    "explanation_en": "France has 101 departments (96 in metropolitan France and 5 overseas)."
+  },
+  {
+    "id": "nat-inst-030",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Qui préside le conseil municipal et dirige l'administration communale ?",
+    "options_fr": [
+      "Le maire",
+      "Le préfet",
+      "Le député de la circonscription",
+      "Le procureur de la République"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le maire est élu par le conseil municipal et agit à la fois comme exécutif de la commune et comme agent de l'État (notamment pour l'état civil et les élections).",
+    "explanation_en": "The mayor chairs the municipal council and leads the commune."
+  },
+  {
+    "id": "nat-inst-031",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Quels pays faisaient partie des six membres fondateurs de la Communauté économique européenne (CEE) en 1957 ?",
+    "options_fr": [
+      "La France, l'Allemagne de l'Ouest, l'Italie, la Belgique, les Pays-Bas et le Luxembourg",
+      "La France, l'Espagne, le Portugal, la Grèce, l'Irlande et le Danemark",
+      "La France, le Royaume-Uni, la Suède, la Pologne, l'Autriche et la Finlande",
+      "La France, l'Italie, la Suisse, la Norvège, l'Espagne et la Belgique"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le traité de Rome de 1957 a été signé par six États fondateurs : Allemagne, Belgique, France, Italie, Luxembourg et Pays-Bas.",
+    "explanation_en": "The 1957 Treaty of Rome founding members were France, West Germany, Italy, Belgium, the Netherlands, and Luxembourg."
+  },
+  {
+    "id": "nat-inst-032",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Quand célèbre-t-on la Journée de l'Europe ?",
+    "options_fr": [
+      "Le 9 mai",
+      "Le 14 juillet",
+      "Le 1er janvier",
+      "Le 25 décembre"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La Journée de l'Europe a lieu chaque année le 9 mai, en référence à la déclaration Schuman du 9 mai 1950.",
+    "explanation_en": "Europe Day is celebrated on May 9, commemorating the 1950 Schuman Declaration."
+  },
+  {
+    "id": "nat-inst-033",
+    "theme": "Système institutionnel et politique",
+    "type": "knowledge",
+    "question_fr": "Que se passe-t-il si un ministre commet une infraction ou un crime dans l'exercice de ses fonctions ?",
+    "options_fr": [
+      "Il n'est pas au-dessus des lois et peut être poursuivi et jugé (notamment devant la Cour de justice de la République pour les actes commis dans l'exercice de ses fonctions)",
+      "Il bénéficie d'une immunité absolue à vie",
+      "Il est jugé uniquement par le maire de sa commune",
+      "Aucune sanction n'est possible tant qu'il est au gouvernement"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Dans un État de droit, les membres du gouvernement sont soumis à la loi ; la Cour de justice de la République est compétente pour les crimes et délits accomplis dans l'exercice de leurs fonctions.",
+    "explanation_en": "Ministers are subject to the law and can face prosecution and judgment."
+  },
+  {
+    "id": "nat-inst-034",
+    "theme": "Système institutionnel et politique",
+    "type": "situation",
+    "question_fr": "Un citoyen de l'Union européenne résidant régulièrement en France souhaite voter aux élections municipales. A-t-il ce droit ?",
+    "options_fr": [
+      "Oui, les citoyens de l'Union européenne résidant en France peuvent s'inscrire sur les listes électorales complémentaires pour les élections municipales et européennes",
+      "Non, aucun ressortissant étranger ne peut voter aux élections municipales",
+      "Oui, mais uniquement à l'élection présidentielle",
+      "Seulement après 20 ans de résidence"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "En vertu du droit européen et de l'article 88-3 de la Constitution, les citoyens de l'UE résidant en France peuvent voter aux élections municipales et européennes.",
+    "explanation_en": "EU citizens residing in France can vote in municipal and European Parliament elections."
+  },
+  {
+    "id": "nat-drt-001",
     "theme": "Droits et devoirs",
     "type": "knowledge",
-    "question_fr": "Selon l'article 4 de la Déclaration des droits de l'homme et du citoyen de 1789, que signifie la liberté ?",
+    "question_fr": "Quel texte de 1789 affirme que « les hommes naissent et demeurent libres et égaux en droits » ?",
     "options_fr": [
-      "Pouvoir faire tout ce qui ne nuit pas à autrui",
-      "Pouvoir agir sans aucune limite légale",
-      "Avoir uniquement les droits accordés par le gouvernement local",
-      "Être exempté d'impôts en cas de désaccord politique"
+      "La Déclaration des droits de l'homme et du citoyen (DDHC)",
+      "Le Code Napoléon",
+      "La loi de 1905",
+      "La Charte de l'environnement"
     ],
     "correctIndex": 0,
-    "explanation_fr": "L'exercice des droits naturels de chaque personne n'a de bornes que celles qui assurent aux autres membres de la société la jouissance de ces mêmes droits.",
-    "explanation_en": "Freedom consists in being able to do anything that does not harm others, with limits defined only by law."
+    "explanation_fr": "L'article 1er de la Déclaration des droits de l'homme et du citoyen du 26 août 1789 proclame que les hommes naissent et demeurent libres et égaux en droits.",
+    "explanation_en": "Article 1 of the 1789 Declaration of the Rights of Man and of the Citizen states that men are born and remain free and equal in rights."
   },
   {
-    "id": "nat-hist-134",
-    "theme": "Histoire, géographie et culture",
+    "id": "nat-drt-002",
+    "theme": "Droits et devoirs",
     "type": "knowledge",
-    "question_fr": "Que commémore le 14 juillet en France ?",
+    "question_fr": "Selon l'article 4 de la Déclaration des droits de l'homme et du citoyen de 1789, comment se définit la liberté ?",
     "options_fr": [
-      "La prise de la Bastille (1789) et la Fête de la Fédération (1790)",
-      "La signature du traité de Maastricht (1992)",
-      "L'adoption de la loi de séparation des Églises et de l'État (1905)",
-      "La fin de la Première Guerre mondiale (1918)"
+      "Pouvoir faire tout ce qui ne nuit pas à autrui",
+      "Pouvoir agir sans aucune loi",
+      "Faire uniquement ce que décide le gouvernement",
+      "Refuser de payer des impôts"
     ],
     "correctIndex": 0,
-    "explanation_fr": "La fête nationale du 14 juillet rappelle à la fois la prise de la Bastille en 1789 et la Fête de la Fédération du 14 juillet 1790.",
-    "explanation_en": "Bastille Day (July 14) commemorates both the storming of the Bastille in 1789 and the Fête de la Fédération in 1790."
+    "explanation_fr": "La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui ; ses limites ne peuvent être fixées que par la loi.",
+    "explanation_en": "Freedom consists in being able to do anything that does not harm others, within limits set by law."
+  },
+  {
+    "id": "nat-drt-003",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "En quelle année les femmes ont-elles obtenu le droit de vote et d'éligibilité en France ?",
+    "options_fr": [
+      "1944 (ordonnance du 21 avril 1944, premier vote en 1945)",
+      "1789",
+      "1918",
+      "1968"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'ordonnance du 21 avril 1944 du Comité français de libération nationale a accordé le droit de vote et d'éligibilité aux femmes.",
+    "explanation_en": "Women gained the right to vote and run for office in France in 1944 (first voting in 1945)."
+  },
+  {
+    "id": "nat-drt-004",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "En quelle année la peine de mort a-t-elle été abolie en France ?",
+    "options_fr": [
+      "1981",
+      "1945",
+      "1958",
+      "1995"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La peine de mort a été abolie par la loi du 9 octobre 1981 (portée par Robert Badinter) et son interdiction est inscrite à l'article 66-1 de la Constitution.",
+    "explanation_en": "Capital punishment was abolished in France in 1981 (championed by Robert Badinter)."
+  },
+  {
+    "id": "nat-drt-005",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Quel est l'âge de la majorité civile en France ?",
+    "options_fr": [
+      "18 ans",
+      "16 ans",
+      "21 ans",
+      "19 ans"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Depuis 1974, la majorité civile est fixée à 18 ans en France.",
+    "explanation_en": "The age of legal majority in France is 18."
+  },
+  {
+    "id": "nat-drt-006",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "À quoi sert le droit de grève en France ?",
+    "options_fr": [
+      "À défendre des revendications professionnelles collectives par une cessation concertée du travail",
+      "À refuser de payer ses impôts locaux",
+      "À bloquer définitivement le fonctionnement des tribunaux",
+      "À remplacer le vote aux élections législatives"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le droit de grève est un droit constitutionnel reconnu aux salariés pour défendre leurs intérêts professionnels, exercé dans le cadre fixé par la loi.",
+    "explanation_en": "The right to strike allows workers to collectively stop work to defend professional interests within legal bounds."
+  },
+  {
+    "id": "nat-drt-007",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Quel principe juridique protège toute personne accusée tant que sa culpabilité n'a pas été établie par un tribunal ?",
+    "options_fr": [
+      "La présomption d'innocence",
+      "L'immunité diplomatique",
+      "La prescription décennale",
+      "Le droit d'asile"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'article 9 de la DDHC de 1789 pose le principe fondamental de la présomption d'innocence.",
+    "explanation_en": "The presumption of innocence protects every accused person until proven guilty in court."
+  },
+  {
+    "id": "nat-drt-008",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Quel est le principal devoir fiscal de toute personne résidant en France ?",
+    "options_fr": [
+      "Déclarer ses revenus chaque année et payer les impôts et contributions prévus par la loi",
+      "Verser un don obligatoire à une association",
+      "Payer une taxe uniquement si l'on possède une voiture",
+      "Aucune déclaration n'est obligatoire pour les salariés"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Déclarer ses revenus et s'acquitter de l'impôt est un devoir civique inscrit dès 1789 (article 13 de la DDHC) pour financer les services publics.",
+    "explanation_en": "Filing an annual tax return and paying taxes is a core civic duty that funds public services."
+  },
+  {
+    "id": "nat-drt-009",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Que doit faire un citoyen français s'il est tiré au sort pour être juré dans un procès d'assises ?",
+    "options_fr": [
+      "Répondre à la convocation et participer au jugement, car c'est un devoir civique obligatoire",
+      "Ignorer la convocation s'il n'est pas avocat",
+      "Envoyer un ami à sa place",
+      "Demander une rémunération privée aux parties"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Être juré d'assises est un devoir civique obligatoire pour tout citoyen inscrit sur les listes électorales (sauf motif légitime d'excuse reconnu par la cour).",
+    "explanation_en": "Serving as a juror in a Cour d'assises trial is a mandatory civic duty when summoned."
+  },
+  {
+    "id": "nat-drt-010",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Qu'est-ce que la Journée Défense et Citoyenneté (JDC) ?",
+    "options_fr": [
+      "Une journée obligatoire d'information sur les institutions, les droits et devoirs et la défense nationale pour les jeunes Français",
+      "Un examen universitaire pour devenir magistrat",
+      "Une cérémonie réservée aux élus municipaux",
+      "Un service militaire obligatoire de deux ans"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Après le recensement citoyen à 16 ans, les jeunes Français participent à la JDC, obligatoire pour passer des examens nationaux ou le permis de conduire.",
+    "explanation_en": "The JDC is a mandatory civic and national defense awareness day for young French citizens after registering at age 16."
+  },
+  {
+    "id": "nat-drt-011",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "En France, est-il légal d'être marié à plusieurs personnes en même temps ?",
+    "options_fr": [
+      "Non, la polygamie est strictement interdite par la loi",
+      "Oui, si les mariages ont eu lieu à l'étranger",
+      "Oui, avec l'accord du maire",
+      "Uniquement après 40 ans"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La monogamie est une règle d'ordre public en France ; la bigamie ou polygamie est interdite.",
+    "explanation_en": "Polygamy/bigamy is illegal in France; marriage is strictly monogamous."
+  },
+  {
+    "id": "nat-drt-012",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Que garantit la loi du 17 mai 2013 en matière de mariage ?",
+    "options_fr": [
+      "L'ouverture du mariage et de l'adoption aux couples de personnes de même sexe",
+      "L'abaissement de l'âge du mariage à 15 ans",
+      "La suppression du mariage civil en mairie",
+      "L'obligation du mariage religieux avant le mariage civil"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La loi du 17 mai 2013 a ouvert le mariage civil et l'adoption aux couples de même sexe, consacrant l'égalité des droits.",
+    "explanation_en": "The May 17, 2013 law opened civil marriage and adoption to same-sex couples."
+  },
+  {
+    "id": "nat-drt-013",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "La Charte de l'environnement (2004), intégrée à la Constitution, reconnaît à chacun :",
+    "options_fr": [
+      "Le droit de vivre dans un environnement équilibré et respectueux de la santé, ainsi que le devoir de le préserver",
+      "Le droit d'abandonner des déchets en forêt",
+      "L'interdiction d'utiliser les transports en commun",
+      "L'absence de toute responsabilité écologique"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La Charte de l'environnement a valeur constitutionnelle et associe le droit à un environnement sain au devoir de participer à sa préservation.",
+    "explanation_en": "The Charter for the Environment has constitutional status, pairing the right to a healthy environment with the duty to protect it."
+  },
+  {
+    "id": "nat-drt-014",
+    "theme": "Droits et devoirs",
+    "type": "situation",
+    "question_fr": "Les violences physiques ou psychologiques au sein d'un couple marié sont considérées par la loi française comme :",
+    "options_fr": [
+      "Une infraction pénale grave (délit ou crime), le lien conjugal étant une circonstance aggravante",
+      "Une affaire strictement privée où la police ne peut pas intervenir",
+      "Un comportement toléré en cas de dispute familiale",
+      "Une simple contravention sans suite judiciaire"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les violences conjugales sont sévèrement punies par la loi ; le fait d'être conjoint, partenaire de PACS ou concubin aggrave la peine. Le numéro d'aide est le 3919.",
+    "explanation_en": "Domestic violence is a serious criminal offense in France, with spousal status acting as an aggravating factor (helpline: 3919)."
+  },
+  {
+    "id": "nat-drt-015",
+    "theme": "Droits et devoirs",
+    "type": "situation",
+    "question_fr": "Vous êtes témoin d'un accident de la route avec une personne blessée. Quelle est votre obligation ?",
+    "options_fr": [
+      "Protéger les lieux si possible, porter secours dans la mesure de vos moyens et alerter les secours (15, 18 ou 112)",
+      "Poursuivre votre chemin pour ne pas être en retard",
+      "Filmer la victime avant d'appeler les pompiers",
+      "Déplacer la victime sans précaution même sans danger immédiat"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Ne pas porter assistance à une personne en péril alors qu'on peut le faire sans risque pour soi ou les tiers est un délit pénal.",
+    "explanation_en": "Failing to assist a person in danger or call emergency services (15, 18, or 112) is a criminal offense in France."
+  },
+  {
+    "id": "nat-drt-016",
+    "theme": "Droits et devoirs",
+    "type": "situation",
+    "question_fr": "Un conducteur gare sa voiture sur une place réservée aux personnes en situation de handicap sans carte mobilité inclusion (CMI). Que risque-t-il ?",
+    "options_fr": [
+      "Une amende forfaitaire et l'éventuelle mise en fourrière du véhicule",
+      "Rien, si l'arrêt dure moins d'une heure",
+      "Un simple avertissement verbal sans amende",
+      "Uniquement un retrait de permis définitif"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le stationnement sur un emplacement réservé aux personnes handicapées sans justificatif valide est interdit et passible d'une amende et d'une mise en fourrière.",
+    "explanation_en": "Parking in a disabled space without a valid permit incurs a fine and potential towing."
+  },
+  {
+    "id": "nat-drt-017",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Au nom de quoi la loi peut-elle encadrer ou limiter l'exercice de certaines libertés individuelles ?",
+    "options_fr": [
+      "Pour garantir l'ordre public, la sécurité et les droits d'autrui",
+      "Pour favoriser arbitrairement un groupe politique",
+      "Sans aucune base légale ni contrôle du juge",
+      "Pour supprimer la liberté de conscience"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les limitations aux libertés doivent être prévues par la loi et justifiées par l'ordre public, la sûreté ou le respect des droits d'autrui.",
+    "explanation_en": "Legal limits on rights exist to protect public order, safety, and the rights of others."
+  },
+  {
+    "id": "nat-drt-018",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Quel droit protège toute personne contre une arrestation ou une détention arbitraire ?",
+    "options_fr": [
+      "La sûreté (et le contrôle de l'autorité judiciaire)",
+      "Le privilège d'exterritorialité",
+      "Le droit de préemption",
+      "La liberté du commerce"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La sûreté, proclamée dès l'article 2 de la DDHC de 1789 et garantie par l'article 66 de la Constitution, protège contre les arrestations et détentions arbitraires.",
+    "explanation_en": "The right to security (sûreté) and judicial oversight protects individuals against arbitrary arrest or detention."
+  },
+  {
+    "id": "nat-drt-019",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Quel droit permet à chacun de manifester pacifiquement sur la voie publique en France ?",
+    "options_fr": [
+      "La liberté de manifestation (soumise à déclaration préalable pour les rassemblements sur la voie publique)",
+      "L'interdiction absolue de tout cortège",
+      "Un droit réservé uniquement aux fonctionnaires",
+      "Un droit accordé uniquement la nuit"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La liberté de manifestation est une liberté publique protégée ; les manifestations sur la voie publique font l'objet d'une déclaration préalable afin d'assurer l'ordre public et la sécurité.",
+    "explanation_en": "Freedom of peaceful assembly/demonstration is protected, generally subject to prior declaration to safeguard public order."
+  },
+  {
+    "id": "nat-drt-020",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Quel est le rôle des syndicats dans la vie professionnelle en France ?",
+    "options_fr": [
+      "Défendre les droits et les intérêts matériels et moraux des salariés ou des employeurs",
+      "Rendre les décisions de justice pénale",
+      "Remplacer les impôts de l'État",
+      "Délivrer les cartes de séjour"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La liberté syndicale est reconnue par le Préambule de la Constitution de 1946 et le Code du travail pour négocier et défendre les intérêts professionnels.",
+    "explanation_en": "Trade unions represent and defend workers' professional rights and interests."
+  },
+  {
+    "id": "nat-drt-021",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "En France, une femme peut-elle demander une interruption volontaire de grossesse (IVG) ?",
+    "options_fr": [
+      "Oui, la liberté de recourir à l'IVG est garantie par la loi et inscrite dans la Constitution (article 34)",
+      "Non, l'IVG est interdite sur le territoire français",
+      "Uniquement avec l'autorisation écrite du conjoint",
+      "Uniquement dans les cliniques privées hors Sécurité sociale"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'IVG est encadrée par la loi (depuis la loi Veil de 1975) et la liberté garantie à la femme d'y avoir recours est inscrite à l'article 34 de la Constitution.",
+    "explanation_en": "Voluntary termination of pregnancy (IVG) is legal and protected under French law and Article 34 of the Constitution."
+  },
+  {
+    "id": "nat-drt-022",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "À quel âge les jeunes Français doivent-ils se faire recenser pour la citoyenneté ?",
+    "options_fr": [
+      "À 16 ans",
+      "À 18 ans",
+      "À 14 ans",
+      "À 21 ans"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Tout jeune Français âgé de 16 ans doit effectuer son recensement citoyen (en mairie ou en ligne), étape préalable à la convocation à la Journée Défense et Citoyenneté (JDC).",
+    "explanation_en": "French citizens register for civic census at age 16 ahead of the JDC."
+  },
+  {
+    "id": "nat-drt-023",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Quel est le rôle de la propriété privée selon la Déclaration des droits de l'homme et du citoyen ?",
+    "options_fr": [
+      "C'est un droit inviolable et sacré, sauf nécessité publique légalement constatée et sous réserve d'une juste et préalable indemnité",
+      "Elle n'existe pas en France",
+      "L'État peut confisquer un bien sans indemnité ni motif légal",
+      "Elle est réservée aux personnes majeures de plus de 30 ans"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'article 17 de la DDHC protège le droit de propriété tout en prévoyant l'expropriation pour utilité publique avec indemnisation juste et préalable.",
+    "explanation_en": "Property rights are protected, with expropriation allowed only for legally established public necessity and fair prior compensation."
+  },
+  {
+    "id": "nat-drt-024",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Que signifie la liberté de circulation ?",
+    "options_fr": [
+      "Le droit de se déplacer librement sur le territoire, d'entrer et de sortir dans le respect des lois et des règles de frontière",
+      "Le droit de conduire sans permis ni assurance",
+      "Le droit d'entrer dans la propriété privée d'autrui sans accord",
+      "La suppression de tout contrôle de police"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La liberté d'aller et venir est une liberté fondamentale qui s'exerce dans le respect des lois, du Code de la route et des règles de séjour.",
+    "explanation_en": "Freedom of movement allows free travel within the law, traffic regulations, and lawful entry/exit rules."
+  },
+  {
+    "id": "nat-drt-025",
+    "theme": "Droits et devoirs",
+    "type": "situation",
+    "question_fr": "Vous recevez un courrier officiel vous convoquant comme juré d'assises ou comme témoin en justice. Quelle est l'attitude attendue ?",
+    "options_fr": [
+      "Honorer la convocation ou justifier légalement d'un empêchement auprès de la juridiction",
+      "Déchirer le courrier s'il ne vous arrange pas",
+      "Envoyer un voisin à votre place sans accord du tribunal",
+      "Ignorer la convocation sans prévenir"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Répondre aux convocations judiciaires est une obligation légale et civique ; en cas d'empêchement légitime, il faut prévenir et justifier auprès du tribunal.",
+    "explanation_en": "Appearing when summoned by a court or providing valid legal justification is a civic and legal obligation."
+  },
+  {
+    "id": "nat-drt-026",
+    "theme": "Droits et devoirs",
+    "type": "situation",
+    "question_fr": "Un voisin organise régulièrement des nuisances sonores importantes tard dans la nuit malgré vos demandes amiables. Quels recours existent ?",
+    "options_fr": [
+      "Privilégier le dialogue, puis le cas échéant contacter le syndic/bailleur, un conciliateur de justice ou signaler le tapage nocturne aux forces de l'ordre",
+      "Couper l'électricité de son logement dans les parties communes",
+      "Lancer des projectiles contre ses fenêtres",
+      "Ne rien faire car le tapage nocturne n'existe pas en droit"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le tapage nocturne est une infraction ; on privilégie d'abord la démarche amiable puis les voies légales (conciliateur, bailleur, police/gendarmerie), jamais la justice expéditive.",
+    "explanation_en": "Nighttime noise disturbances are unlawful; resolve issues peacefully or through legal/police channels rather than self-help."
+  },
+  {
+    "id": "nat-drt-027",
+    "theme": "Droits et devoirs",
+    "type": "situation",
+    "question_fr": "Un employeur demande à un salarié de travailler au-delà de la durée légale sans respect des règles sur les heures supplémentaires ou le repos. Que peut faire le salarié ?",
+    "options_fr": [
+      "S'informer auprès des représentants du personnel, de l'inspection du travail ou du conseil de prud'hommes",
+      "Accepter qu'aucune règle du Code du travail ne s'applique",
+      "Détruire le matériel de l'entreprise",
+      "Refuser de payer ses impôts"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le droit du travail encadre la durée du travail, les repos et la rémunération des heures supplémentaires ; les litiges relèvent notamment du conseil de prud'hommes.",
+    "explanation_en": "Employment rights are protected by the Labor Code, with recourse via employee representatives, labor inspection, or industrial tribunals (prud'hommes)."
+  },
+  {
+    "id": "nat-drt-028",
+    "theme": "Droits et devoirs",
+    "type": "knowledge",
+    "question_fr": "Le respect des lois de la République s'impose-t-il aussi aux personnes étrangères résidant en France ?",
+    "options_fr": [
+      "Oui, toute personne présente ou résidant sur le territoire français doit respecter les lois de la République",
+      "Non, uniquement aux citoyens français de naissance",
+      "Uniquement aux personnes titulaires d'un CDI",
+      "Uniquement dans les grandes villes"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Tout résident ou visiteur en France est soumis aux lois françaises et bénéficie en contrepartie des droits et protections garantis par la loi.",
+    "explanation_en": "Everyone living in or visiting France must obey French laws and is protected by them."
+  },
+  {
+    "id": "nat-hist-001",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "En quelle année a débuté la Révolution française ?",
+    "options_fr": [
+      "1789",
+      "1815",
+      "1848",
+      "1871"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La Révolution française débute en 1789 (réunion des États généraux, prise de la Bastille le 14 juillet, abolition des privilèges le 4 août, DDHC le 26 août).",
+    "explanation_en": "The French Revolution began in 1789."
+  },
+  {
+    "id": "nat-hist-002",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel roi de France a été guillotiné pendant la Révolution française en janvier 1793 ?",
+    "options_fr": [
+      "Louis XVI",
+      "Louis XIV",
+      "François Ier",
+      "Henri IV"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Après la proclamation de la Première République en septembre 1792, le roi Louis XVI est jugé et exécuté en janvier 1793.",
+    "explanation_en": "King Louis XVI was executed in January 1793 during the French Revolution."
+  },
+  {
+    "id": "nat-hist-003",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Dans quelle ville les rois de France étaient-ils traditionnellement sacrés (couronnés) ?",
+    "options_fr": [
+      "Reims",
+      "Lyon",
+      "Bordeaux",
+      "Marseille"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La cathédrale Notre-Dame de Reims était le lieu traditionnel du sacre des rois de France.",
+    "explanation_en": "French kings were traditionally crowned at Reims Cathedral."
+  },
+  {
+    "id": "nat-hist-004",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel texte juridique majeur a été promulgué sous Napoléon Ier en 1804 ?",
+    "options_fr": [
+      "Le Code civil (Code Napoléon)",
+      "La Déclaration des droits de l'homme et du citoyen",
+      "La Constitution de la Ve République",
+      "La loi de séparation des Églises et de l'État"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Promulgué en 1804, le Code civil a unifié le droit civil sur tout le territoire français et reste la base du droit civil actuel.",
+    "explanation_en": "The Civil Code (Code Napoléon) was promulgated in 1804 and unifies French civil law."
+  },
+  {
+    "id": "nat-hist-005",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "En quelle année l'esclavage a-t-il été définitivement aboli en France ?",
+    "options_fr": [
+      "1848",
+      "1789",
+      "1905",
+      "1945"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le décret du 27 avril 1848, porté par Victor Schoelcher sous la IIe République, a définitivement aboli l'esclavage dans les colonies françaises.",
+    "explanation_en": "Slavery was permanently abolished across French colonies in 1848."
+  },
+  {
+    "id": "nat-hist-006",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Qui a rendu l'école publique gratuite, laïque et obligatoire sous la IIIe République (1881–1882) ?",
+    "options_fr": [
+      "Jules Ferry",
+      "Georges Clemenceau",
+      "Jean Jaurès",
+      "Charles de Gaulle"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les lois Jules Ferry de 1881 et 1882 ont instauré la gratuité, la laïcité et l'obligation scolaire pour les filles et les garçons.",
+    "explanation_en": "Jules Ferry enacted the 1881–1882 laws establishing free, secular, and compulsory public education."
+  },
+  {
+    "id": "nat-hist-007",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Que commémore le jour férié du 11 novembre en France ?",
+    "options_fr": [
+      "L'armistice de 1918 marquant la fin des combats de la Première Guerre mondiale",
+      "La victoire de 1945 sur l'Allemagne nazie",
+      "La prise de la Bastille",
+      "La signature du traité de Maastricht"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le 11 novembre commémore l'armistice du 11 novembre 1918 et rend hommage à tous les morts pour la France.",
+    "explanation_en": "November 11 commemorates the 1918 armistice ending World War I."
+  },
+  {
+    "id": "nat-hist-008",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Que commémore le jour férié du 8 mai en France ?",
+    "options_fr": [
+      "La victoire des Alliés sur l'Allemagne nazie et la fin de la Seconde Guerre mondiale en Europe (8 mai 1945)",
+      "L'armistice de 1918",
+      "La fondation de la Ve République",
+      "La fête du travail"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le 8 mai 1945 marque la capitulation de l'Allemagne nazie et la fin de la Seconde Guerre mondiale en Europe.",
+    "explanation_en": "May 8 commemorates Victory in Europe Day (May 8, 1945) ending WWII in Europe."
+  },
+  {
+    "id": "nat-hist-009",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Qui était Jean Moulin ?",
+    "options_fr": [
+      "Une figure majeure de la Résistance française qui a unifié les mouvements de résistance sous l'autorité du général de Gaulle",
+      "Le premier président de la IIIe République",
+      "L'architecte de la tour Eiffel",
+      "Un peintre impressionniste"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Jean Moulin a créé et présidé le Conseil national de la Résistance (CNR) en 1943 avant d'être arrêté et torturé par la Gestapo ; ses cendres reposent au Panthéon.",
+    "explanation_en": "Jean Moulin unified the French Resistance under Charles de Gaulle in 1943 and is buried in the Panthéon."
+  },
+  {
+    "id": "nat-hist-010",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Dans quelle région française se situent les plages du débarquement allié du 6 juin 1944 ?",
+    "options_fr": [
+      "En Normandie",
+      "En Bretagne",
+      "En Provence-Alpes-Côte d'Azur",
+      "En Nouvelle-Aquitaine"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le débarquement du 6 juin 1944 (Jour J) a eu lieu sur les plages de Normandie, ouvrant la libération de l'Europe occidentale.",
+    "explanation_en": "The June 6, 1944 D-Day landings took place on the beaches of Normandy."
+  },
+  {
+    "id": "nat-hist-011",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Qui a lancé l'appel du 18 juin 1940 depuis Londres et a fondé la Ve République en 1958 ?",
+    "options_fr": [
+      "Le général Charles de Gaulle",
+      "François Mitterrand",
+      "Léon Blum",
+      "Aristide Briand"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Charles de Gaulle a appelé les Français à poursuivre le combat contre l'Allemagne nazie le 18 juin 1940, puis est devenu le premier président de la Ve République en 1958.",
+    "explanation_en": "Charles de Gaulle delivered the June 18, 1940 Resistance appeal and founded the Fifth Republic in 1958."
+  },
+  {
+    "id": "nat-hist-012",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Pour quelle réforme majeure de 1975 Simone Veil est-elle particulièrement connue ?",
+    "options_fr": [
+      "La loi dépénalisant et encadrant l'interruption volontaire de grossesse (IVG)",
+      "L'abolition de la peine de mort",
+      "La création du SMIC",
+      "L'instauration des congés payés"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Ministre de la Santé, Simone Veil a fait adopter la loi de janvier 1975 légalisant l'IVG ; elle a également été la première présidente du Parlement européen élu au suffrage universel.",
+    "explanation_en": "Simone Veil championed the 1975 law legalizing abortion (IVG) and later served as the first elected President of the European Parliament."
+  },
+  {
+    "id": "nat-hist-013",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Combien de régions compte la France métropolitaine depuis la réforme territoriale de 2016 ?",
+    "options_fr": [
+      "13 régions métropolitaines (dont la Corse)",
+      "22 régions métropolitaines",
+      "8 régions métropolitaines",
+      "18 régions métropolitaines"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La France métropolitaine compte 13 régions (12 régions continentales et la collectivité de Corse), auxquelles s'ajoutent les régions/collectivités d'outre-mer.",
+    "explanation_en": "Metropolitan France consists of 13 regions (including Corsica)."
+  },
+  {
+    "id": "nat-hist-014",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel est le plus long fleuve coulant entièrement en France ?",
+    "options_fr": [
+      "La Loire",
+      "La Seine",
+      "Le Rhône",
+      "La Garonne"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La Loire (environ 1 006 km) est le plus long fleuve de France.",
+    "explanation_en": "The Loire is the longest river in France."
+  },
+  {
+    "id": "nat-hist-015",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel est le plus haut sommet de France métropolitaine ?",
+    "options_fr": [
+      "Le mont Blanc (dans les Alpes)",
+      "Le pic du Midi",
+      "Le puy de Dôme",
+      "Le mont Ventoux"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le mont Blanc, situé dans le massif des Alpes, culmine à environ 4 806 mètres d'altitude.",
+    "explanation_en": "Mont Blanc in the French Alps is the highest peak in metropolitan France."
+  },
+  {
+    "id": "nat-hist-016",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quelle île française est située dans l'océan Indien, au sud-est du continent africain ?",
+    "options_fr": [
+      "La Réunion (ou Mayotte)",
+      "La Guadeloupe",
+      "La Martinique",
+      "Saint-Pierre-et-Miquelon"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La Réunion et Mayotte sont deux départements et régions d'outre-mer situés dans l'océan Indien.",
+    "explanation_en": "Réunion and Mayotte are French overseas departments located in the Indian Ocean."
+  },
+  {
+    "id": "nat-hist-017",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Dans quel grand musée parisien est exposée La Joconde de Léonard de Vinci ?",
+    "options_fr": [
+      "Le musée du Louvre",
+      "Le musée d'Orsay",
+      "Le Centre Pompidou",
+      "Le musée Rodin"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le musée du Louvre à Paris abrite La Joconde ainsi que des collections majeures de l'Antiquité au XIXe siècle.",
+    "explanation_en": "The Mona Lisa (La Joconde) is displayed at the Louvre Museum in Paris."
+  },
+  {
+    "id": "nat-hist-018",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel château célèbre situé près de Paris symbolise la monarchie absolue du roi Louis XIV ?",
+    "options_fr": [
+      "Le château de Versailles",
+      "Le château de Chambord",
+      "Le château de Fontainebleau",
+      "Le château d'Amboise"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Louis XIV a fait du château de Versailles le siège du pouvoir royal et de la cour à partir de 1682.",
+    "explanation_en": "The Palace of Versailles near Paris symbolizes the absolute monarchy of King Louis XIV."
+  },
+  {
+    "id": "nat-hist-019",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Où peut-on admirer de célèbres peintures préhistoriques en France ?",
+    "options_fr": [
+      "Dans la grotte de Lascaux (en Dordogne)",
+      "Au château d'If",
+      "À l'arc de triomphe",
+      "Au palais des Papes"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La grotte de Lascaux (Dordogne) et la grotte Chauvet (Ardèche) abritent des chefs-d'œuvre de l'art pariétal préhistorique.",
+    "explanation_en": "The Lascaux Cave in Dordogne is world-famous for its prehistoric cave paintings."
+  },
+  {
+    "id": "nat-hist-020",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quelle est la population approximative de la France ?",
+    "options_fr": [
+      "Environ 68 millions d'habitants",
+      "Environ 45 millions d'habitants",
+      "Environ 95 millions d'habitants",
+      "Environ 30 millions d'habitants"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La France compte environ 68 millions d'habitants (métropole et outre-mer).",
+    "explanation_en": "France has a population of roughly 68 million people."
+  },
+  {
+    "id": "nat-hist-021",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel philosophe des Lumières a notamment écrit De l'esprit des lois (1748) sur la séparation des pouvoirs ?",
+    "options_fr": [
+      "Montesquieu",
+      "Émile Zola",
+      "Honoré de Balzac",
+      "Albert Camus"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Montesquieu est l'un des grands penseurs des Lumières du XVIIIe siècle ayant théorisé la séparation des pouvoirs exécutif, législatif et judiciaire.",
+    "explanation_en": "Montesquieu was an Enlightenment thinker known for analyzing the separation of powers."
+  },
+  {
+    "id": "nat-hist-022",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel écrivain français du XIXe siècle a écrit Les Misérables et Notre-Dame de Paris ?",
+    "options_fr": [
+      "Victor Hugo",
+      "Molière",
+      "Marcel Proust",
+      "Gustave Flaubert"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Victor Hugo (1802–1885) est l'une des figures majeures de la littérature et de l'engagement républicain en France ; il repose au Panthéon.",
+    "explanation_en": "Victor Hugo wrote Les Misérables and Notre-Dame de Paris and is buried in the Panthéon."
+  },
+  {
+    "id": "nat-hist-023",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel grand dramaturge du XVIIe siècle est considéré comme une figure emblématique du théâtre français ?",
+    "options_fr": [
+      "Molière",
+      "Claude Monet",
+      "Antoine de Saint-Exupéry",
+      "George Sand"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Molière (Jean-Baptiste Poquelin) a marqué l'histoire du théâtre français au XVIIe siècle avec des pièces comme Le Malade imaginaire ou L'Avare.",
+    "explanation_en": "Molière is an iconic 17th-century French playwright."
+  },
+  {
+    "id": "nat-hist-024",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quelle scientifique d'origine polonaise, naturalisée française, a reçu deux prix Nobel (physique et chimie) ?",
+    "options_fr": [
+      "Marie Curie",
+      "Louise Michel",
+      "Colette",
+      "Édith Piaf"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Marie Curie a reçu le prix Nobel de physique en 1903 et celui de chimie en 1911 pour ses travaux sur la radioactivité ; elle est la première femme inhumée au Panthéon pour ses mérites propres.",
+    "explanation_en": "Marie Curie won two Nobel Prizes (Physics in 1903 and Chemistry in 1911) and is interred in the Panthéon."
+  },
+  {
+    "id": "nat-hist-025",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel mouvement artistique majeur est né en France dans la seconde moitié du XIXe siècle avec des peintres comme Claude Monet et Auguste Renoir ?",
+    "options_fr": [
+      "L'impressionnisme",
+      "Le cubisme seul",
+      "Le baroque",
+      "L'art roman"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'impressionnisme s'est développé en France à la fin du XIXe siècle, attachant une grande importance à la lumière et aux scènes de la vie moderne.",
+    "explanation_en": "Impressionism emerged in 19th-century France with artists such as Claude Monet and Auguste Renoir."
+  },
+  {
+    "id": "nat-hist-026",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quels océans ou mers bordent la France métropolitaine ?",
+    "options_fr": [
+      "La Manche, l'océan Atlantique et la mer Méditerranée",
+      "La mer Baltique et la mer Noire",
+      "L'océan Indien et la mer Rouge",
+      "La mer Caspienne et l'océan Arctique"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La France métropolitaine est bordée au nord/nord-ouest par la Manche, à l'ouest par l'océan Atlantique et au sud-est par la mer Méditerranée.",
+    "explanation_en": "Metropolitan France borders the English Channel (La Manche), the Atlantic Ocean, and the Mediterranean Sea."
+  },
+  {
+    "id": "nat-hist-027",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quelles grandes chaînes de montagnes se trouvent en France métropolitaine ?",
+    "options_fr": [
+      "Les Alpes, les Pyrénées, le Massif central, les Vosges et le Jura",
+      "Les Rocheuses et les Andes",
+      "L'Himalaya et le Caucase",
+      "L'Atlas et le Drakensberg"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les principaux massifs montagneux de France métropolitaine sont les Alpes, les Pyrénées, le Massif central, les Vosges et le Jura.",
+    "explanation_en": "Major mountain ranges in metropolitan France include the Alps, Pyrenees, Massif Central, Vosges, and Jura."
+  },
+  {
+    "id": "nat-hist-028",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel est le chef-lieu (préfecture de région) de la région Île-de-France ?",
+    "options_fr": [
+      "Paris",
+      "Versailles",
+      "Nanterre",
+      "Créteil"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Paris est la capitale de la France et le chef-lieu de la région Île-de-France.",
+    "explanation_en": "Paris is France's capital and the administrative center (chef-lieu) of Île-de-France."
+  },
+  {
+    "id": "nat-hist-029",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel est le chef-lieu de la région Auvergne-Rhône-Alpes ?",
+    "options_fr": [
+      "Lyon",
+      "Grenoble",
+      "Clermont-Ferrand",
+      "Annecy"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Lyon est le chef-lieu de la région Auvergne-Rhône-Alpes.",
+    "explanation_en": "Lyon is the capital/chef-lieu of the Auvergne-Rhône-Alpes region."
+  },
+  {
+    "id": "nat-hist-030",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quels sont les deux départements et régions d'outre-mer situés dans les Antilles (Caraïbes) ?",
+    "options_fr": [
+      "La Guadeloupe et la Martinique",
+      "La Réunion et Mayotte",
+      "La Guyane et la Nouvelle-Calédonie",
+      "Saint-Pierre-et-Miquelon et Wallis-et-Futuna"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La Guadeloupe et la Martinique sont deux départements et régions d'outre-mer français situés dans les Caraïbes.",
+    "explanation_en": "Guadeloupe and Martinique are French overseas departments located in the Caribbean."
+  },
+  {
+    "id": "nat-hist-031",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Dans quel continent se situe la Guyane française ?",
+    "options_fr": [
+      "En Amérique du Sud",
+      "En Afrique",
+      "En Asie",
+      "En Océanie"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La Guyane est un département et une région d'outre-mer français situé en Amérique du Sud.",
+    "explanation_en": "French Guiana is located in South America."
+  },
+  {
+    "id": "nat-hist-032",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quelle date célèbre la libération de Paris lors de la Seconde Guerre mondiale ?",
+    "options_fr": [
+      "Août 1944 (25 août 1944)",
+      "Mai 1940",
+      "Novembre 1918",
+      "Juillet 1789"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Paris a été libérée le 25 août 1944 par les forces de la Résistance intérieure et la 2e division blindée du général Leclerc.",
+    "explanation_en": "Paris was liberated in August 1944 during World War II."
+  },
+  {
+    "id": "nat-hist-033",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "À quoi correspond la date du 14 juillet 1789 ?",
+    "options_fr": [
+      "La prise de la Bastille pendant la Révolution française",
+      "La proclamation de la Ve République",
+      "L'abolition de la peine de mort",
+      "La signature du traité de Rome"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le 14 juillet 1789, les Parisiens ont pris la forteresse royale de la Bastille, symbole de l'absolutisme.",
+    "explanation_en": "July 14, 1789 marks the storming of the Bastille during the French Revolution."
+  },
+  {
+    "id": "nat-hist-034",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel monument parisien a été édifié pour l'Exposition universelle de 1889 ?",
+    "options_fr": [
+      "La tour Eiffel",
+      "Le Panthéon",
+      "La cathédrale de Chartres",
+      "Le château de Vincennes"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Construite par Gustave Eiffel et ses équipes pour l'Exposition universelle de 1889 (centenaire de la Révolution française), la tour Eiffel est l'un des monuments les plus connus de France.",
+    "explanation_en": "The Eiffel Tower was built for the 1889 World's Fair in Paris."
+  },
+  {
+    "id": "nat-hist-035",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Qu'est-ce que le Panthéon à Paris ?",
+    "options_fr": [
+      "Un monument où reposent de grandes figures de l'histoire et de la République française (comme Victor Hugo, Marie Curie, Jean Moulin ou Simone Veil)",
+      "Le siège du Parlement européen",
+      "Une gare ferroviaire",
+      "Un tribunal de commerce"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le Panthéon honore les grands personnages ayant marqué l'histoire de France et les valeurs républicaines.",
+    "explanation_en": "The Panthéon in Paris honors major historical and republican figures of France."
+  },
+  {
+    "id": "nat-hist-036",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Combien y a-t-il eu de Républiques en France depuis 1792 ?",
+    "options_fr": [
+      "Cinq Républiques (nous sommes actuellement dans la Ve République)",
+      "Trois Républiques",
+      "Sept Républiques",
+      "Deux Républiques"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La France a connu cinq Républiques (Ire, IIe, IIIe, IVe et Ve République depuis 1958).",
+    "explanation_en": "France has had five Republics, currently being under the Fifth Republic."
+  },
+  {
+    "id": "nat-hist-037",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "En quelle année l'euro est-il devenu la monnaie fiduciaire (pièces et billets) en France ?",
+    "options_fr": [
+      "2002 (1er janvier 2002)",
+      "1992",
+      "1957",
+      "1981"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les pièces et billets en euros sont entrés en circulation le 1er janvier 2002 en France (après l'introduction scripturale de l'euro en 1999).",
+    "explanation_en": "Euro coins and banknotes entered circulation in France on January 1, 2002."
+  },
+  {
+    "id": "nat-hist-038",
+    "theme": "Histoire, géographie et culture",
+    "type": "knowledge",
+    "question_fr": "Quel écrivain français a reçu le prix Nobel de littérature et est l'auteur de L'Étranger et La Peste ?",
+    "options_fr": [
+      "Albert Camus",
+      "Émile Zola",
+      "Jean de La Fontaine",
+      "René Descartes"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Albert Camus (prix Nobel de littérature en 1957) est l'auteur de L'Étranger et de La Peste.",
+    "explanation_en": "Albert Camus won the Nobel Prize in Literature (1957) and wrote L'Étranger and La Peste."
   },
   {
     "id": "nat-soc-001",
     "theme": "Vivre dans la société française",
-    "type": "situation",
-    "question_fr": "Lors d'un entretien d'embauche en France, quelle question l'employeur n'a-t-il pas le droit de vous poser directement ?",
+    "type": "knowledge",
+    "question_fr": "Où faut-il déclarer la naissance d'un enfant en France et dans quel délai ?",
     "options_fr": [
-      "Vos convictions religieuses, opinions politiques ou projets de grossesse",
-      "Vos diplômes et expériences professionnelles pertinentes",
-      "Votre disponibilité pour le poste",
-      "Votre capacité à travailler dans les conditions prévues par le contrat"
+      "À la mairie du lieu de naissance, dans les 5 jours qui suivent l'accouchement",
+      "À la préfecture, dans un délai de 6 mois",
+      "Au commissariat de police, dans les 30 jours",
+      "Uniquement sur internet dans l'année de naissance"
     ],
     "correctIndex": 0,
-    "explanation_fr": "Les informations demandées à un candidat ne peuvent avoir pour finalité que d'apprécier sa capacité à occuper l'emploi proposé ; les discriminations sont interdites par la loi.",
-    "explanation_en": "Employers may only ask questions relevant to evaluating job fitness and cannot discriminate based on religion, politics, or family plans."
+    "explanation_fr": "La déclaration de naissance est obligatoire et doit être faite à la mairie du lieu de naissance dans les 5 jours suivant l'accouchement.",
+    "explanation_en": "A birth must be registered at the town hall (mairie) of the birthplace within 5 days."
+  },
+  {
+    "id": "nat-soc-002",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quel mariage produit des effets juridiques officiels en France ?",
+    "options_fr": [
+      "Le mariage civil célébré en mairie par un officier d'état civil",
+      "Uniquement le mariage religieux",
+      "Une cérémonie privée sans passage en mairie",
+      "Un contrat signé devant un agent immobilier"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "En France, seul le mariage civil célébré en mairie est reconnu par la loi ; un mariage religieux ne peut avoir lieu qu'après le mariage civil.",
+    "explanation_en": "Only a civil marriage performed at a town hall (mairie) has legal force in France, and it must precede any religious ceremony."
+  },
+  {
+    "id": "nat-soc-003",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Qu'est-ce que le PACS (pacte civil de solidarité) ?",
+    "options_fr": [
+      "Un contrat conclu entre deux personnes majeures, de sexe différent ou de même sexe, pour organiser leur vie commune",
+      "Une assurance habitation obligatoire",
+      "Un permis de travail pour les étrangers",
+      "Un diplôme de langue française"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le PACS est un contrat d'union civile enregistré en mairie ou chez un notaire permettant à deux adultes d'organiser leur vie commune.",
+    "explanation_en": "A PACS is a civil solidarity pact between two adults to organize their shared life."
+  },
+  {
+    "id": "nat-soc-004",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "De quel âge à quel âge l'instruction est-elle obligatoire pour tous les enfants résidant en France ?",
+    "options_fr": [
+      "De 3 ans à 16 ans (avec obligation de formation jusqu'à 18 ans)",
+      "De 6 ans à 14 ans",
+      "De 5 ans à 15 ans",
+      "De 7 ans à 18 ans"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Depuis 2019, l'instruction est obligatoire dès l'âge de 3 ans jusqu'à 16 ans, complétée par une obligation de formation jusqu'à 18 ans.",
+    "explanation_en": "Education/instruction is compulsory in France from age 3 to 16 (with training obligations up to 18)."
+  },
+  {
+    "id": "nat-soc-005",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quelle est la durée légale du travail à temps plein en France ?",
+    "options_fr": [
+      "35 heures par semaine",
+      "40 heures par semaine",
+      "45 heures par semaine",
+      "30 heures par semaine"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La durée légale du travail effectif des salariés à temps complet est fixée à 35 heures par semaine (les heures effectuées au-delà sont des heures supplémentaires).",
+    "explanation_en": "The statutory full-time workweek in France is 35 hours."
+  },
+  {
+    "id": "nat-soc-006",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "En quelle année la Sécurité sociale a-t-elle été créée en France ?",
+    "options_fr": [
+      "1945",
+      "1905",
+      "1936",
+      "1968"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La Sécurité sociale a été instituée par les ordonnances d'octobre 1945 à la Libération pour garantir la solidarité nationale face aux risques sociaux.",
+    "explanation_en": "France's social security system (Sécurité sociale) was established in 1945."
+  },
+  {
+    "id": "nat-soc-007",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quel numéro d'urgence permet de joindre gratuitement le SAMU (urgences médicales) en France ?",
+    "options_fr": [
+      "Le 15 (ou le 112)",
+      "Le 17",
+      "Le 18",
+      "Le 119"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le 15 permet de joindre le SAMU pour toute urgence médicale ; le 18 est celui des sapeurs-pompiers, le 17 celui de la police/gendarmerie, et le 112 le numéro d'urgence européen.",
+    "explanation_en": "15 connects to emergency medical services (SAMU); 18 is fire/rescue, 17 is police, and 112 is the EU-wide emergency number."
+  },
+  {
+    "id": "nat-soc-008",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quel numéro gratuit permet de signaler une situation d'enfance en danger en France ?",
+    "options_fr": [
+      "Le 119 (Allô Enfance en Danger)",
+      "Le 3919",
+      "Le 17",
+      "Le 15"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le 119 est le numéro national d'accueil et de protection de l'enfance en danger, gratuit et accessible 24h/24.",
+    "explanation_en": "119 is France's 24/7 national helpline for reporting child abuse or children in danger."
+  },
+  {
+    "id": "nat-soc-009",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Lors d'un entretien d'embauche en France, quelle information l'employeur a-t-il le droit de demander au candidat ?",
+    "options_fr": [
+      "Ses diplômes, compétences et expériences professionnelles en lien direct avec le poste",
+      "Ses convictions religieuses ou son appartenance syndicale",
+      "Ses projets de grossesse",
+      "Son orientation sexuelle ou ses opinions politiques"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Selon le Code du travail, les questions posées doivent avoir un lien direct et nécessaire avec l'emploi proposé ; toute question discriminatoire est interdite.",
+    "explanation_en": "Employers may only ask questions directly relevant to qualifications and job requirements."
+  },
+  {
+    "id": "nat-soc-010",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Un locataire souhaite décorer son appartement en accrochant des cadres légers ou en peignant un mur d'une couleur neutre sans transformer le logement. A-t-il besoin d'une autorisation écrite du propriétaire ?",
+    "options_fr": [
+      "Non, les petits aménagements réversibles sont libres tant qu'il ne transforme pas les locaux",
+      "Oui, il doit demander une autorisation préfectorale",
+      "Non, mais il peut aussi abattre un mur porteur sans accord",
+      "Il lui est interdit de percer le moindre trou même en rebouchant à la sortie"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le locataire peut aménager librement le logement (peinture neutre, cadres) tant qu'il n'effectue pas de gros travaux de transformation sans l'accord écrit du bailleur.",
+    "explanation_en": "Tenants may make minor, reversible decorative adjustments without landlord approval, whereas structural changes require written consent."
+  },
+  {
+    "id": "nat-soc-011",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Jeter des déchets ou une bouteille sur le trottoir en dehors d'une poubelle est :",
+    "options_fr": [
+      "Une infraction passible d'une amende forfaitaire",
+      "Autorisé dans les grandes villes",
+      "Interdit uniquement le dimanche",
+      "Sans aucune sanction"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'abandon de déchets sur la voie publique est puni d'une amende et porte atteinte à la propreté des espaces partagés.",
+    "explanation_en": "Littering on public streets is punishable by a fine."
+  },
+  {
+    "id": "nat-soc-012",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Qui exerce l'autorité parentale sur un enfant mineur en France ?",
+    "options_fr": [
+      "Les deux parents conjointement, dans l'intérêt de l'enfant",
+      "Uniquement le père",
+      "Uniquement la mère",
+      "Le directeur de l'école"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les père et mère (ou les deux parents) exercent en commun l'autorité parentale pour protéger l'enfant dans sa sécurité, sa santé et sa moralité, et assurer son éducation.",
+    "explanation_en": "Both parents share joint parental authority in the best interests of the child."
+  },
+  {
+    "id": "nat-soc-013",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quel numéro d'urgence gratuit permet de joindre la police ou la gendarmerie en France ?",
+    "options_fr": [
+      "Le 17 (ou le 112)",
+      "Le 15",
+      "Le 18",
+      "Le 3919"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le 17 est le numéro d'urgence de la police et de la gendarmerie nationales ; le 18 est celui des sapeurs-pompiers et le 15 celui du SAMU.",
+    "explanation_en": "17 is the emergency number for police/gendarmerie in France."
+  },
+  {
+    "id": "nat-soc-014",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quel numéro d'urgence gratuit permet de joindre les sapeurs-pompiers en France ?",
+    "options_fr": [
+      "Le 18 (ou le 112)",
+      "Le 15",
+      "Le 17",
+      "Le 119"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le 18 permet d'alerter les sapeurs-pompiers pour les situations de péril, accidents, incendies ou détresse.",
+    "explanation_en": "18 is the emergency number for firefighters/rescue services (sapeurs-pompiers)."
+  },
+  {
+    "id": "nat-soc-015",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quel est le rôle du médecin traitant dans le parcours de soins coordonné en France ?",
+    "options_fr": [
+      "Coordonner les soins, assurer le suivi médical régulier et orienter vers un médecin spécialiste lorsque nécessaire",
+      "Remplacer le tribunal en cas de litige commercial",
+      "Délivrer les cartes d'identité",
+      "Fixer les taux d'imposition de la commune"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Déclarer un médecin traitant permet un suivi médical coordonné et un meilleur niveau de remboursement par l'Assurance maladie.",
+    "explanation_en": "A médecin traitant coordinates medical care, maintains health records, and refers patients to specialists."
+  },
+  {
+    "id": "nat-soc-016",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "À quoi sert la carte Vitale ?",
+    "options_fr": [
+      "À justifier de ses droits à l'Assurance maladie et faciliter le remboursement des frais de santé",
+      "À voter aux élections législatives",
+      "À voyager sans passeport hors de l'Union européenne",
+      "À payer l'impôt sur le revenu"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La carte Vitale contient les informations nécessaires au remboursement rapide des soins par l'Assurance maladie.",
+    "explanation_en": "The Carte Vitale verifies health insurance coverage and speeds up medical reimbursements."
+  },
+  {
+    "id": "nat-soc-017",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quelle assurance est obligatoire pour tout propriétaire ou locataire occupant un logement en France ?",
+    "options_fr": [
+      "L'assurance habitation (couvrant notamment les risques locatifs)",
+      "Une assurance voyage internationale obligatoire à l'année",
+      "Aucune assurance n'est demandée aux locataires",
+      "Une assurance vie privée"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le locataire a l'obligation légale de s'assurer contre les risques locatifs (dégâts des eaux, incendie, explosion) et d'en justifier chaque année au bailleur.",
+    "explanation_en": "Tenants in France are legally required to carry housing/rental liability insurance (assurance habitation)."
+  },
+  {
+    "id": "nat-soc-018",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quel est l'intérêt du tri sélectif et de la réduction des déchets au quotidien ?",
+    "options_fr": [
+      "Favoriser le recyclage, limiter la pollution et préserver les ressources naturelles et l'environnement",
+      "Augmenter le volume des ordures ménagères non triées",
+      "Remplacer le paiement des impôts",
+      "Aucun intérêt écologique"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Trier ses déchets (emballages, verre, biodéchets selon les consignes locales) contribue à la protection de l'environnement et à l'économie circulaire.",
+    "explanation_en": "Sorting waste and reducing trash supports recycling, resource conservation, and environmental protection."
+  },
+  {
+    "id": "nat-soc-019",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Un parent souhaite inscrire son enfant de 4 ans à l'école. L'école publique est-elle gratuite et accessible à tous les enfants résidant en France ?",
+    "options_fr": [
+      "Oui, l'école publique est gratuite, laïque et ouverte à tous les enfants à partir de 3 ans (âge de l'instruction obligatoire)",
+      "Non, l'école primaire publique est payante dans toutes les communes",
+      "Uniquement pour les enfants déjà titulaires de la nationalité française",
+      "Seulement à partir de 10 ans"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L'enseignement public est gratuit et laïque ; l'instruction est obligatoire dès 3 ans pour tout enfant résidant en France, quelle que soit sa nationalité.",
+    "explanation_en": "Public schooling in France is free and secular, with compulsory instruction starting at age 3 for children residing in France."
+  },
+  {
+    "id": "nat-soc-020",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Vous avez un désaccord financier ou contractuel avec un commerçant ou un voisin et souhaitez éviter un long procès. Quel dispositif amiable existe en France ?",
+    "options_fr": [
+      "La conciliation de justice ou la médiation (avec un conciliateur de justice ou un médiateur)",
+      "La vengeance privée",
+      "L'interdiction absolue de régler le litige à l'amiable",
+      "L'intervention du président de la République"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le conciliateur de justice aide gratuitement à trouver un accord amiable pour résoudre certains litiges civils du quotidien.",
+    "explanation_en": "A conciliateur de justice or mediator helps parties reach a free, amicable settlement in everyday disputes."
+  },
+  {
+    "id": "nat-soc-021",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Un salarié en CDI souhaite poser des congés payés. Comment cela fonctionne-t-il en France ?",
+    "options_fr": [
+      "Tout salarié acquiert des droits à congés payés et les dates sont fixées selon les règles de l'entreprise et du Code du travail",
+      "Les congés payés n'existent pas dans le secteur privé",
+      "Le salarié peut partir sans prévenir ni respecter les règles de planning de l'entreprise",
+      "Les congés payés sont réservés aux fonctionnaires uniquement"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le Code du travail garantit des congés payés à tout salarié (généralement 5 semaines pour une année complète de travail effectif).",
+    "explanation_en": "Paid annual leave is guaranteed under French labor law and scheduled according to workplace and statutory rules."
+  },
+  {
+    "id": "nat-soc-022",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Dans les transports en commun (métro, bus, train), quelle règle s'applique à tous les voyageurs ?",
+    "options_fr": [
+      "Acheter et valider un titre de transport valable et respecter les règles de sécurité et de courtoisie (places prioritaires, calme)",
+      "Voyager sans titre de transport tant que la rame n'est pas bondée",
+      "Occuper les places réservées aux personnes handicapées ou âgées sans les céder",
+      "Actionner le signal d'alarme sans motif réel"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Voyager sans titre de transport valide expose à une amende, et le respect des autres usagers (places réservées, sécurité) est essentiel à la vie collective.",
+    "explanation_en": "Passengers must hold/validate a valid ticket and follow safety and courtesy rules, including priority seating."
+  },
+  {
+    "id": "nat-soc-023",
+    "theme": "Vivre dans la société française",
+    "type": "situation",
+    "question_fr": "Vous emménagez dans un nouveau logement en France. Quelle démarche pratique est recommandée pour vos impôts et démarches administratives ?",
+    "options_fr": [
+      "Mettre à jour son adresse auprès des services fiscaux (impots.gouv.fr) et des organismes concernés (Assurance maladie, employeur, ANEF le cas échéant)",
+      "Ne jamais changer d'adresse afin de garder l'ancienne carte d'électeur",
+      "Demander un nouveau passeport à chaque déménagement",
+      "Payer deux fois l'impôt sur le revenu"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Actualiser son adresse sur impots.gouv.fr et auprès des administrations et organismes sociaux garantit la bonne réception des courriers et avis officiels.",
+    "explanation_en": "Updating your address with tax authorities (impots.gouv.fr) and relevant agencies ensures official notices reach you."
+  },
+  {
+    "id": "nat-soc-024",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quelle est la différence entre un mariage et un PACS en France ?",
+    "options_fr": [
+      "Le mariage est une union solennelle célébrée en mairie créant des droits et devoirs plus étendus (notamment en matière successorale et de pension de réversion), tandis que le PACS est un contrat d'organisation de vie commune plus souple",
+      "Le PACS et le mariage sont juridiquement identiques en tout point",
+      "Le PACS est réservé uniquement aux personnes de même sexe",
+      "Le mariage n'est pas enregistré à l'état civil"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le mariage (célébré en mairie) et le PACS (enregistré en mairie ou chez un notaire) sont deux cadres d'union reconnus par la loi, avec des effets juridiques distincts.",
+    "explanation_en": "Marriage is a civil ceremony in a mairie with broader legal/inheritance effects, whereas a PACS is a more flexible civil partnership contract."
+  },
+  {
+    "id": "nat-soc-025",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "À quel âge s'applique l'obligation de formation pour les jeunes en France (en complément de l'instruction obligatoire de 3 à 16 ans) ?",
+    "options_fr": [
+      "De 16 à 18 ans",
+      "De 12 à 14 ans",
+      "De 18 à 25 ans",
+      "Aucune obligation après 16 ans"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Après l'instruction obligatoire de 3 à 16 ans, les jeunes de 16 à 18 ans sont soumis à une obligation de formation (scolarité, apprentissage, accompagnement).",
+    "explanation_en": "Following compulsory schooling from ages 3 to 16, youth aged 16–18 are subject to a training/education obligation."
+  },
+  {
+    "id": "nat-soc-026",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quel organisme verse généralement les prestations familiales et certaines aides au logement en France ?",
+    "options_fr": [
+      "La CAF (Caisse d'allocations familiales)",
+      "Le Conseil constitutionnel",
+      "La Banque de France",
+      "Le Sénat"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La Caisse d'allocations familiales (CAF) gère notamment les prestations familiales et les aides personnelles au logement (APL/ALF/ALS).",
+    "explanation_en": "The CAF (Caisse d'allocations familiales) administers family benefits and housing allowances."
+  },
+  {
+    "id": "nat-soc-027",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quel numéro d'urgence européen fonctionne gratuitement dans tous les pays de l'Union européenne ?",
+    "options_fr": [
+      "Le 112",
+      "Le 999",
+      "Le 911",
+      "Le 100"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le 112 est le numéro d'urgence unique européen, gratuit depuis n'importe quel téléphone fixe ou mobile.",
+    "explanation_en": "112 is the free single emergency number across the European Union."
+  },
+  {
+    "id": "nat-soc-028",
+    "theme": "Vivre dans la société française",
+    "type": "knowledge",
+    "question_fr": "Quel est l'objectif de la protection sociale en France ?",
+    "options_fr": [
+      "Protéger les personnes contre les conséquences financières des risques sociaux (maladie, maternité, invalidité, vieillesse, accident du travail, famille)",
+      "Supprimer toute prise en charge des soins médicaux",
+      "Réserver la retraite aux seuls élus",
+      "Remplacer le droit du travail"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La protection sociale repose sur la solidarité collective pour couvrir les principaux risques de l'existence.",
+    "explanation_en": "Social protection provides collective security against major life risks such as illness, disability, retirement, and family needs."
   }
 ]
