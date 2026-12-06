@@ -71,6 +71,7 @@ Then `npm run build` / redeploy. Each build stamps a new service-worker version,
 | **Entretien** | 40 likely interview questions. Record yourself answering (audio stays on the phone, not saved), then compare with tips, a model answer and links to the relevant pages. +5 XP per question practised. |
 | **Mes erreurs** | Questions you got wrong. A mistake is cleared after 2 correct answers in a row in practice. |
 
+- **Français B2 · TCF IRN:** practice and timed mock tests in the official TCF IRN format (France Éducation International): compréhension orale 25 questions / 20 min (each recording heard once), compréhension écrite 25 / 35 min, expression écrite 3 tasks / 30 min, expression orale 3 tasks / 10 min. Listening uses the device's French text-to-speech voices (two voices for dialogues). Writing and speaking end with a model answer and a self-assessment checklist (each item = 4/20). Levels shown are estimates: comprehension = highest level where you get ≥ 60 %; expression uses the TCF scale (B2 = 10-13/20). Content lives in `src/data/b2/` (grammar, ce, co, ee, eo JSON).
 - **Links to reading pages:** most questions have a "📖 Relire la page" button in the feedback panel and in exam review; it opens the page on top without leaving the quiz.
 - **Réglages:** exam date (home shows a countdown and readiness = average of the last 3 mock exams, else practice accuracy), daily goal, sounds, English explanations, vocabulary underline, backup export/import, reset.
 - **Backup:** *Exporter* saves a JSON file (on Android the share sheet can send it straight to Google Drive); *Importer* restores it after a confirmation.
@@ -132,5 +133,6 @@ src/lib/storage.ts         localStorage progress, XP, levels, streak, prefs
 src/lib/sound.ts           synthesised sound effects
 src/screens/               Home, DrillSetup, Practice, Exam, ExamResults, ReadingHub, Reader, Words, Interview, Settings
 src/components/            shared UI, Mascot (Coco), Confetti
+src/b2/                    Français B2 section (hub, quiz, writing, speaking, types)
 src/styles.css             all styles (light + dark mode)
 ```

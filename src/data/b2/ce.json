@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "ce-001",
+    "level": "A2",
+    "docType": "Affiche",
+    "text": "PHARMACIE DU CENTRE\nHoraires d’ouverture :\nLundi au vendredi : 8 h 30 – 19 h 30\nSamedi : 9 h – 13 h\nDimanche : fermé\nLe dimanche, en cas d’urgence, appelez le 3237 pour trouver la pharmacie de garde.",
+    "question": "Le samedi, à quelle heure la pharmacie ferme-t-elle ?",
+    "options_fr": [
+      "À 19 h 30",
+      "À 13 h",
+      "À 9 h",
+      "Elle est fermée toute la journée"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "L’affiche indique « Samedi : 9 h – 13 h » : la pharmacie ferme donc à 13 h.",
+    "explanation_en": "The notice says 'Samedi : 9 h – 13 h', so the pharmacy closes at 1 p.m. on Saturdays."
+  },
+  {
+    "id": "ce-002",
+    "level": "A2",
+    "docType": "Message",
+    "text": "Salut Inès !\nFinalement, on se retrouve à 18 h 30 et pas à 18 h : mon train a du retard. Rendez-vous au café en face de la gare, comme prévu. À tout à l’heure !\nPaul",
+    "question": "Qu’est-ce qui change pour le rendez-vous ?",
+    "options_fr": [
+      "L’heure",
+      "Le lieu",
+      "Le jour",
+      "Le moyen de transport"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Paul écrit « on se retrouve à 18 h 30 et pas à 18 h » ; le lieu reste le même (« comme prévu »).",
+    "explanation_en": "Paul writes that they will meet at 6.30 instead of 6 p.m.; the place stays the same ('comme prévu')."
+  },
+  {
+    "id": "ce-003",
+    "level": "A2",
+    "docType": "Petite annonce",
+    "text": "À VENDRE\nVélo de ville pour femme, bleu, très bon état, avec panier et antivol.\nPrix : 80 € (à discuter).\nVisible le soir après 18 h, quartier Saint-Michel.\nContact : velo.saintmichel@exemple.fr",
+    "question": "Quand peut-on voir le vélo ?",
+    "options_fr": [
+      "Le matin",
+      "Le week-end seulement",
+      "Le soir après 18 h",
+      "À l’heure du déjeuner"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "L’annonce précise : « Visible le soir après 18 h ».",
+    "explanation_en": "The ad says the bike can be seen in the evening after 6 p.m. ('Visible le soir après 18 h')."
+  },
+  {
+    "id": "ce-004",
+    "level": "A2",
+    "docType": "Notice",
+    "text": "PISCINE MUNICIPALE – RÈGLEMENT\n• Bonnet de bain obligatoire.\n• Shorts de bain interdits : maillot ajusté uniquement.\n• Douche obligatoire avant d’entrer dans le bassin.\n• Enfants de moins de 10 ans accompagnés d’un adulte.",
+    "question": "Qu’est-ce qui est interdit à la piscine ?",
+    "options_fr": [
+      "Le bonnet de bain",
+      "La douche avant le bassin",
+      "Les enfants accompagnés d’un adulte",
+      "Le short de bain"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le règlement dit « Shorts de bain interdits » ; le bonnet et la douche sont au contraire obligatoires.",
+    "explanation_en": "The rules say swim shorts are forbidden ('Shorts de bain interdits'); the cap and the shower are compulsory, not forbidden."
+  },
+  {
+    "id": "ce-005",
+    "level": "A2",
+    "docType": "Affiche",
+    "text": "MÉDIATHÈQUE JULES-VERNE\nPour cause de travaux, la médiathèque sera fermée du lundi 3 au samedi 8 mars.\nRéouverture le mardi 11 mars à 10 h.\nPendant la fermeture, vous pouvez rendre vos livres dans la boîte de retour, à droite de l’entrée.",
+    "question": "Pendant les travaux, comment peut-on rendre ses livres ?",
+    "options_fr": [
+      "On ne peut pas les rendre",
+      "On les dépose dans la boîte à droite de l’entrée",
+      "On les apporte à la mairie",
+      "On les rend le lundi 3 mars à 10 h"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "L’affiche indique qu’on peut « rendre vos livres dans la boîte de retour, à droite de l’entrée ».",
+    "explanation_en": "The notice says books can be returned in the return box to the right of the entrance."
+  },
+  {
+    "id": "ce-006",
+    "level": "A2",
+    "docType": "Courriel",
+    "text": "Objet : Votre rendez-vous\nBonjour,\nLe docteur Martin sera absent le jeudi 14 novembre. Votre rendez-vous de 10 h est déplacé au vendredi 15 novembre, à la même heure. Si cette date ne vous convient pas, merci d’appeler le cabinet.\nCordialement,\nLe secrétariat",
+    "question": "Quand a lieu le nouveau rendez-vous ?",
+    "options_fr": [
+      "Le vendredi 15 novembre à 10 h",
+      "Le jeudi 14 novembre à 10 h",
+      "Le vendredi 15 novembre à 14 h",
+      "Le jeudi 15 novembre à 10 h"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le rendez-vous est « déplacé au vendredi 15 novembre, à la même heure », c’est-à-dire à 10 h.",
+    "explanation_en": "The appointment is moved to Friday 15 November 'at the same time', i.e. 10 a.m."
+  },
+  {
+    "id": "ce-007",
+    "level": "A2",
+    "docType": "Affiche",
+    "text": "MARCHÉ DE PLEIN AIR\nTous les mercredis et samedis, de 7 h à 13 h, place de la Mairie.\nFruits, légumes, fromages, fleurs.\nCes jours-là, le stationnement sur la place est interdit à partir de 6 h.",
+    "question": "Les jours de marché, à partir de quelle heure ne peut-on plus se garer sur la place ?",
+    "options_fr": [
+      "À partir de 13 h",
+      "À partir de 7 h",
+      "À partir de 6 h",
+      "Toute la journée"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "L’affiche précise que le stationnement est interdit « à partir de 6 h » ; le marché, lui, commence à 7 h.",
+    "explanation_en": "The poster says parking is forbidden from 6 a.m.; 7 a.m. is when the market itself starts."
+  },
+  {
+    "id": "ce-008",
+    "level": "A2",
+    "docType": "Notice",
+    "text": "AVIS AUX RÉSIDENTS\nMardi 12 avril, l’eau sera coupée de 9 h à 12 h dans tout l’immeuble pour une réparation. Pensez à garder un peu d’eau en bouteille.\nMerci de votre compréhension.\nLe gardien",
+    "question": "Que conseille le gardien aux résidents ?",
+    "options_fr": [
+      "Quitter l’immeuble mardi matin",
+      "Appeler le gardien avant 9 h",
+      "Fermer leurs robinets à midi",
+      "Prévoir de l’eau en bouteille"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le gardien écrit : « Pensez à garder un peu d’eau en bouteille. »",
+    "explanation_en": "The caretaker writes 'Pensez à garder un peu d’eau en bouteille' – remember to keep some bottled water."
+  },
+  {
+    "id": "ce-009",
+    "level": "A2",
+    "docType": "Petite annonce",
+    "text": "Étudiante de 20 ans, sérieuse, propose de garder vos enfants le mercredi après-midi et le samedi. Aide aux devoirs possible. Tarif : 12 € de l’heure. Je parle français et anglais.\nContact : garde.enfants@exemple.fr",
+    "question": "Quels jours l’étudiante est-elle disponible ?",
+    "options_fr": [
+      "Tous les jours après l’école",
+      "Le samedi et le dimanche",
+      "Le mercredi après-midi et le samedi",
+      "Le mercredi matin seulement"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "L’annonce dit qu’elle garde les enfants « le mercredi après-midi et le samedi ».",
+    "explanation_en": "The ad says she offers childcare on Wednesday afternoons and Saturdays."
+  },
+  {
+    "id": "ce-010",
+    "level": "A2",
+    "docType": "Affiche",
+    "text": "RÉSEAU DE BUS – LIGNE 5\nÀ partir du 2 mai, l’arrêt « Poste » est déplacé de 100 mètres, devant la boulangerie Dupont.\nLes horaires ne changent pas.\nPlus d’informations à l’agence, rue Victor-Hugo.",
+    "question": "Qu’est-ce qui change le 2 mai ?",
+    "options_fr": [
+      "Les horaires de la ligne 5",
+      "L’emplacement de l’arrêt « Poste »",
+      "L’adresse de l’agence",
+      "Le numéro de la ligne"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "L’arrêt « Poste » est « déplacé de 100 mètres » ; l’affiche précise que les horaires ne changent pas.",
+    "explanation_en": "The 'Poste' stop is moved 100 metres; the notice states the timetable does not change."
+  },
+  {
+    "id": "ce-011",
+    "level": "A2",
+    "docType": "Affiche",
+    "text": "LE PETIT ZINC\nFormule du midi (du lundi au vendredi) : 14 €\nEntrée + plat ou plat + dessert\nCafé offert avec la formule\nLe soir : menu à 24 €\nRéservation conseillée le vendredi",
+    "question": "Qu’est-ce qui est offert avec la formule du midi ?",
+    "options_fr": [
+      "Un café",
+      "Un dessert",
+      "Une entrée",
+      "Une boisson fraîche"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L’affiche indique « Café offert avec la formule ». L’entrée et le dessert sont au choix, mais pas offerts en plus.",
+    "explanation_en": "The board says 'Café offert avec la formule' – a free coffee. The starter or dessert is part of the set menu, not an extra."
+  },
+  {
+    "id": "ce-012",
+    "level": "A2",
+    "docType": "Notice",
+    "text": "LAVERIE AUTOMATIQUE\nOuverte 7 jours sur 7, de 7 h à 22 h\nLave-linge 8 kg : 4,50 €\nSèche-linge : 1 € les 10 minutes\nLessive comprise dans le prix du lavage\nPaiement par carte ou en pièces",
+    "question": "Combien coûtent 20 minutes de séchage ?",
+    "options_fr": [
+      "1 €",
+      "2 €",
+      "4,50 €",
+      "8 €"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le sèche-linge coûte « 1 € les 10 minutes », donc 2 € pour 20 minutes.",
+    "explanation_en": "The dryer costs €1 per 10 minutes, so 20 minutes cost €2."
+  },
+  {
+    "id": "ce-013",
+    "level": "B1",
+    "docType": "Courriel",
+    "text": "Objet : Pot de départ de Sylvie\nBonjour à tous,\nComme vous le savez, Sylvie part à la retraite à la fin du mois, après vingt-deux ans dans l’entreprise. Nous organisons un petit pot en son honneur le jeudi 27 juin à 17 h, dans la salle de réunion du deuxième étage. Pour le cadeau, une enveloppe circule dans les bureaux jusqu’à mardi : chacun donne ce qu’il veut. Merci de ne rien dire à Sylvie, c’est une surprise !\nBonne journée,\nKarim",
+    "question": "Que demande Karim à ses collègues ?",
+    "options_fr": [
+      "D’organiser la fête dans leur bureau",
+      "De garder le secret",
+      "De donner une somme fixe pour le cadeau",
+      "D’arriver avant 17 h"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Karim écrit : « Merci de ne rien dire à Sylvie, c’est une surprise ! » Pour le cadeau, « chacun donne ce qu’il veut ».",
+    "explanation_en": "Karim asks them not to tell Sylvie because it is a surprise; for the present, everyone gives what they like, not a fixed sum."
+  },
+  {
+    "id": "ce-014",
+    "level": "B1",
+    "docType": "Article",
+    "text": "Depuis le printemps, un jardin partagé a ouvert derrière l’école Jean-Moulin. Une trentaine d’habitants du quartier y cultivent des légumes et des fleurs sur des parcelles prêtées gratuitement par la mairie. En échange, chacun s’engage à participer à l’entretien des allées et à une journée collective par mois. « Au début, je venais pour les tomates. Maintenant, je viens surtout pour discuter avec les voisins », raconte Mireille, 67 ans. Toutes les parcelles sont occupées, et une liste d’attente a été créée.",
+    "question": "Que doivent faire les jardiniers en échange de leur parcelle ?",
+    "options_fr": [
+      "Payer une petite location à la mairie",
+      "Donner une partie de leurs légumes à l’école",
+      "Venir discuter avec les voisins chaque semaine",
+      "Entretenir les allées et participer à une journée collective par mois"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "L’article précise : « En échange, chacun s’engage à participer à l’entretien des allées et à une journée collective par mois. » Les parcelles sont prêtées gratuitement.",
+    "explanation_en": "The article says that in exchange, each gardener helps maintain the paths and takes part in one group day a month; the plots are lent free of charge."
+  },
+  {
+    "id": "ce-015",
+    "level": "B1",
+    "docType": "Lettre administrative",
+    "text": "Madame, Monsieur,\nVotre demande de carte nationale d’identité a bien été enregistrée en ligne. Votre rendez-vous est fixé au lundi 9 octobre à 14 h 15, au service État civil de la mairie. Ce jour-là, présentez-vous avec votre ancienne carte, une photo d’identité de moins de six mois et un justificatif de domicile récent. Attention : un dossier incomplet ne pourra pas être traité et un nouveau rendez-vous devra être pris.\nLe service État civil",
+    "question": "Que se passe-t-il si un document manque le jour du rendez-vous ?",
+    "options_fr": [
+      "La mairie complète le dossier elle-même",
+      "Le rendez-vous est simplement retardé d’une heure",
+      "Il faudra prendre un nouveau rendez-vous",
+      "On peut envoyer le document par courriel"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "La lettre indique qu’« un dossier incomplet ne pourra pas être traité et un nouveau rendez-vous devra être pris ».",
+    "explanation_en": "The letter says an incomplete application cannot be processed and a new appointment will have to be made."
+  },
+  {
+    "id": "ce-016",
+    "level": "B1",
+    "docType": "Brochure",
+    "text": "ATELIERS « CLIC ET VOUS »\nVous avez du mal avec votre smartphone ou les démarches en ligne ? L’espace numérique de la médiathèque propose des ateliers gratuits chaque jeudi matin. Au programme : créer une adresse électronique, prendre rendez-vous chez le médecin sur Internet, déclarer ses revenus, éviter les arnaques. Les groupes sont limités à six personnes pour que chacun puisse poser ses questions. Inscription obligatoire à l’accueil ou par téléphone. Vous pouvez venir avec votre propre appareil ou utiliser les tablettes de la médiathèque.",
+    "question": "Pourquoi les groupes sont-ils petits ?",
+    "options_fr": [
+      "Pour permettre à chacun de poser ses questions",
+      "Parce que la médiathèque n’a que six tablettes",
+      "Parce que l’inscription se fait par téléphone",
+      "Parce que les ateliers ont lieu le matin"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le document explique que les groupes sont limités à six personnes « pour que chacun puisse poser ses questions ».",
+    "explanation_en": "The brochure says groups are limited to six people so that everyone can ask their questions."
+  },
+  {
+    "id": "ce-017",
+    "level": "B1",
+    "docType": "Petite annonce",
+    "text": "Colocation – Lyon 7e\nNous sommes deux étudiantes en master et cherchons une troisième colocataire à partir du 1er septembre. Chambre meublée de 12 m², dans un appartement lumineux à cinq minutes du métro. Loyer : 420 € par mois, charges comprises (eau, électricité, Internet). Nous aimons cuisiner ensemble le week-end, mais chacune respecte le calme des autres pendant la semaine. Animaux non acceptés. Visites possibles à partir du 15 août.",
+    "question": "Qu’est-ce qui est compris dans le loyer ?",
+    "options_fr": [
+      "Les repas du week-end",
+      "L’abonnement de métro",
+      "Uniquement l’eau",
+      "L’eau, l’électricité et Internet"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "L’annonce précise : « charges comprises (eau, électricité, Internet) ».",
+    "explanation_en": "The ad says bills are included: water, electricity and internet."
+  },
+  {
+    "id": "ce-018",
+    "level": "B1",
+    "docType": "Courriel",
+    "text": "Objet : Votre demande de compensation\nMadame,\nNous avons bien reçu votre demande concernant le retard de 75 minutes de votre train du 3 février. Conformément à nos conditions, un retard de plus d’une heure donne droit au remboursement de 50 % du prix du billet. Ce montant sera versé sur votre compte bancaire sous dix jours ouvrés. Vous n’avez aucune autre démarche à effectuer.\nNous vous prions de nous excuser pour la gêne occasionnée.\nLe service clientèle",
+    "question": "Qu’obtient la cliente ?",
+    "options_fr": [
+      "Le remboursement total du billet",
+      "Un bon d’achat valable dix jours",
+      "Le remboursement de la moitié du prix du billet",
+      "Un billet gratuit pour un prochain voyage"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Le retard dépasse une heure, ce qui « donne droit au remboursement de 50 % du prix du billet », soit la moitié.",
+    "explanation_en": "Because the delay was over an hour, she is entitled to a 50% refund of the ticket price, i.e. half."
+  },
+  {
+    "id": "ce-019",
+    "level": "B1",
+    "docType": "Article",
+    "text": "Bonne nouvelle pour les cyclistes du quartier Est : la nouvelle piste cyclable reliant la gare au campus universitaire ouvrira dès lundi. Longue de quatre kilomètres, elle est séparée de la route par une bordure en béton, ce qui devrait rassurer les parents et les cyclistes débutants. Pendant les travaux, qui ont duré huit mois, de nombreux commerçants s’étaient plaints de la disparition de places de stationnement. La mairie promet d’ouvrir un nouveau parking de 80 places au printemps prochain.",
+    "question": "Quel est le sujet principal de l’article ?",
+    "options_fr": [
+      "L’ouverture prochaine d’une piste cyclable",
+      "Les plaintes des commerçants du quartier",
+      "Un nouveau parking prévu au printemps",
+      "Les travaux de rénovation de la gare"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L’article annonce dès la première phrase l’ouverture de la piste cyclable ; les commerçants et le parking ne sont que des détails secondaires.",
+    "explanation_en": "The first sentence announces the opening of the cycle lane; the shopkeepers and the car park are secondary details."
+  },
+  {
+    "id": "ce-020",
+    "level": "B1",
+    "docType": "Message",
+    "text": "Chers voisins,\nNous fêterons l’anniversaire de notre fils samedi soir, à partir de 20 h. Nous ferons attention au bruit, mais la musique risque de s’entendre un peu jusqu’à minuit. Si cela vous gêne vraiment, n’hésitez pas à sonner chez nous (3e étage, porte de gauche). Et si vous voulez passer boire un verre, vous êtes les bienvenus !\nLa famille Garnier",
+    "question": "Pourquoi la famille Garnier a-t-elle écrit ce mot ?",
+    "options_fr": [
+      "Pour se plaindre du bruit des voisins",
+      "Pour prévenir d’une fête et du bruit possible",
+      "Pour annoncer un déménagement",
+      "Pour demander de l’aide pour organiser la fête"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "La famille annonce une fête samedi soir et prévient que « la musique risque de s’entendre un peu jusqu’à minuit ».",
+    "explanation_en": "The family announces a party on Saturday night and warns that the music may be heard until midnight."
+  },
+  {
+    "id": "ce-021",
+    "level": "B1",
+    "docType": "Notice",
+    "text": "PARACÉTAMOL 500 mg – comprimés\nAdultes et enfants de plus de 50 kg : 1 à 2 comprimés par prise, à renouveler si besoin au bout de 4 heures minimum. Ne pas dépasser 6 comprimés par jour. Avaler le comprimé avec un grand verre d’eau. En cas de fièvre qui dure plus de trois jours ou de douleur qui dure plus de cinq jours, consultez un médecin. Conserver hors de la portée des enfants.",
+    "question": "Dans quel cas faut-il consulter un médecin ?",
+    "options_fr": [
+      "Après chaque prise de deux comprimés",
+      "Si on a oublié une prise",
+      "Si on pèse moins de 50 kg",
+      "Si la fièvre dure plus de trois jours"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "La notice dit : « En cas de fièvre qui dure plus de trois jours […], consultez un médecin. »",
+    "explanation_en": "The leaflet says to see a doctor if a fever lasts more than three days (or pain more than five days)."
+  },
+  {
+    "id": "ce-022",
+    "level": "B1",
+    "docType": "Courriel",
+    "text": "Objet : Formation bureautique\nBonjour Madame Lefèvre,\nÀ la suite de votre entretien annuel, votre demande de formation sur le tableur a été acceptée. La session aura lieu les 14 et 15 mars, de 9 h à 17 h, dans nos locaux de Nantes. Vos frais de déplacement et de repas seront pris en charge par l’entreprise ; conservez bien vos tickets de caisse. Merci de prévenir votre responsable pour organiser votre absence du service.\nCordialement,\nLe service des ressources humaines",
+    "question": "Que doit faire Mme Lefèvre pour être remboursée de ses frais ?",
+    "options_fr": [
+      "Conserver ses tickets de caisse",
+      "Demander l’accord de son responsable",
+      "Envoyer un courriel aux ressources humaines",
+      "Réserver son repas à l’avance"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les frais sont pris en charge et le courriel précise : « conservez bien vos tickets de caisse ». Prévenir le responsable sert à organiser son absence, pas au remboursement.",
+    "explanation_en": "Costs are covered and she is told to keep her receipts. Informing her manager is about organising her absence, not the refund."
+  },
+  {
+    "id": "ce-023",
+    "level": "B1",
+    "docType": "Brochure",
+    "text": "ASSOCIATION « LES FOULÉES DU CANAL »\nVous voulez courir mais vous n’osez pas commencer seul ? Rejoignez notre club de course à pied ! Débutants bienvenus : un groupe « remise en forme » se retrouve le mardi à 18 h 30 et alterne marche et course. Les coureurs confirmés s’entraînent le jeudi soir et le dimanche matin. Cotisation annuelle : 35 €, certificat médical demandé à l’inscription. Première séance d’essai gratuite.",
+    "question": "Qu’est-ce que l’association propose aux débutants ?",
+    "options_fr": [
+      "Un entraînement le dimanche matin",
+      "Un groupe qui alterne marche et course le mardi",
+      "Une cotisation annuelle gratuite",
+      "Des séances sans certificat médical"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Pour les débutants, « un groupe « remise en forme » se retrouve le mardi à 18 h 30 et alterne marche et course ». Le dimanche est pour les coureurs confirmés.",
+    "explanation_en": "Beginners have a 'remise en forme' group on Tuesdays that alternates walking and running; Sunday sessions are for experienced runners."
+  },
+  {
+    "id": "ce-024",
+    "level": "B1",
+    "docType": "Article",
+    "text": "Le premier samedi de chaque mois, la salle des fêtes de Villiers se transforme en atelier. Grille-pain qui ne chauffe plus, lampe cassée, pantalon troué : les habitants apportent leurs objets abîmés, et des bénévoles les aident à les réparer. Le service est gratuit, mais on peut laisser une petite participation pour acheter des pièces. L’objectif n’est pas seulement de faire des économies : il s’agit aussi de réduire les déchets et d’apprendre à se débrouiller soi-même. L’an dernier, près de 300 objets ont ainsi retrouvé une seconde vie.",
+    "question": "Selon l’article, quel est l’objectif de cet atelier ?",
+    "options_fr": [
+      "Vendre des objets d’occasion",
+      "Réparer les objets à la place des habitants contre paiement",
+      "Réduire les déchets et apprendre à réparer soi-même",
+      "Recruter de nouveaux bénévoles"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "L’article indique qu’« il s’agit aussi de réduire les déchets et d’apprendre à se débrouiller soi-même ». Les bénévoles aident, ils ne réparent pas à la place des habitants, et le service est gratuit.",
+    "explanation_en": "The article says the aim is also to reduce waste and learn to fix things yourself. Volunteers help rather than do the work, and it is free."
+  },
+  {
+    "id": "ce-025",
+    "level": "B1",
+    "docType": "Courriel",
+    "text": "Objet : Sortie au musée – classe de 5e B\nMadame, Monsieur,\nLe vendredi 18 avril, la classe de votre enfant visitera le musée des Beaux-Arts. Le départ en car aura lieu à 8 h 15 devant le collège, et le retour est prévu vers 16 h 30. Les élèves devront apporter un pique-nique et une bouteille d’eau. La sortie est gratuite, mais l’autorisation ci-jointe doit être signée et rendue au professeur principal avant le 11 avril.\nCordialement,\nM. Dubois, professeur d’histoire",
+    "question": "Que doivent faire les parents avant le 11 avril ?",
+    "options_fr": [
+      "Payer la sortie au collège",
+      "Préparer le pique-nique",
+      "Accompagner la classe en car",
+      "Rendre l’autorisation signée"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le courriel précise que « l’autorisation ci-jointe doit être signée et rendue […] avant le 11 avril ». Le pique-nique concerne le jour de la sortie.",
+    "explanation_en": "The email says the attached permission slip must be signed and returned before 11 April; the picnic is for the day of the trip."
+  },
+  {
+    "id": "ce-026",
+    "level": "B1",
+    "docType": "Message",
+    "text": "Bonjour Monsieur Petit, ici le garage Moreau. Nous avons terminé la révision de votre voiture. Nous avons aussi remarqué que les pneus avant sont très usés ; nous ne les avons pas changés sans votre accord. Pouvez-vous nous rappeler pour nous dire ce que vous décidez ? Votre véhicule est prêt : vous pouvez venir le chercher dès cet après-midi, jusqu’à 18 h. Merci et bonne journée.",
+    "question": "Pourquoi le garage demande-t-il à M. Petit de rappeler ?",
+    "options_fr": [
+      "Pour fixer la date de la révision",
+      "Parce que la voiture ne sera prête que demain",
+      "Pour avoir son accord sur le changement des pneus",
+      "Pour régler la facture par téléphone"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Le garage n’a pas changé les pneus « sans votre accord » et demande à M. Petit de dire « ce que vous décidez ».",
+    "explanation_en": "The garage did not replace the tyres without his agreement and asks him to call back with his decision."
+  },
+  {
+    "id": "ce-027",
+    "level": "B1",
+    "docType": "Brochure",
+    "text": "NOUVEAU : à partir du 1er janvier, tous les emballages se trient !\nPots de yaourt, barquettes, films plastiques, sachets : vous pouvez désormais tous les déposer dans le bac jaune, en plus des bouteilles, des cartons et des boîtes de conserve. Inutile de les laver : il suffit de bien les vider. Les emballages doivent être jetés en vrac, et non dans un sac fermé. Le verre, lui, reste à déposer dans les conteneurs de rue.",
+    "question": "Selon ce document, comment faut-il mettre les emballages dans le bac jaune ?",
+    "options_fr": [
+      "Vidés et jetés en vrac",
+      "Lavés et placés dans un sac fermé",
+      "Mélangés avec le verre",
+      "Seulement s’il s’agit de bouteilles ou de cartons"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le document dit qu’il est inutile de laver les emballages, qu’il faut « bien les vider » et les jeter « en vrac, et non dans un sac fermé ».",
+    "explanation_en": "The leaflet says there is no need to wash packaging: just empty it and put it in loose, not in a closed bag."
+  },
+  {
+    "id": "ce-028",
+    "level": "B1",
+    "docType": "Courriel",
+    "text": "Objet : État des lieux de sortie\nBonjour Monsieur Benali,\nVous nous avez informés de votre départ du logement au 30 juin. L’état des lieux de sortie est prévu ce jour-là à 10 h. L’appartement devra être entièrement vide et propre, et vous devrez rendre toutes les clés, y compris celles de la cave et de la boîte aux lettres. Votre dépôt de garantie vous sera restitué dans un délai d’un mois si aucun dégât n’est constaté.\nBien cordialement,\nAgence Immo-Sud",
+    "question": "À quelle condition le dépôt de garantie sera-t-il rendu dans un délai d’un mois ?",
+    "options_fr": [
+      "Si le locataire part avant le 30 juin",
+      "Si aucun dégât n’est constaté",
+      "Si le locataire laisse ses meubles",
+      "Si l’agence garde les clés de la cave"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le courriel indique que le dépôt sera restitué en un mois « si aucun dégât n’est constaté ».",
+    "explanation_en": "The email says the deposit will be returned within a month if no damage is found."
+  },
+  {
+    "id": "ce-029",
+    "level": "B1",
+    "docType": "Article",
+    "text": "Selon une enquête récente, un adolescent sur deux dort moins de sept heures par nuit en semaine, alors que les médecins recommandent au moins huit heures. En cause, notamment : les écrans. Téléphones et tablettes sont souvent utilisés au lit, et la lumière qu’ils émettent retarde l’endormissement. Les spécialistes conseillent de les éteindre une heure avant de se coucher et de les laisser hors de la chambre. Ils rappellent aussi qu’un manque de sommeil peut avoir des effets sur la concentration à l’école et sur l’humeur.",
+    "question": "Quel conseil les spécialistes donnent-ils ?",
+    "options_fr": [
+      "Limiter ses nuits à sept heures",
+      "Utiliser une tablette plutôt qu’un téléphone",
+      "Consulter un médecin chaque année",
+      "Éteindre les écrans une heure avant le coucher"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Les spécialistes « conseillent de les éteindre une heure avant de se coucher et de les laisser hors de la chambre ».",
+    "explanation_en": "The specialists advise switching screens off an hour before bed and keeping them out of the bedroom."
+  },
+  {
+    "id": "ce-030",
+    "level": "B1",
+    "docType": "Petite annonce",
+    "text": "Boulangerie-pâtisserie du centre-ville recherche vendeur ou vendeuse en CDI à temps partiel (25 heures par semaine). Horaires : du mercredi au dimanche, de 6 h 30 à 11 h 30. Une expérience dans la vente est appréciée mais pas obligatoire : formation assurée sur place. Qualités demandées : ponctualité, sourire et sens du contact. Poste à pourvoir dès le 1er mars. Envoyez votre CV ou venez le déposer directement au magasin, de préférence l’après-midi.",
+    "question": "Selon l’annonce, quelle affirmation est exacte ?",
+    "options_fr": [
+      "Il faut avoir déjà travaillé dans la vente",
+      "Le poste est à temps plein",
+      "On peut déposer son CV directement au magasin",
+      "Le travail a lieu l’après-midi"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "L’annonce propose d’« envoyer votre CV ou venir le déposer directement au magasin ». L’expérience n’est pas obligatoire, le poste est à temps partiel et le travail a lieu le matin.",
+    "explanation_en": "The ad invites candidates to drop their CV at the shop. Experience is not required, the job is part-time and the hours are in the morning."
+  },
+  {
+    "id": "ce-031",
+    "level": "B1",
+    "docType": "Lettre",
+    "text": "Objet : Commande n° 48213\nMadame, Monsieur,\nJ’ai commandé sur votre site une table basse, livrée le 5 mai. En ouvrant le carton, j’ai constaté qu’un des pieds était cassé. Je vous ai envoyé des photos le jour même, mais je n’ai reçu aucune réponse. Je ne souhaite pas être remboursé : je voudrais simplement recevoir un pied de remplacement, car la table me plaît beaucoup. Merci de me répondre rapidement.\nCordialement,\nT. Laurent",
+    "question": "Que souhaite le client ?",
+    "options_fr": [
+      "Recevoir un nouveau pied pour sa table",
+      "Être remboursé",
+      "Renvoyer la table au magasin",
+      "Obtenir une réduction sur sa commande"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le client écrit : « Je ne souhaite pas être remboursé : je voudrais simplement recevoir un pied de remplacement. »",
+    "explanation_en": "The customer says he does not want a refund; he just wants a replacement leg."
+  },
+  {
+    "id": "ce-032",
+    "level": "B1",
+    "docType": "Article",
+    "text": "Ce week-end, à l’occasion des Journées européennes du patrimoine, plusieurs lieux habituellement fermés au public ouvriront leurs portes. À l’hôtel de ville, les visiteurs pourront découvrir la salle du conseil et ses peintures du XIXe siècle. L’ancienne usine textile, transformée en logements, proposera une exposition de photos sur la vie des ouvriers. Toutes les visites sont gratuites, mais certaines, comme celle du clocher de l’église, doivent être réservées, car le nombre de places est limité.",
+    "question": "Quelle visite faut-il réserver ?",
+    "options_fr": [
+      "La salle du conseil de l’hôtel de ville",
+      "Le clocher de l’église",
+      "L’exposition de l’ancienne usine",
+      "Toutes les visites, car elles sont gratuites"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "L’article cite « celle du clocher de l’église » comme exemple de visite à réserver, en raison du nombre limité de places.",
+    "explanation_en": "The article gives the church bell tower as a visit that must be booked because places are limited."
+  },
+  {
+    "id": "ce-033",
+    "level": "B1",
+    "docType": "Message",
+    "text": "Coucou Léa !\nÇa y est, on a enfin trouvé un appartement : on déménage le samedi 21 ! Est-ce que tu pourrais venir nous aider ? On a loué un camion pour la matinée, donc il faudrait être là vers 8 h. Pas besoin d’apporter quoi que ce soit, on s’occupe des cartons et du repas de midi. Par contre, si Mathieu est libre, ce serait génial qu’il vienne aussi : il y a un canapé très lourd à descendre !\nBises,\nChloé",
+    "question": "Que demande Chloé ?",
+    "options_fr": [
+      "Que Léa apporte des cartons",
+      "Que Léa, et si possible Mathieu, viennent l’aider à déménager",
+      "Que Léa loue un camion pour le samedi",
+      "Que Léa prépare le repas de midi"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Chloé demande à Léa si elle « pourrait venir nous aider » et souhaite que Mathieu vienne aussi. Elle s’occupe elle-même des cartons, du camion et du repas.",
+    "explanation_en": "Chloé asks Léa to come and help, and would like Mathieu to come too. She is handling the boxes, the van and lunch herself."
+  },
+  {
+    "id": "ce-034",
+    "level": "B1",
+    "docType": "Notice",
+    "text": "JARDIN DES PLANTES – RÈGLEMENT\nLe jardin est ouvert de 8 h au coucher du soleil. Les chiens sont acceptés uniquement en laisse et dans les allées ; ils sont interdits sur les pelouses et dans l’aire de jeux. Le pique-nique est autorisé sur les pelouses signalées par un panneau vert. Les vélos doivent être tenus à la main. En cas de vent fort, le jardin peut être fermé sans préavis pour la sécurité du public.",
+    "question": "Où les chiens sont-ils autorisés ?",
+    "options_fr": [
+      "Dans les allées, tenus en laisse",
+      "Sur toutes les pelouses",
+      "Sur les pelouses signalées par un panneau vert",
+      "Partout, à condition d’être en laisse"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le règlement dit que les chiens sont acceptés « uniquement en laisse et dans les allées » ; le panneau vert concerne le pique-nique.",
+    "explanation_en": "The rules allow dogs only on a lead and on the paths; the green signs are for picnics."
+  },
+  {
+    "id": "ce-035",
+    "level": "B2",
+    "docType": "Article",
+    "text": "Depuis un an, les quarante salariés d’une PME bretonne spécialisée dans l’emballage travaillent quatre jours par semaine, sans baisse de salaire. Le bilan présenté par la direction est plutôt positif : l’absentéisme a reculé de près d’un tiers et le chiffre d’affaires est resté stable. Les recrutements, autrefois difficiles, se font désormais plus facilement. Tout n’est pas idéal pour autant. Pour tenir les mêmes objectifs en moins de temps, les journées se sont allongées, et certains salariés reconnaissent une fatigue accrue en fin de semaine. Les équipes en contact avec les clients ont dû réorganiser leurs plannings pour assurer une permanence le vendredi. « Ce modèle n’est pas une recette miracle, résume la directrice. Il fonctionne chez nous parce que nous l’avons construit avec les salariés, poste par poste. » D’autres entreprises de la région se disent intéressées, mais attendent de voir si les résultats se confirment sur la durée.",
+    "question": "Selon la directrice, pourquoi l’expérience fonctionne-t-elle dans son entreprise ?",
+    "options_fr": [
+      "Parce que les salaires ont augmenté",
+      "Parce qu’elle a été construite avec les salariés, poste par poste",
+      "Parce que l’entreprise n’a pas de clients le vendredi",
+      "Parce que c’est une solution valable pour toutes les entreprises"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "La directrice déclare : « Il fonctionne chez nous parce que nous l’avons construit avec les salariés, poste par poste. » Elle précise aussi que ce n’est pas « une recette miracle ».",
+    "explanation_en": "The director says it works because it was built with the staff, job by job. She also says it is not a miracle recipe, which rules out the last option."
+  },
+  {
+    "id": "ce-036",
+    "level": "B2",
+    "docType": "Tribune",
+    "text": "Prendre rendez-vous en préfecture, déclarer ses revenus, demander une aide au logement : presque toutes nos démarches passent aujourd’hui par Internet. Pour beaucoup d’entre nous, c’est un progrès indéniable. On évite les files d’attente, on agit à toute heure. Mais faut-il pour autant supprimer les guichets ? Je ne le crois pas. Selon plusieurs études, environ une personne sur six n’est pas à l’aise avec les outils numériques. Il ne s’agit pas seulement de personnes âgées : on y trouve aussi des jeunes sans ordinateur, des personnes qui maîtrisent mal l’écrit ou qui n’ont pas de connexion fiable. Pour elles, une démarche simple devient un parcours d’obstacles, et certaines finissent par renoncer à des droits auxquels elles peuvent prétendre. La modernisation des services publics est nécessaire. Elle ne doit cependant pas se faire au détriment de ceux qu’elle prétend servir. Garder un accueil physique, même réduit, n’est pas un luxe : c’est une condition de l’égalité devant le service public.",
+    "question": "Quelle est la position de l’auteur ?",
+    "options_fr": [
+      "Il s’oppose à toute démarche en ligne",
+      "Il estime que seules les personnes âgées sont concernées",
+      "Il juge les guichets trop coûteux à maintenir",
+      "Il accepte la numérisation à condition de garder un accueil physique"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "L’auteur reconnaît que le numérique est « un progrès indéniable » et que la modernisation est « nécessaire », mais il défend le maintien d’« un accueil physique, même réduit ».",
+    "explanation_en": "The author calls online services 'un progrès indéniable' and modernisation necessary, but argues for keeping an in-person service, even a reduced one."
+  },
+  {
+    "id": "ce-037",
+    "level": "B2",
+    "docType": "Article",
+    "text": "Vitrines vides, logements abandonnés au-dessus des commerces : à Vernay-sur-Lise, petite ville de 12 000 habitants, le centre se dégradait depuis des années au profit des zones commerciales de périphérie. La municipalité a décidé de réagir. Depuis trois ans, elle rachète des locaux vides pour les louer à prix réduit à de jeunes commerçants pendant leurs deux premières années d’activité. Elle subventionne aussi la rénovation des appartements situés au-dessus des boutiques, souvent inoccupés faute d’accès séparé. Les premiers résultats sont encourageants : une quinzaine de commerces ont ouvert, dont une librairie et une épicerie de produits locaux, et le taux de locaux vacants est passé de 18 % à 11 %. Le maire reste toutefois prudent : « Ouvrir une boutique, c’est une chose ; la faire durer en est une autre. » Selon lui, le principal défi sera de convaincre les habitants de changer leurs habitudes et de revenir faire leurs courses à pied en centre-ville.",
+    "question": "Selon le maire, quel est le principal défi à venir ?",
+    "options_fr": [
+      "Trouver de nouveaux locaux vides à racheter",
+      "Rénover les appartements au-dessus des commerces",
+      "Faire revenir les habitants faire leurs courses dans le centre",
+      "Baisser encore les loyers des commerçants"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Le texte dit que, selon le maire, « le principal défi sera de convaincre les habitants […] de revenir faire leurs courses à pied en centre-ville ». La rénovation des appartements est une mesure déjà en place.",
+    "explanation_en": "According to the mayor, the main challenge will be persuading residents to come back and shop in the town centre. Renovating the flats is a measure already in place."
+  },
+  {
+    "id": "ce-038",
+    "level": "B2",
+    "docType": "Courriel",
+    "text": "Objet : Nouvel outil de gestion des congés\nBonjour à toutes et à tous,\nComme annoncé lors de la dernière réunion de service, les demandes de congés ne se feront plus sur formulaire papier à partir du 1er octobre, mais via l’application « MonEspaceRH ». Je sais que plusieurs d’entre vous craignent que l’outil soit compliqué ; c’est pourquoi deux sessions de prise en main de trente minutes seront organisées les 24 et 26 septembre. La participation n’est pas obligatoire, mais elle est vivement conseillée, surtout pour ceux qui gèrent les plannings d’équipe. Les demandes déjà déposées sur papier restent valables : inutile de les saisir à nouveau. Enfin, si vous rencontrez un problème technique, merci de vous adresser directement au service informatique plutôt qu’à moi.\nBonne fin de semaine,\nNathalie, responsable du service",
+    "question": "Quel est le principal objectif de ce courriel ?",
+    "options_fr": [
+      "Annoncer un changement de procédure et expliquer comment s’y préparer",
+      "Rendre obligatoire une formation informatique",
+      "Demander aux salariés de saisir à nouveau leurs demandes de congés",
+      "Recueillir l’avis des salariés sur l’application"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Nathalie annonce le passage à l’application au 1er octobre et propose des sessions de prise en main. Elle précise que la formation n’est « pas obligatoire » et qu’il est « inutile » de ressaisir les anciennes demandes.",
+    "explanation_en": "Nathalie announces the switch to the app and offers training sessions. She says the training is not compulsory and old requests need not be re-entered."
+  },
+  {
+    "id": "ce-039",
+    "level": "B2",
+    "docType": "Critique",
+    "text": "Avec « Les Heures claires », la réalisatrice signe un deuxième film plus ambitieux que le premier, mais aussi plus inégal. L’histoire – celle d’une infirmière de nuit qui découvre peu à peu la vie secrète de ses patients – partait d’une belle idée. La première heure est d’ailleurs remarquable : la caméra suit l’héroïne dans les couloirs silencieux de l’hôpital, et l’interprétation tout en retenue de l’actrice principale donne au film une vraie intensité. Malheureusement, la seconde partie se perd dans des intrigues secondaires peu convaincantes, et la fin, trop explicative, affaiblit le mystère patiemment construit. On regrette aussi une musique omniprésente, qui souligne chaque émotion au lieu de laisser le spectateur la ressentir. Reste un film sincère, porté par une comédienne dont on reparlera certainement.",
+    "question": "Quel jugement le critique porte-t-il sur le film ?",
+    "options_fr": [
+      "Il le trouve réussi du début à la fin",
+      "Il le juge raté et sans intérêt",
+      "Il apprécie le début et l’actrice, mais regrette la seconde partie",
+      "Il critique surtout le jeu de l’actrice principale"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Le critique trouve la première heure « remarquable » et salue l’actrice, mais juge que « la seconde partie se perd » et que la fin est « trop explicative ».",
+    "explanation_en": "The critic finds the first hour 'remarquable' and praises the actress, but says the second half loses its way and the ending over-explains."
+  },
+  {
+    "id": "ce-040",
+    "level": "B2",
+    "docType": "Article",
+    "text": "Dans plusieurs pharmacies rurales, des cabines de téléconsultation ont fait leur apparition. Le principe est simple : le patient s’installe dans un espace fermé équipé d’un écran, d’un tensiomètre et d’un thermomètre connectés, puis échange en vidéo avec un médecin situé parfois à des centaines de kilomètres. Pour les habitants qui attendent plusieurs semaines un rendez-vous chez le généraliste, la solution est séduisante. Les professionnels de santé restent pourtant partagés. Si la téléconsultation convient bien au renouvellement d’une ordonnance ou à une infection bénigne, elle ne permet pas un examen complet : impossible, par exemple, de palper un ventre douloureux. Certains médecins craignent également qu’elle ne devienne une excuse pour ne pas attirer de nouveaux praticiens dans les campagnes. « C’est un complément utile, pas un remplacement », résume une généraliste installée dans le Cantal.",
+    "question": "Quelle limite de la téléconsultation l’article évoque-t-il ?",
+    "options_fr": [
+      "Elle empêche un examen physique complet",
+      "Elle coûte plus cher qu’une consultation classique",
+      "Elle oblige le patient à parcourir des centaines de kilomètres",
+      "Elle ne permet pas de renouveler une ordonnance"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L’article explique qu’elle « ne permet pas un examen complet : impossible, par exemple, de palper un ventre douloureux ». C’est le médecin, et non le patient, qui se trouve loin.",
+    "explanation_en": "The article says it does not allow a full examination – you cannot feel a painful abdomen, for example. It is the doctor, not the patient, who is far away."
+  },
+  {
+    "id": "ce-041",
+    "level": "B2",
+    "docType": "Article",
+    "text": "Il y a dix ans, acheter ses pâtes ou son café « en vrac », c’est-à-dire sans emballage, relevait presque du militantisme. Aujourd’hui, des rayons dédiés existent dans la plupart des supermarchés. Pourtant, après une forte croissance, le secteur marque le pas : plusieurs épiceries spécialisées ont fermé ces deux dernières années. Les raisons sont multiples. La hausse des prix a poussé de nombreux ménages vers les produits les moins chers, et le vrac, souvent associé à des produits biologiques, souffre d’une image de luxe. Il exige aussi une certaine organisation : penser à emporter ses bocaux, peser, étiqueter… Les professionnels du secteur refusent cependant de parler d’échec. Selon eux, les habitudes changent lentement, et l’obligation faite aux grandes surfaces de consacrer une partie de leur espace au vrac devrait relancer la demande.",
+    "question": "Selon l’article, pourquoi le vrac connaît-il des difficultés ?",
+    "options_fr": [
+      "Parce que les supermarchés refusent d’en vendre",
+      "Parce que les produits en vrac sont de mauvaise qualité",
+      "Parce que la loi en limite la vente",
+      "Parce qu’il est perçu comme cher et demande de l’organisation"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "L’article cite l’« image de luxe » du vrac dans un contexte de hausse des prix, ainsi que l’organisation qu’il exige (bocaux, pesée, étiquetage).",
+    "explanation_en": "The article mentions bulk buying's 'luxury image' at a time of rising prices and the organisation it requires (jars, weighing, labelling)."
+  },
+  {
+    "id": "ce-042",
+    "level": "B2",
+    "docType": "Lettre administrative",
+    "text": "Madame, Monsieur,\nLors du dernier relevé de votre compteur, nous avons constaté une consommation d’eau de 312 m³ sur six mois, soit près de quatre fois votre consommation habituelle. Une telle hausse est généralement due à une fuite située après le compteur, par exemple au niveau d’une chasse d’eau ou d’une canalisation enterrée.\nNous vous invitons à vérifier vos installations dans les meilleurs délais. Pour cela, relevez l’index de votre compteur le soir, n’utilisez pas d’eau pendant la nuit, puis relevez-le à nouveau le matin : si les chiffres ont changé, une fuite est probable.\nSi la fuite est confirmée et réparée par un professionnel, vous pourrez bénéficier d’un plafonnement de votre facture, à condition de nous transmettre l’attestation de réparation dans un délai d’un mois.\nVeuillez agréer, Madame, Monsieur, nos salutations distinguées.\nLe service clients",
+    "question": "À quelle condition la facture pourra-t-elle être plafonnée ?",
+    "options_fr": [
+      "Si l’abonné relève son compteur chaque soir",
+      "Si la fuite se trouve avant le compteur",
+      "Si l’abonné envoie une attestation de réparation dans le mois",
+      "Si la consommation baisse le mois suivant"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "La lettre précise que le plafonnement est possible « à condition de nous transmettre l’attestation de réparation dans un délai d’un mois ». Le relevé du soir sert seulement à détecter la fuite.",
+    "explanation_en": "The letter says the bill can be capped provided the repair certificate is sent within a month. The evening meter reading is only a way to detect the leak."
+  },
+  {
+    "id": "ce-043",
+    "level": "B2",
+    "docType": "Article",
+    "text": "Exit le bitume brûlant : dans plusieurs grandes villes, les cours d’école se transforment. Arbres, potagers, sols perméables, fontaines… Ces cours dites « oasis » ont d’abord été pensées pour lutter contre les fortes chaleurs, de plus en plus fréquentes en juin et en septembre. Mais leurs effets dépassent la simple question de la température. Les enseignants observent que les conflits entre élèves diminuent : le terrain de football, qui occupait autrefois le centre de la cour et repoussait les autres jeux sur les côtés, laisse place à des espaces variés où chacun trouve sa place. Ces aménagements ont toutefois un coût, entre 300 000 et 500 000 euros par cour, et demandent un entretien régulier. Certaines communes ont donc choisi d’associer les parents et les enfants aux plantations, ce qui permet à la fois de réduire les dépenses et de renforcer l’attachement au lieu.",
+    "question": "Selon l’article, quel effet ces cours ont-elles au-delà de leur objectif initial ?",
+    "options_fr": [
+      "Elles font baisser la température",
+      "Elles agrandissent le terrain de football",
+      "Elles réduisent les conflits entre élèves",
+      "Elles coûtent moins cher à entretenir"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "L’objectif initial était de lutter contre la chaleur, mais « leurs effets dépassent la simple question de la température » : « les conflits entre élèves diminuent ».",
+    "explanation_en": "Their original aim was to fight the heat, but their effects go further: teachers see fewer conflicts between pupils."
+  },
+  {
+    "id": "ce-044",
+    "level": "B2",
+    "docType": "Tribune",
+    "text": "Chaque été, notre village de 800 habitants accueille jusqu’à 10 000 visiteurs par jour. Je ne me plaindrai pas de leur présence : les commerces en vivent, et je suis heureux que d’autres découvrent la beauté de nos ruelles. Mais il faut regarder la réalité en face. Les habitants ne trouvent plus de place pour se garer, les maisons se transforment les unes après les autres en locations saisonnières, et la boulangerie ferme désormais en hiver, faute de clients. Un village qui ne vit que trois mois par an n’est plus un village : c’est un décor. Je ne demande pas de fermer les portes aux touristes. Je propose simplement de mieux les accueillir : des navettes depuis des parkings extérieurs, une limitation du nombre de logements loués aux vacanciers et des horaires de visite pour les sites les plus fragiles. Ce sont des mesures modestes, déjà appliquées ailleurs avec succès.",
+    "question": "Que veut dire l’auteur par « Un village qui ne vit que trois mois par an n’est plus un village : c’est un décor » ?",
+    "options_fr": [
+      "Le village perd sa vie réelle et n’existe plus que pour les touristes",
+      "Le village est devenu trop moderne",
+      "Le village sert souvent de lieu de tournage",
+      "Les habitants décorent trop leurs maisons en été"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L’auteur décrit des habitants qui partent, des maisons louées aux vacanciers et une boulangerie fermée l’hiver : le village n’a plus de vie propre en dehors de la saison touristique.",
+    "explanation_en": "The author describes homes turned into holiday lets and the bakery closing in winter: the village no longer has a life of its own outside the tourist season."
+  },
+  {
+    "id": "ce-045",
+    "level": "B2",
+    "docType": "Article",
+    "text": "Depuis 2021, un indice de réparabilité, noté sur 10, est affiché sur certains appareils électriques et électroniques vendus en France : smartphones, ordinateurs portables, téléviseurs, lave-linge… Cette note prend en compte plusieurs critères, comme la facilité de démontage, la disponibilité des pièces détachées et leur prix. L’objectif est double : aider les consommateurs à choisir des produits plus durables et pousser les fabricants à concevoir des appareils plus faciles à réparer. Le dispositif a-t-il changé les comportements ? Les études montrent qu’une majorité d’acheteurs connaît désormais l’indice, mais qu’il reste rarement décisif : le prix et la marque continuent de primer. Les associations de consommateurs reprochent par ailleurs aux fabricants de s’auto-évaluer, ce qui peut conduire à des notes généreuses. Pour certains produits, un indice de durabilité, plus complet, commence d’ailleurs à le remplacer.",
+    "question": "Quelle critique les associations de consommateurs adressent-elles à l’indice ?",
+    "options_fr": [
+      "Il ne concerne que les smartphones",
+      "Il ignore le prix des pièces détachées",
+      "La plupart des consommateurs ne le connaissent pas",
+      "Les fabricants évaluent eux-mêmes leurs produits"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Les associations « reprochent […] aux fabricants de s’auto-évaluer, ce qui peut conduire à des notes généreuses ». Le texte dit au contraire que le prix des pièces est pris en compte et que la majorité des acheteurs connaît l’indice.",
+    "explanation_en": "Consumer groups criticise manufacturers for rating themselves. The text says the price of parts is included and most buyers know the index."
+  },
+  {
+    "id": "ce-046",
+    "level": "B2",
+    "docType": "Courrier des lecteurs",
+    "text": "Je voudrais réagir à votre article sur l’ouverture de la médiathèque le dimanche. Plusieurs personnes interrogées y voyaient une dépense inutile, puisque « tout le monde peut lire chez soi ». Je ne partage pas cet avis. Mère de deux enfants et salariée à temps plein, je n’ai jamais pu fréquenter la médiathèque en semaine : elle fermait à 18 h, heure à laquelle je quitte le bureau. Depuis qu’elle ouvre le dimanche après-midi, nous y allons en famille presque chaque semaine. Mes enfants empruntent des bandes dessinées, mon mari consulte la presse et moi, je profite enfin du calme de la salle de lecture. Et nous ne sommes pas les seuls : il faut parfois attendre pour trouver une table libre. Une bibliothèque n’est pas seulement un stock de livres, c’est un lieu de vie. Encore faut-il qu’elle soit ouverte quand les gens sont disponibles.",
+    "question": "Pourquoi cette lectrice a-t-elle écrit au journal ?",
+    "options_fr": [
+      "Pour se plaindre du manque de tables à la médiathèque",
+      "Pour demander une ouverture en semaine après 18 h",
+      "Pour contester l’idée que l’ouverture du dimanche est inutile",
+      "Pour recommander des bandes dessinées aux enfants"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Elle répond aux personnes qui y voyaient « une dépense inutile » : « Je ne partage pas cet avis », puis explique ce que l’ouverture du dimanche lui apporte.",
+    "explanation_en": "She is responding to people who saw Sunday opening as a waste of money ('Je ne partage pas cet avis') and explains how it benefits her family."
+  },
+  {
+    "id": "ce-047",
+    "level": "B2",
+    "docType": "Extrait de rapport",
+    "text": "Extrait du rapport annuel de l’Observatoire régional des mobilités\nEn 2025, 68 % des actifs de la région se rendaient au travail en voiture, contre 72 % cinq ans plus tôt. Cette baisse, modeste, s’explique principalement par le développement du vélo, dont la part a doublé en milieu urbain pour atteindre 9 %. Les transports en commun, en revanche, stagnent autour de 14 %, malgré l’ouverture de deux nouvelles lignes de tramway. Les écarts restent très marqués selon le lieu de résidence : dans les communes rurales, la voiture concerne encore neuf trajets domicile-travail sur dix. Le covoiturage, encouragé par plusieurs employeurs, progresse lentement ; il se heurte surtout à la difficulté d’organiser des horaires communs. Le télétravail, enfin, réduit le nombre de trajets sans modifier la manière dont ils sont effectués.",
+    "question": "Selon le rapport, quel mode de transport a le plus progressé ?",
+    "options_fr": [
+      "Le vélo, surtout en ville",
+      "Les transports en commun",
+      "Le covoiturage",
+      "La voiture dans les communes rurales"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La part du vélo « a doublé en milieu urbain », alors que les transports en commun « stagnent » et que le covoiturage « progresse lentement ».",
+    "explanation_en": "Cycling's share doubled in urban areas, whereas public transport stagnated and car-sharing grew only slowly."
+  },
+  {
+    "id": "ce-048",
+    "level": "B2",
+    "docType": "Article",
+    "text": "« Votre colis n’a pas pu être livré : réglez 1,99 € de frais de port en cliquant ici. » Ce type de SMS, vous l’avez sans doute déjà reçu. Il s’agit d’hameçonnage, une technique qui consiste à se faire passer pour un organisme connu – transporteur, banque, assurance maladie – afin d’obtenir des données personnelles ou bancaires. Les escrocs comptent sur la précipitation : le message crée un sentiment d’urgence, et la somme demandée est si faible qu’on ne se méfie pas. Une fois les coordonnées de la carte saisies, ce ne sont pas 1,99 € qui disparaissent, mais parfois plusieurs centaines d’euros. Les spécialistes rappellent quelques règles simples : ne jamais cliquer sur un lien reçu par SMS, se connecter directement au site officiel en tapant soi-même l’adresse, et signaler les messages suspects au 33700, numéro gratuit mis en place à cet effet.",
+    "question": "Selon l’article, pourquoi les victimes tombent-elles dans le piège ?",
+    "options_fr": [
+      "Parce que les messages viennent vraiment de leur banque",
+      "Parce que l’urgence et le faible montant les poussent à agir sans réfléchir",
+      "Parce qu’elles ne connaissent pas le numéro 33700",
+      "Parce que leurs colis sont souvent en retard"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le texte explique que « le message crée un sentiment d’urgence, et la somme demandée est si faible qu’on ne se méfie pas ».",
+    "explanation_en": "The article says the message creates a sense of urgency and the sum is so small that people are not suspicious."
+  },
+  {
+    "id": "ce-049",
+    "level": "B2",
+    "docType": "Brochure",
+    "text": "Université populaire du Val – Programme de printemps\nVous avez quitté l’école depuis longtemps et pensez que les études, ce n’est plus pour vous ? Détrompez-vous. Depuis trente ans, notre association propose des cours du soir ouverts à tous, sans condition de diplôme ni examen final. Histoire de l’art, initiation à la philosophie, astronomie, langues étrangères : nos intervenants – enseignants, chercheurs ou simples passionnés – partagent leurs connaissances dans un esprit d’échange, loin des amphithéâtres intimidants. Les cours ont lieu en fin de journée, de 18 h 30 à 20 h, pour être compatibles avec une activité professionnelle. L’adhésion annuelle, de 30 € (15 € pour les demandeurs d’emploi et les étudiants), donne accès à l’ensemble des cours, dans la limite des places disponibles. Venez essayer : la première séance est sans engagement.",
+    "question": "À qui ce document s’adresse-t-il principalement ?",
+    "options_fr": [
+      "Aux étudiants qui préparent un examen",
+      "Aux enseignants qui cherchent un emploi",
+      "Aux adultes, même sans diplôme, qui veulent apprendre en dehors de leur travail",
+      "Aux chercheurs qui souhaitent donner des cours"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Le document interpelle ceux qui ont « quitté l’école depuis longtemps » et insiste sur l’absence de « condition de diplôme » et sur des horaires « compatibles avec une activité professionnelle ».",
+    "explanation_en": "It addresses people who left school long ago, stresses that no qualifications are needed, and schedules classes to fit around a job."
+  },
+  {
+    "id": "ce-050",
+    "level": "B2",
+    "docType": "Article",
+    "text": "Une chambre contre un peu de compagnie : c’est le principe de la cohabitation intergénérationnelle. Des personnes âgées qui vivent seules dans un logement trop grand accueillent un étudiant ou un jeune actif, pour un loyer très modéré, voire gratuitement. En échange, le jeune s’engage à être présent certains soirs, à rendre quelques services – courses, aide avec l’ordinateur – ou simplement à partager un dîner par semaine. Les associations qui organisent ces rencontres insistent sur un point : il ne s’agit pas d’aide à domicile. Le jeune n’a ni à soigner ni à remplacer un professionnel. « Le succès repose sur une bonne entente, explique la responsable d’une association lyonnaise. Nous rencontrons longuement chacun avant de proposer un binôme, et une période d’essai d’un mois permet de vérifier que tout se passe bien. » Pour les familles, la formule rassure ; pour les jeunes, elle répond à la crise du logement étudiant.",
+    "question": "Sur quel point les associations insistent-elles ?",
+    "options_fr": [
+      "Le logement doit obligatoirement être gratuit",
+      "La personne âgée doit avoir de la famille à proximité",
+      "La période d’essai dure un an",
+      "Le jeune ne remplace pas un professionnel de l’aide à domicile"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Les associations « insistent sur un point : il ne s’agit pas d’aide à domicile. Le jeune n’a ni à soigner ni à remplacer un professionnel ».",
+    "explanation_en": "The associations stress that this is not home care: the young person does not provide care or replace a professional."
+  },
+  {
+    "id": "ce-051",
+    "level": "B2",
+    "docType": "Article",
+    "text": "Depuis l’automne dernier, plus de la moitié des communes du département éteignent l’éclairage public entre minuit et 5 heures. La mesure avait d’abord été décidée pour réduire la facture d’électricité, qui avait fortement augmenté. Mais elle présente d’autres avantages, mis en avant par les associations de protection de la nature : de nombreux insectes et oiseaux migrateurs sont perturbés par la lumière artificielle, et l’extinction permet aussi de retrouver un ciel étoilé. Les craintes exprimées au départ, notamment en matière de sécurité, ne semblent pas s’être confirmées : selon la gendarmerie, aucune hausse des cambriolages ou des accidents n’a été constatée. Quelques habitants regrettent toutefois de rentrer à pied dans l’obscurité, en particulier ceux qui travaillent de nuit. Plusieurs communes réfléchissent donc à un éclairage qui s’allumerait uniquement au passage des piétons.",
+    "question": "Quelle était la raison initiale de cette mesure ?",
+    "options_fr": [
+      "Réduire la facture d’électricité",
+      "Protéger les insectes et les oiseaux migrateurs",
+      "Permettre d’observer les étoiles",
+      "Diminuer le nombre de cambriolages"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La mesure « avait d’abord été décidée pour réduire la facture d’électricité ». La protection de la nature et le ciel étoilé sont des avantages mis en avant ensuite.",
+    "explanation_en": "The measure was first decided to cut the electricity bill; wildlife and starry skies are additional benefits highlighted later."
+  },
+  {
+    "id": "ce-052",
+    "level": "B2",
+    "docType": "Tribune",
+    "text": "Chaque soir, dans des milliers de foyers, la même scène se répète : un enfant fatigué devant son cahier, un parent qui tente de se souvenir de la règle d’accord du participe passé, et une tension qui monte. Les devoirs écrits à la maison sont officiellement interdits à l’école élémentaire depuis… 1956. Pourtant, ils n’ont jamais disparu. Enseignante depuis vingt ans, je comprends ce qui pousse mes collègues à en donner : le programme est chargé, et les parents eux-mêmes les réclament, y voyant une preuve de sérieux. Mais il faut avoir l’honnêteté de reconnaître leur effet principal : ils creusent les écarts. L’enfant dont les parents ont du temps et des connaissances progresse ; celui qui reste seul accumule les difficultés et finit par se décourager. Plutôt que de supprimer tout travail personnel, je propose de le faire à l’école, dans le cadre d’études encadrées par des enseignants. C’est là, et non à la table de la cuisine, que l’égalité des chances se construit.",
+    "question": "Quel est le principal argument de l’auteure contre les devoirs à la maison ?",
+    "options_fr": [
+      "Ils sont trop longs pour les enfants",
+      "Les parents ne les réclament pas",
+      "Ils augmentent les inégalités entre élèves",
+      "Ils ne correspondent pas au programme"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "L’auteure affirme que leur « effet principal » est qu’« ils creusent les écarts » entre les enfants aidés à la maison et ceux qui restent seuls.",
+    "explanation_en": "The author says their main effect is to widen the gap between children who get help at home and those who are on their own."
+  },
+  {
+    "id": "ce-053",
+    "level": "B2",
+    "docType": "Article",
+    "text": "Pour sa vingtième édition, le festival « Jazz sur les quais » a dû faire un choix difficile. Face à la hausse des coûts – techniciens, sécurité, cachets des artistes – et à la baisse d’une subvention régionale, les organisateurs ont renoncé à la gratuité totale qui faisait sa réputation. Désormais, les trois concerts du soir sur la grande scène seront payants (15 € la soirée), tandis que les concerts de l’après-midi resteront gratuits. Une décision mal accueillie par une partie du public sur les réseaux sociaux. Le président de l’association s’en explique : « Sans ce changement, il n’y aurait tout simplement pas eu de vingtième édition. Nous avons préféré garder une partie gratuite plutôt que de tout perdre. » Un tarif réduit à 5 € a par ailleurs été prévu pour les moins de 25 ans et les bénéficiaires des minima sociaux.",
+    "question": "Comment le président justifie-t-il la décision ?",
+    "options_fr": [
+      "C’était la seule façon de maintenir le festival",
+      "Le public demandait des concerts plus prestigieux",
+      "Les concerts gratuits attiraient trop de monde",
+      "La région avait augmenté sa subvention"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le président déclare : « Sans ce changement, il n’y aurait tout simplement pas eu de vingtième édition. » La subvention a baissé, et non augmenté.",
+    "explanation_en": "The chairman says that without the change there would have been no twentieth festival at all. The grant went down, not up."
+  },
+  {
+    "id": "ce-054",
+    "level": "B2",
+    "docType": "Article",
+    "text": "Ils étaient comptable, ingénieure ou commercial, et ont tout quitté pour devenir boulanger, menuisière ou fleuriste. Les reconversions professionnelles, longtemps marginales, se multiplient : selon une enquête récente, près d’un actif sur cinq envisagerait de changer de métier dans les années à venir. Les motivations sont souvent les mêmes : le besoin de donner du sens à son travail, de voir le résultat concret de ses efforts, de quitter un rythme jugé épuisant. Mais le chemin est rarement simple. Une formation peut durer plusieurs mois, voire deux ans, avec une baisse de revenus parfois importante. Et la réalité du nouveau métier ne correspond pas toujours à l’image qu’on s’en faisait : horaires décalés, travail physique, salaires modestes. Les conseillers en évolution professionnelle recommandent donc de faire un stage d’observation avant de se lancer, afin de confronter son projet à la réalité du terrain.",
+    "question": "Que recommandent les conseillers en évolution professionnelle ?",
+    "options_fr": [
+      "Quitter rapidement son emploi actuel",
+      "Choisir une formation de quelques semaines",
+      "Privilégier les métiers bien payés",
+      "Faire un stage d’observation avant de se lancer"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Les conseillers « recommandent donc de faire un stage d’observation avant de se lancer, afin de confronter son projet à la réalité du terrain ».",
+    "explanation_en": "Career advisers recommend doing an observation placement before taking the plunge, to test the project against reality."
+  },
+  {
+    "id": "ce-055",
+    "level": "B2",
+    "docType": "Éditorial",
+    "text": "Le mot de la présidente\nCette année encore, notre association a distribué plus de 40 000 repas, accompagné 120 familles dans leurs démarches et organisé un vestiaire solidaire chaque samedi. Ces chiffres, nous les devons à nos bénévoles, et je veux d’abord les remercier. Mais je dois aussi vous dire les choses franchement : nous ne pourrons pas continuer longtemps ainsi. La moitié de nos bénévoles a plus de 70 ans, et peu de jeunes retraités ou d’actifs prennent le relais. Plusieurs permanences ont déjà dû être réduites. Je sais que chacun manque de temps. C’est pourquoi nous avons créé des missions courtes : deux heures par mois, une aide ponctuelle lors d’une collecte, un coup de main pour notre site Internet. Il n’est pas nécessaire de s’engager pour des années pour être utile. Si vous lisez ces lignes et que vous hésitez, venez simplement nous rencontrer lors de notre journée portes ouvertes, le 14 octobre.",
+    "question": "Quel est le but principal de ce texte ?",
+    "options_fr": [
+      "Présenter le bilan financier de l’association",
+      "Encourager de nouvelles personnes à devenir bénévoles",
+      "Annoncer la fermeture prochaine de l’association",
+      "Critiquer le manque d’engagement des jeunes"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Après avoir décrit le vieillissement des bénévoles, la présidente présente des « missions courtes » et invite le lecteur qui « hésite » à venir à la journée portes ouvertes.",
+    "explanation_en": "After describing the ageing volunteer base, the chair presents short missions and invites hesitant readers to the open day: the aim is to recruit volunteers."
+  },
+  {
+    "id": "ce-056",
+    "level": "B2",
+    "docType": "Article",
+    "text": "Depuis 2017, les médecins peuvent prescrire une activité physique adaptée à leurs patients atteints de maladies chroniques, comme le diabète ou certaines maladies cardiaques. Le principe semble séduisant : il est démontré qu’une pratique régulière améliore l’état de santé et réduit parfois le besoin de médicaments. Pourtant, le dispositif reste peu utilisé. Plusieurs obstacles sont identifiés. D’abord, ces séances ne sont généralement pas remboursées par l’Assurance maladie ; seules certaines mutuelles ou collectivités les prennent en charge. Ensuite, de nombreux médecins connaissent mal le dispositif ou manquent de temps pour en parler en consultation. Enfin, l’offre est inégale sur le territoire : dans certaines zones rurales, aucune structure ne propose ce type d’accompagnement. Pour les spécialistes, le potentiel est pourtant considérable, à condition de mieux informer les médecins et de clarifier le financement.",
+    "question": "Lequel de ces éléments n’est PAS cité comme un obstacle ?",
+    "options_fr": [
+      "L’absence de remboursement par l’Assurance maladie",
+      "Le manque d’information des médecins",
+      "Le refus des patients de faire du sport",
+      "Une offre inégale selon les territoires"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "L’article cite trois obstacles : le non-remboursement, la méconnaissance des médecins et l’offre inégale. Il ne parle jamais d’un refus des patients.",
+    "explanation_en": "The article lists three obstacles: no reimbursement, doctors' lack of knowledge and uneven provision. Patients refusing exercise is never mentioned."
+  },
+  {
+    "id": "ce-057",
+    "level": "B2",
+    "docType": "Courriel",
+    "text": "Objet : Évolution de nos tarifs au 1er janvier\nChère adhérente, cher adhérent,\nDepuis l’ouverture de L’Atelier partagé il y a quatre ans, nous n’avons jamais modifié nos tarifs. La forte hausse des charges d’énergie et du loyer de nos locaux nous oblige aujourd’hui à le faire. À compter du 1er janvier, l’abonnement mensuel « poste nomade » passera de 180 à 195 €, et le « bureau fixe » de 290 à 320 €. Le tarif à la journée reste inchangé.\nNous avons tenu à limiter cette hausse au strict nécessaire et à l’accompagner de nouveaux services : une seconde salle de réunion, réservable gratuitement deux heures par mois, et un accès prolongé jusqu’à 21 h en semaine. Les adhérents qui s’engagent pour un an avant le 15 décembre conserveront l’ancien tarif pendant toute l’année.\nNous restons à votre écoute pour toute question.\nL’équipe de L’Atelier partagé",
+    "question": "Comment un abonné mensuel peut-il éviter la hausse de janvier ?",
+    "options_fr": [
+      "En choisissant le bureau fixe",
+      "En réservant la salle de réunion moins de deux heures par mois",
+      "En s’engageant pour un an avant le 15 décembre",
+      "En demandant un accès jusqu’à 21 h"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Le courriel précise que « les adhérents qui s’engagent pour un an avant le 15 décembre conserveront l’ancien tarif pendant toute l’année ».",
+    "explanation_en": "Members who sign up for a year before 15 December will keep the old price for the whole year."
+  },
+  {
+    "id": "ce-058",
+    "level": "B2",
+    "docType": "Article",
+    "text": "Répondre à un courriel professionnel à 22 heures ou pendant ses vacances : pour beaucoup de salariés, c’est devenu un réflexe. Pourtant, depuis 2017, le Code du travail reconnaît un « droit à la déconnexion ». Les entreprises de plus de cinquante salariés doivent négocier des règles pour garantir le respect des temps de repos. Dans les faits, l’application reste très variable. Certaines sociétés ont pris des mesures fortes, comme le blocage des serveurs de messagerie le soir et le week-end. D’autres se contentent d’une charte rappelant de bonnes pratiques, sans réelle contrainte. Les spécialistes soulignent que la technique ne suffit pas : tant que les managers eux-mêmes envoient des messages tard le soir, les équipes se sentent obligées de répondre. Le vrai changement, disent-ils, passe par l’exemple donné par la hiérarchie.",
+    "question": "Selon les spécialistes, qu’est-ce qui compte le plus pour faire respecter le droit à la déconnexion ?",
+    "options_fr": [
+      "Que les managers montrent l’exemple",
+      "Que les serveurs de messagerie soient bloqués le soir",
+      "Qu’une charte de bonnes pratiques soit rédigée",
+      "Qu’une nouvelle loi plus stricte soit adoptée"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Les spécialistes affirment que « la technique ne suffit pas » et que « le vrai changement […] passe par l’exemple donné par la hiérarchie ».",
+    "explanation_en": "Specialists say technology is not enough and that real change comes from the example set by management."
+  },
+  {
+    "id": "ce-059",
+    "level": "B2",
+    "docType": "Critique",
+    "text": "L’exposition consacrée aux affiches de voyage des années 1920 et 1930, présentée jusqu’en janvier au musée des Arts décoratifs de la ville, mérite largement le détour. On y découvre près de deux cents affiches vantant les plages de la Côte d’Azur, les stations de ski alpines ou les lignes de paquebots vers l’Amérique. Le parcours, chronologique, montre bien comment ces images ont inventé un imaginaire du voyage, à une époque où les congés payés n’existaient pas encore pour la plupart des Français. On apprécie particulièrement la salle consacrée aux techniques d’impression, qui permet de comprendre le travail des lithographes. Seul regret : les textes explicatifs, rédigés dans une langue très technique, risquent de décourager les visiteurs non spécialistes. Un audioguide plus accessible aurait été bienvenu. Mais l’essentiel est là : on ressort avec une furieuse envie de partir.",
+    "question": "Que reproche l’auteur à l’exposition ?",
+    "options_fr": [
+      "Le nombre trop faible d’affiches",
+      "L’absence de parcours chronologique",
+      "La salle consacrée aux techniques d’impression",
+      "Des textes explicatifs trop difficiles pour le grand public"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Son « seul regret » concerne les textes « rédigés dans une langue très technique », qui « risquent de décourager les visiteurs non spécialistes ». La salle sur l’impression est au contraire appréciée.",
+    "explanation_en": "His only regret is the very technical wall texts, which may put off non-specialists. He actually praises the printing room."
+  },
+  {
+    "id": "ce-060",
+    "level": "B2",
+    "docType": "Article",
+    "text": "Longtemps considérés comme dépassés, les trains de nuit font leur retour. Après la fermeture de la plupart des lignes au cours des années 2010, plusieurs liaisons ont été relancées vers la Méditerranée, les Alpes ou d’autres capitales européennes. Leur succès s’explique en partie par la préoccupation environnementale : pour un trajet de 800 kilomètres, le train émet beaucoup moins de CO2 que l’avion. Mais l’argument du temps compte aussi : partir le soir et arriver le matin en centre-ville permet d’économiser une nuit d’hôtel. Le modèle reste néanmoins fragile. Le matériel est ancien, les retards sont fréquents et les places, peu nombreuses, sont vite réservées. Surtout, ces trains coûtent cher à faire circuler et dépendent largement du soutien public. Leur avenir dépendra donc de la volonté des États d’investir dans de nouvelles voitures, plus confortables et plus fiables.",
+    "question": "Selon l’article, de quoi dépend l’avenir des trains de nuit ?",
+    "options_fr": [
+      "De la baisse du prix des billets d’avion",
+      "Des investissements publics dans du matériel neuf",
+      "Du nombre d’hôtels en centre-ville",
+      "De la fermeture de certaines lignes aériennes"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "La conclusion indique que « leur avenir dépendra donc de la volonté des États d’investir dans de nouvelles voitures ».",
+    "explanation_en": "The conclusion states that their future depends on governments' willingness to invest in new carriages."
+  },
+  {
+    "id": "ce-061",
+    "level": "C1",
+    "docType": "Chronique",
+    "text": "Mon réfrigérateur m’a écrit hier. Pas une lettre, bien sûr – nous n’en sommes plus là –, mais une notification, polie et légèrement insistante, m’informant que mon stock de yaourts était « en dessous du seuil recommandé ». Je ne savais pas que j’avais un seuil. Je ne savais pas non plus que quelqu’un, quelque part, l’avait fixé pour moi. Depuis que j’ai cédé aux charmes de la maison connectée, ma vie a gagné en efficacité ce qu’elle a perdu en mystère. Mon thermostat connaît mes horaires mieux que mes collègues, mon aspirateur cartographie mon salon avec un zèle de géomètre, et ma montre me félicite chaque soir d’avoir marché jusqu’à la boulangerie. Je devrais m’en réjouir. Tout cela, après tout, est censé me libérer des tâches fastidieuses pour me laisser le temps de penser. Le problème, c’est que je passe désormais une bonne partie de ce temps libéré à mettre à jour des applications, à reconnecter des appareils qui ont perdu le wifi et à accepter des conditions d’utilisation que je ne lis pas. L’autre jour, la porte d’entrée a refusé de s’ouvrir pendant une mise à jour. Je suis resté vingt minutes sur le palier, à méditer sur le progrès.",
+    "question": "Quel est le ton de ce texte ?",
+    "options_fr": [
+      "Enthousiaste : l’auteur recommande la maison connectée",
+      "Ironique : l’auteur se moque des promesses de la maison connectée",
+      "Alarmiste : l’auteur dénonce un grave danger pour la sécurité",
+      "Neutre : l’auteur décrit le fonctionnement des objets connectés"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Des formules comme « Je devrais m’en réjouir » ou « à méditer sur le progrès » sont ironiques : le temps prétendument libéré est consacré à gérer les appareils eux-mêmes.",
+    "explanation_en": "Phrases such as 'Je devrais m’en réjouir' and 'à méditer sur le progrès' are ironic: the time supposedly freed up is spent managing the devices themselves."
+  },
+  {
+    "id": "ce-062",
+    "level": "C1",
+    "docType": "Chronique",
+    "text": "On s’amuse volontiers, dans ces colonnes comme ailleurs, du jargon des open spaces : on y « brainstorme », on y « calle » un rendez-vous, on y fait des « points » qui n’ont rien de ponctuel. Il serait facile de crier à la décadence de la langue, et certains ne s’en privent pas. Je m’en garderai. Le français a toujours emprunté – à l’italien, à l’arabe, à l’anglais déjà – et il ne s’en porte pas plus mal. Ce qui m’inquiète est ailleurs. Ces mots importés ne remplacent pas seulement des mots français ; ils remplacent souvent la pensée elle-même. Quand un responsable annonce qu’il faut « challenger les process » pour « délivrer de la valeur », que dit-il exactement ? Peut-être rien. Peut-être quelque chose de désagréable – une réorganisation, des suppressions de postes – qu’il préfère ne pas formuler. Le vocabulaire flou a cet avantage qu’il n’engage à rien : on ne peut ni le contredire, ni le prendre en défaut, ni même lui demander des comptes six mois plus tard. Le problème n’est donc pas l’anglais, mais l’usage d’un langage qui permet de parler sans rien affirmer. Et celui-là, il faut bien l’admettre, existait déjà en très bon français.",
+    "question": "Quelle est l’idée principale de l’auteur ?",
+    "options_fr": [
+      "Les anglicismes menacent l’avenir de la langue française",
+      "Le français ne devrait plus emprunter de mots étrangers",
+      "Le vrai problème est un langage vague qui évite de dire les choses, quelle que soit la langue",
+      "Les cadres d’entreprise maîtrisent mal l’anglais"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "L’auteur refuse de « crier à la décadence » et conclut : « Le problème n’est donc pas l’anglais, mais l’usage d’un langage qui permet de parler sans rien affirmer », langage qui « existait déjà en très bon français ».",
+    "explanation_en": "The author refuses to cry 'decline' and concludes that the problem is not English but language that lets you speak without asserting anything – which already existed in perfectly good French."
+  },
+  {
+    "id": "ce-063",
+    "level": "C1",
+    "docType": "Critique",
+    "text": "Il faut reconnaître à Hélène Varin un talent rare : celui de rendre passionnante une histoire où, à proprement parler, il ne se passe presque rien. Dans « La Maison d’en face », son quatrième roman, une retraitée observe pendant un an, depuis sa fenêtre, la vie de la famille qui vient d’emménager de l’autre côté de la rue. Pas de crime, pas de révélation fracassante : des repas, des disputes étouffées, un enfant qui grandit. Le lecteur pressé refermera sans doute le livre au bout de trente pages, et on ne saurait lui en vouloir. Les autres découvriront une écriture d’une précision presque inquiétante, où chaque détail – un rideau tiré plus tôt que d’habitude, une voiture qui ne repart pas – finit par prendre les proportions d’un événement. Peu à peu, on comprend que le véritable sujet n’est pas la famille observée, mais l’observatrice elle-même, sa solitude et ce besoin de vivre par procuration. On aurait aimé, parfois, que la romancière resserre son propos : certains chapitres semblent tourner en rond. Mais peut-être est-ce le prix à payer pour nous faire éprouver, de l’intérieur, la lenteur des jours de son héroïne.",
+    "question": "Que suggère le critique à propos des chapitres qui « semblent tourner en rond » ?",
+    "options_fr": [
+      "Ils prouvent que la romancière manque d’imagination",
+      "Ils devraient être supprimés dans une prochaine édition",
+      "Ils concernent uniquement la famille observée",
+      "Ils pourraient servir à faire ressentir la lenteur de la vie de l’héroïne"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Après sa réserve, le critique ajoute : « peut-être est-ce le prix à payer pour nous faire éprouver, de l’intérieur, la lenteur des jours de son héroïne ».",
+    "explanation_en": "After his reservation, the critic suggests this may be the price to pay for making us feel, from the inside, the slowness of the heroine's days."
+  },
+  {
+    "id": "ce-064",
+    "level": "C1",
+    "docType": "Extrait de rapport",
+    "text": "Extrait d’une note d’analyse sur l’évolution des espaces de bureau\nIl serait prématuré de conclure, comme on l’a parfois lu, à la « fin du bureau ». Les données recueillies auprès de 300 entreprises indiquent certes une baisse significative du taux d’occupation des locaux, qui dépasse rarement 60 % en moyenne sur la semaine, avec des pics le mardi et le jeudi et des étages presque déserts le vendredi. Toutefois, cette sous-occupation ne se traduit que très partiellement par une réduction des surfaces louées : les baux commerciaux, souvent conclus pour neuf ans, limitent la capacité des entreprises à ajuster rapidement leur parc immobilier. Par ailleurs, une part non négligeable des dirigeants interrogés affirme vouloir conserver des surfaces importantes, non pour y installer des postes de travail individuels, mais pour développer des espaces de réunion et de convivialité, jugés essentiels à la cohésion des équipes. Ainsi, plutôt qu’une contraction, c’est une transformation des usages qui semble se dessiner. Il convient néanmoins de rester prudent : l’échantillon étudié se compose majoritairement de grandes entreprises du secteur tertiaire, et les tendances observées ne sauraient être généralisées sans réserve aux PME ou aux autres secteurs.",
+    "question": "Quelle conclusion la note tire-t-elle ?",
+    "options_fr": [
+      "On assiste surtout à une évolution de l’usage des bureaux, plus qu’à une réduction de leur surface",
+      "Les bureaux sont appelés à disparaître à court terme",
+      "Les entreprises réduisent fortement leurs surfaces louées",
+      "Les résultats valent pour toutes les entreprises, quelle que soit leur taille"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La note affirme : « plutôt qu’une contraction, c’est une transformation des usages qui semble se dessiner ». Elle rejette l’idée de « fin du bureau » et refuse de généraliser aux PME.",
+    "explanation_en": "The note concludes that a change in how offices are used, rather than a contraction, is emerging. It rejects the 'end of the office' idea and warns against generalising to small firms."
+  },
+  {
+    "id": "ce-065",
+    "level": "C1",
+    "docType": "Chronique",
+    "text": "Je voudrais, pour une fois, dire du bien de l’administration. Il y a trois semaines, j’ai voulu signaler un changement d’adresse. Rien de plus simple, m’assurait le site officiel : « une démarche en ligne, en quelques clics ». Il a effectivement fallu quelques clics pour créer un compte, puis quelques autres pour récupérer le mot de passe oublié de ce compte que je venais de créer. Le formulaire, lui, était d’une remarquable clarté, à ceci près qu’il exigeait un justificatif de domicile à la nouvelle adresse, document que l’on ne peut obtenir qu’après avoir déclaré ladite adresse. J’ai donc appelé la plateforme téléphonique, où une voix enregistrée m’a chaleureusement conseillé de consulter le site Internet. Je dois à la vérité de dire que la suite fut exemplaire. Une agente, rencontrée au guichet d’une maison France Services après quarante minutes d’attente, a réglé mon problème en cinq minutes, avec une gentillesse et une compétence qui m’ont presque fait regretter mes sarcasmes. Presque. Car je me demande encore pourquoi il faut se perdre dans un labyrinthe numérique pour trouver finalement la sortie derrière un guichet bien réel.",
+    "question": "Que veut montrer l’auteur ?",
+    "options_fr": [
+      "Que les démarches en ligne sont aussi simples qu’annoncé",
+      "Que les agents de l’administration sont incompétents",
+      "Qu’il est impossible de changer d’adresse en France",
+      "Que la démarche en ligne a échoué et que seul le contact humain a résolu le problème"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "L’annonce de « dire du bien » est ironique : le parcours en ligne tourne en rond, et c’est l’agente au guichet qui règle tout « en cinq minutes ». La dernière phrase oppose le « labyrinthe numérique » au « guichet bien réel ».",
+    "explanation_en": "The promise to 'say something nice' is ironic: the online process goes round in circles and it is the counter clerk who solves everything in five minutes. The last sentence contrasts the 'digital maze' with the 'very real counter'."
+  },
+  {
+    "id": "ce-066",
+    "level": "C1",
+    "docType": "Tribune",
+    "text": "Mercredi, 14 heures. Mon fils de neuf ans traîne dans le salon, soupire et finit par lâcher la phrase redoutée : « Je m’ennuie. » Il y a quelques années, je me serais précipitée pour lui proposer une activité, un jeu, un atelier, n’importe quoi plutôt que ce vide qui me semblait coupable. Nous vivons à une époque qui a déclaré la guerre à l’ennui. Les emplois du temps des enfants rivalisent avec ceux des ministres : judo le lundi, piano le mardi, théâtre le mercredi, anglais le samedi matin. Et entre deux activités, l’écran se charge de combler le moindre interstice. Je ne prétends pas que ces activités soient inutiles ; elles ouvrent des horizons, et je mesure la chance de ceux qui peuvent les offrir. Mais à force de tout remplir, nous privons peut-être nos enfants d’une expérience précieuse : celle du temps qui ne sert à rien, et dont on finit, faute de mieux, par faire quelque chose. Ce mercredi-là, je n’ai rien proposé. Il a protesté, boudé, tourné en rond. Puis il a sorti des cartons, du ruban adhésif, et construit pendant trois heures une ville entière sur le tapis du salon. Je n’ai pas encore osé le lui dire, mais c’était sans doute son meilleur après-midi de la semaine.",
+    "question": "Que pense l’auteure des activités extrascolaires ?",
+    "options_fr": [
+      "Elles sont totalement inutiles et devraient être supprimées",
+      "Elles ont des avantages, mais leur excès prive les enfants d’un ennui qui a sa valeur",
+      "Elles sont réservées aux familles aisées et créent des inégalités",
+      "Elles sont moins utiles que les écrans"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "L’auteure écrit qu’elle ne prétend pas que ces activités « soient inutiles », mais qu’« à force de tout remplir », on prive les enfants de « l’expérience précieuse » du temps libre.",
+    "explanation_en": "She says she does not claim these activities are useless, but that by filling every moment we may deprive children of the valuable experience of empty time."
+  },
+  {
+    "id": "ce-067",
+    "level": "C1",
+    "docType": "Article",
+    "text": "Une compagnie de transport qui se dit « neutre en carbone », un fournisseur d’énergie qui promet une électricité « 100 % verte » : les allégations environnementales se sont multipliées dans la publicité. Elles reposent souvent sur un mécanisme peu connu du grand public, la compensation. L’entreprise continue d’émettre des gaz à effet de serre, mais finance en parallèle des projets censés en absorber une quantité équivalente, par exemple la plantation d’arbres à l’autre bout du monde. Sur le papier, le compte est bon. Dans les faits, les choses sont moins simples. Un arbre planté aujourd’hui ne stockera du carbone que sur plusieurs décennies, à condition de ne pas brûler ni d’être abattu entre-temps, alors que le CO2 émis se trouve, lui, immédiatement dans l’atmosphère. Certains projets ont par ailleurs été critiqués pour avoir « protégé » des forêts qui n’étaient pas menacées, ce qui revient à compenser… rien du tout. Le droit européen interdit désormais d’affirmer qu’un produit a un impact neutre sur le climat en s’appuyant uniquement sur la compensation. Les spécialistes ne condamnent pas pour autant tout financement de projets environnementaux, mais rappellent qu’il devrait venir en complément d’une réduction réelle des émissions, et non s’y substituer.",
+    "question": "Quelle est la position des spécialistes cités à la fin du texte ?",
+    "options_fr": [
+      "La compensation devrait être totalement interdite",
+      "Planter des arbres est inutile pour le climat",
+      "La compensation est acceptable si elle accompagne une réduction réelle des émissions",
+      "La compensation est la meilleure façon d’atteindre la neutralité"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Les spécialistes « ne condamnent pas pour autant tout financement » mais estiment qu’il « devrait venir en complément d’une réduction réelle des émissions, et non s’y substituer ».",
+    "explanation_en": "The specialists do not condemn all such funding, but say it should complement real emission cuts, not replace them."
+  },
+  {
+    "id": "ce-068",
+    "level": "C1",
+    "docType": "Lettre",
+    "text": "Madame,\nNous avons pris connaissance avec attention de votre demande de passage en télétravail à raison de trois jours par semaine, et nous vous remercions de l’avoir motivée de façon aussi détaillée.\nNous mesurons pleinement les contraintes liées à l’allongement de votre temps de trajet depuis votre déménagement. Votre engagement et la qualité de votre travail ne sont, par ailleurs, en aucun cas remis en question.\nToutefois, comme vous le savez, l’organisation actuelle du service d’accueil repose sur une présence physique continue, et l’accord d’entreprise en vigueur limite le télétravail à un jour hebdomadaire pour les postes en contact avec le public. Une évolution de ce cadre pourra être envisagée lors de la renégociation de l’accord, prévue au cours du second semestre de l’année prochaine.\nDans l’intervalle, nous vous proposons d’examiner ensemble, avec votre responsable, la possibilité d’aménager vos horaires d’arrivée et de départ afin de limiter les difficultés liées aux heures de pointe. Votre responsable prendra contact avec vous prochainement à ce sujet.\nNous vous prions d’agréer, Madame, l’expression de nos salutations distinguées.\nLa direction des ressources humaines",
+    "question": "Que répond en réalité l’entreprise à la salariée ?",
+    "options_fr": [
+      "Elle refuse sa demande pour le moment, tout en proposant d’adapter ses horaires",
+      "Elle accepte trois jours de télétravail à partir de l’année prochaine",
+      "Elle lui reproche la qualité de son travail",
+      "Elle lui demande de changer de poste"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Derrière les formules polies, le « Toutefois » introduit un refus : l’accord limite le télétravail à un jour. Une évolution « pourra être envisagée » plus tard, sans promesse, et l’entreprise propose d’aménager les horaires.",
+    "explanation_en": "Behind the polite wording, 'Toutefois' introduces a refusal: the agreement limits remote work to one day. A change 'may be considered' later, with no promise, and adjusted hours are offered instead."
+  },
+  {
+    "id": "ce-069",
+    "level": "C1",
+    "docType": "Article",
+    "text": "La gratuité des musées, régulièrement présentée comme un levier de démocratisation culturelle, tient-elle ses promesses ? Les études menées depuis une vingtaine d’années invitent à nuancer. Lors des dimanches gratuits, la fréquentation augmente fortement, parfois de moitié. Mais le profil des visiteurs, lui, évolue peu : ce sont majoritairement des personnes déjà familières des musées, qui profitent de l’occasion pour revenir plus souvent. Les publics éloignés de la culture, que la mesure visait en priorité, restent en grande partie absents. Ce constat ne signifie pas que le prix ne joue aucun rôle ; pour les familles nombreuses ou les étudiants, il peut constituer un frein réel. Simplement, il n’est pas le seul, ni sans doute le principal. Le sentiment de ne pas être à sa place, la crainte de ne pas comprendre ce que l’on voit, l’absence d’habitude transmise par l’entourage pèsent au moins autant. C’est pourquoi plusieurs établissements misent désormais sur la médiation : visites commentées dans les quartiers, partenariats avec des associations, ateliers pour les enfants, qui ramènent ensuite leurs parents. Des actions moins spectaculaires qu’une entrée gratuite, et plus coûteuses en temps humain, mais dont les effets semblent plus durables.",
+    "question": "Selon l’article, que montre l’expérience de la gratuité ?",
+    "options_fr": [
+      "Le prix n’a absolument aucune influence sur la venue au musée",
+      "La gratuité a permis d’attirer les publics éloignés de la culture",
+      "La fréquentation baisse lors des dimanches gratuits",
+      "La gratuité attire surtout un public déjà habitué aux musées"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "L’article indique que les visiteurs des dimanches gratuits sont « majoritairement des personnes déjà familières des musées ». Il précise aussi que cela « ne signifie pas que le prix ne joue aucun rôle ».",
+    "explanation_en": "The article says free-Sunday visitors are mostly people already familiar with museums. It also specifies that this does not mean price plays no role at all."
+  },
+  {
+    "id": "ce-070",
+    "level": "C1",
+    "docType": "Courriel",
+    "text": "Objet : Re: Re: Re: Planning de l’inventaire\nBonjour Julien,\nMerci pour ton message de vendredi soir, 22 h 47, que j’ai eu le plaisir de découvrir en arrivant ce matin. Je note avec intérêt que la date de l’inventaire est finalement avancée au mercredi, et non plus fixée au vendredi comme nous en étions convenus lors de la réunion – à laquelle, si je ne me trompe pas, tu assistais également.\nJe ne doute pas que ce changement soit justifié par d’excellentes raisons, que tu ne manqueras pas de nous exposer. Dans l’attente, je me permets simplement de rappeler que trois membres de mon équipe sont en formation mercredi, formation que tu avais toi-même validée le mois dernier. Je rappelle également que la marchandise du rayon jardin ne sera livrée que mardi soir, ce qui laisse peu de temps pour la ranger avant le comptage. J’imagine que ces détails t’auront échappé dans la précipitation d’un vendredi soir ; cela arrive à tout le monde, et je suis certaine que nous saurons en tirer les leçons pour les prochaines fois.\nJe reste bien entendu disponible pour trouver une solution, idéalement avant mercredi.\nBonne journée,\nCaroline",
+    "question": "Quelle est l’attitude de Caroline dans ce courriel ?",
+    "options_fr": [
+      "Elle remercie sincèrement Julien pour sa réactivité",
+      "Elle accepte le changement sans réserve",
+      "Elle exprime son agacement de manière polie mais ironique",
+      "Elle annonce qu’elle annule la formation de son équipe"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Des formules comme « que j’ai eu le plaisir de découvrir », « je note avec intérêt » ou « je ne doute pas que ce changement soit justifié par d’excellentes raisons » sont ironiques : Caroline reproche poliment à Julien un changement unilatéral et mal préparé.",
+    "explanation_en": "Phrases like 'que j’ai eu le plaisir de découvrir' and 'je ne doute pas que … d’excellentes raisons' are ironic: Caroline politely criticises Julien for a unilateral, ill-prepared change."
+  },
+  {
+    "id": "ce-071",
+    "level": "C1",
+    "docType": "Chronique",
+    "text": "Hier, après une course en VTC parfaitement banale, l’application m’a demandé de noter mon chauffeur. J’ai hésité. Le trajet s’était bien passé, sans plus : ni retard, ni conversation, ni musique pénible. Trois étoiles sur cinq me semblaient refléter honnêtement la situation. Puis je me suis souvenu que, dans ce petit monde, trois étoiles ne veulent pas dire « correct », mais « catastrophique ». En dessous d’une certaine moyenne, un chauffeur peut voir son compte suspendu. J’ai donc mis cinq étoiles, comme tout le monde, et comme tout le monde j’ai eu le sentiment vague de mentir. Nous avons inventé un système d’évaluation permanente, censé garantir la qualité, et nous l’avons rendu inutilisable à force d’en craindre les conséquences. Une note qui ne peut être que parfaite n’informe plus de rien ; elle ne sert qu’à sanctionner l’exception. Le restaurant, l’hôtel, le plombier, le médecin même : tout le monde est désormais noté, et tout le monde est excellent. Il serait tentant d’y voir le triomphe de la bienveillance. J’y vois plutôt une forme de pression diffuse, où chacun, client comme prestataire, joue un rôle dont il connaît le texte par cœur, sans jamais y croire tout à fait.",
+    "question": "Selon l’auteur, pourquoi les notes en ligne ont-elles perdu leur utilité ?",
+    "options_fr": [
+      "Parce que la peur des conséquences pousse presque tout le monde à donner la note maximale",
+      "Parce que les clients sont devenus trop sévères",
+      "Parce que les applications refusent les notes négatives",
+      "Parce que les prestataires se notent eux-mêmes"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L’auteur explique qu’on met « cinq étoiles, comme tout le monde » pour ne pas pénaliser le chauffeur, et qu’« une note qui ne peut être que parfaite n’informe plus de rien ».",
+    "explanation_en": "The author explains that everyone gives five stars to avoid penalising the driver, and that a rating that can only be perfect no longer tells you anything."
+  },
+  {
+    "id": "ce-072",
+    "level": "C1",
+    "docType": "Article",
+    "text": "Faut-il accuser les messageries instantanées de la baisse du niveau en orthographe ? L’idée est tentante, tant les abréviations et les fautes semblent y régner en maîtresses. Les recherches menées sur le sujet aboutissent pourtant à des conclusions plus nuancées. Plusieurs études ont montré que les adolescents qui utilisent beaucoup d’abréviations dans leurs messages ne font pas davantage de fautes dans leurs copies que les autres. Mieux : pour abréger un mot de façon compréhensible, il faut souvent en connaître la forme correcte, ce qui suppose une certaine maîtrise de la langue. Les jeunes scripteurs, en outre, savent généralement distinguer les contextes et adapter leur écriture à leur destinataire : on n’écrit pas à un professeur comme à un ami. Cela ne signifie pas que tout va bien. Les évaluations nationales indiquent bien une dégradation des résultats en dictée depuis plusieurs décennies, mais elle a commencé bien avant l’apparition des téléphones portables et s’explique davantage, selon les chercheurs, par la diminution du temps consacré à l’enseignement de la langue à l’école. En somme, le téléphone fait un coupable idéal : visible, moderne, facile à blâmer. Il n’est pas certain qu’il soit le bon.",
+    "question": "Que laisse entendre l’auteur dans les deux dernières phrases ?",
+    "options_fr": [
+      "Le téléphone est sans aucun doute responsable de la baisse du niveau",
+      "Le niveau en orthographe ne baisse pas",
+      "On accuse le téléphone parce que c’est commode, alors que d’autres causes sont plus probables",
+      "Les chercheurs n’ont trouvé aucune explication à la baisse du niveau"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Le téléphone est un « coupable idéal : visible, moderne, facile à blâmer », mais le texte rappelle que la baisse a commencé avant lui et s’explique plutôt par le temps réduit d’enseignement de la langue.",
+    "explanation_en": "The phone is an 'ideal culprit: visible, modern, easy to blame', but the text notes the decline began before phones and is better explained by less teaching time for French."
+  },
+  {
+    "id": "ce-073",
+    "level": "C1",
+    "docType": "Éditorial",
+    "text": "Le Rex fermera ses portes le 31 décembre. Pendant soixante-dix ans, ce petit cinéma de la rue des Tanneurs a vu défiler plusieurs générations de spectateurs : on y a ri devant les comédies de l’après-guerre, on s’y est donné un premier rendez-vous, on y a emmené ses enfants voir leur premier dessin animé. Il serait facile de pleurer sa disparition et d’accuser le multiplexe de la zone commerciale, les plateformes de streaming ou l’indifférence des pouvoirs publics. Ce serait oublier un peu vite une question gênante : combien d’entre nous, qui signerons peut-être la pétition pour le sauver, y sont allés cette année ? Les chiffres sont cruels. La salle de 180 places accueillait en moyenne une vingtaine de spectateurs par séance. Aucune nostalgie, si sincère soit-elle, ne paie le chauffage et les salaires. Faut-il pour autant se résigner ? Pas nécessairement. Ailleurs, des salles comparables ont été reprises par des associations, qui y proposent des ciné-débats, des séances scolaires, des concerts. Elles ne vivent pas seulement de la vente de billets, mais d’un projet que les habitants se sont approprié. Encore faut-il que ceux-ci aient envie d’y croire autrement que par un clic.",
+    "question": "Quelle critique implicite l’éditorialiste adresse-t-il aux habitants ?",
+    "options_fr": [
+      "Ils ont empêché la reprise du cinéma par une association",
+      "Ils n’ont pas signé la pétition",
+      "Ils préfèrent le multiplexe parce qu’il est moins cher",
+      "Ils regrettent la salle sans l’avoir vraiment fréquentée"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "La « question gênante » – « combien d’entre nous […] y sont allés cette année ? » – et la fin (« autrement que par un clic ») reprochent aux habitants une nostalgie qui ne se traduit pas en fréquentation.",
+    "explanation_en": "The 'awkward question' – how many of us actually went this year? – and the closing jibe about 'a click' criticise residents for nostalgia that never turned into attendance."
+  },
+  {
+    "id": "ce-074",
+    "level": "C1",
+    "docType": "Article",
+    "text": "« Livraison offerte » : la formule s’affiche en lettres capitales sur la plupart des sites de vente en ligne, et elle a profondément modifié nos habitudes. Pourquoi se déplacer jusqu’au magasin quand un colis peut arriver le lendemain, sans frais, au pied de sa porte ? Encore faut-il s’entendre sur ce que « gratuit » veut dire. L’acheminement d’un colis coûte en moyenne plusieurs euros, et cette somme ne disparaît pas par magie : elle est intégrée dans le prix des produits, financée par les abonnements que les plateformes proposent à leurs clients les plus fidèles, ou supportée par des sous-traitants payés à la tâche. Elle a aussi un coût collectif, moins visible : camionnettes en double file, emballages surdimensionnés, retours massifs de vêtements commandés en plusieurs tailles. Certains pays ont tenté d’agir. En France, la loi interdit la livraison gratuite des livres afin de protéger les librairies indépendantes ; depuis 2023, un tarif minimal de trois euros s’applique aux petites commandes. Le dispositif n’a pas bouleversé le marché, mais il a eu le mérite de rappeler une évidence que le marketing avait fait oublier : ce que l’on ne paie pas directement, quelqu’un finit toujours par le payer.",
+    "question": "Quelle idée l’auteur défend-il ?",
+    "options_fr": [
+      "La gratuité de la livraison est une illusion : son coût est reporté ailleurs",
+      "La livraison gratuite devrait être interdite pour tous les produits",
+      "Les librairies indépendantes ont disparu à cause de la livraison",
+      "Les clients devraient renvoyer davantage de produits"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L’auteur montre que le coût de la livraison est « intégré dans le prix des produits », payé par des abonnements ou des sous-traitants, et conclut : « ce que l’on ne paie pas directement, quelqu’un finit toujours par le payer ».",
+    "explanation_en": "The author shows that delivery costs are built into prices, subscriptions or subcontractors' pay, and concludes that what you don't pay for directly, someone always ends up paying for."
+  },
+  {
+    "id": "ce-075",
+    "level": "C1",
+    "docType": "Tribune",
+    "text": "Il ne se passe plus une semaine sans qu’un patient entre dans mon cabinet avec, sur son téléphone, une liste de diagnostics trouvés sur Internet. Certains confrères s’en agacent. On les comprend : il n’est pas toujours facile de rassurer quelqu’un qui s’est convaincu, après vingt minutes de lecture nocturne, que son mal de tête cache une maladie rare. Pourtant, je refuse de faire de ces patients des adversaires. Leur démarche traduit d’abord une inquiétude, et parfois une volonté légitime de comprendre ce qui leur arrive, de ne plus être les spectateurs passifs de leur propre santé. Certains arrivent d’ailleurs avec des questions remarquablement pertinentes, qui enrichissent la consultation. Le problème n’est pas qu’ils cherchent, mais qu’ils cherchent seuls, sans clés pour trier les sources ni pour situer une information statistique dans leur propre situation. Plutôt que de leur reprocher leur curiosité, nous devrions peut-être leur indiquer quelques sites fiables et prendre le temps – ce temps qui nous manque tant – de discuter avec eux de ce qu’ils ont lu. Le médecin n’a plus le monopole du savoir médical. Ce n’est pas une menace pour notre profession ; c’est une invitation à en redéfinir le rôle : moins celui d’un oracle que celui d’un guide.",
+    "question": "Quelle est l’intention de l’auteur ?",
+    "options_fr": [
+      "Dénoncer les patients qui s’informent sur Internet",
+      "Demander l’interdiction des sites médicaux non officiels",
+      "Inviter ses confrères à accompagner les recherches de leurs patients plutôt qu’à les condamner",
+      "Se plaindre avant tout du manque de temps des médecins"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "L’auteur « refuse de faire de ces patients des adversaires » et propose de leur indiquer « quelques sites fiables » et de discuter avec eux : le médecin doit devenir « un guide ».",
+    "explanation_en": "The author refuses to treat these patients as adversaries and suggests pointing them to reliable sites and discussing what they read: the doctor should become 'a guide'."
+  },
+  {
+    "id": "ce-076",
+    "level": "C1",
+    "docType": "Extrait de rapport",
+    "text": "Extrait d’une étude sur la consommation de vêtements d’occasion\nLe marché de la seconde main connaît une croissance soutenue, portée notamment par les plateformes de revente entre particuliers. Près de la moitié des personnes interrogées déclarent avoir acheté au moins un vêtement d’occasion au cours de l’année écoulée, contre moins d’un tiers cinq ans plus tôt. Il convient cependant de ne pas assimiler trop rapidement cette évolution à un changement de modèle de consommation. D’une part, les motivations économiques l’emportent nettement sur les motivations environnementales : la recherche de bonnes affaires est citée en premier par 64 % des acheteurs, contre 21 % pour la réduction de l’impact écologique. D’autre part, l’achat d’occasion semble venir s’ajouter aux achats neufs plutôt que s’y substituer. Un tiers des utilisateurs des plateformes reconnaissent même acheter davantage de vêtements neufs depuis qu’ils savent pouvoir les revendre facilement. Dans ce cas, la seconde main ne ralentit pas le renouvellement des garde-robes ; elle contribue au contraire à l’accélérer. Ces résultats invitent à considérer la seconde main non comme une alternative à la consommation de masse, mais comme l’une de ses nouvelles formes, dont les effets environnementaux dépendent largement des comportements individuels.",
+    "question": "Quelle conclusion l’étude tire-t-elle ?",
+    "options_fr": [
+      "La seconde main a remplacé l’achat de vêtements neufs",
+      "La seconde main peut, chez certains, encourager l’achat de vêtements neufs",
+      "Les acheteurs choisissent l’occasion d’abord pour protéger l’environnement",
+      "Le marché de la seconde main recule depuis cinq ans"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Selon l’étude, un tiers des utilisateurs achètent « davantage de vêtements neufs » parce qu’ils peuvent les revendre : la seconde main « contribue […] à accélérer » le renouvellement des garde-robes.",
+    "explanation_en": "A third of platform users buy more new clothes because they can resell them, so second-hand can actually speed up wardrobe turnover."
+  },
+  {
+    "id": "ce-077",
+    "level": "C1",
+    "docType": "Chronique",
+    "text": "Je me suis plongé ce week-end dans les petites annonces immobilières, exercice que je recommande à tous les amateurs de littérature. On y apprend vite à traduire. Un appartement « plein de charme » n’a pas été rénové depuis l’invention du papier peint. Un studio « optimisé » permet de cuisiner sans quitter son lit. Le « calme absolu » signale généralement l’absence de commerces à moins de vingt minutes, tandis que « proche de toutes commodités » laisse deviner que l’on dormira au-dessus d’un bar. Quant à l’expression « à rafraîchir », elle recouvre un spectre qui va du coup de peinture à la reconstruction complète. Il serait injuste d’accabler les agents immobiliers : ils pratiquent un art aussi ancien que le commerce, celui de présenter les choses sous leur meilleur jour, et le lecteur averti sait corriger de lui-même. Ce qui me frappe davantage, c’est l’uniformité de ce vocabulaire. Toutes les annonces finissent par se ressembler, si bien que l’on cherche moins à comprendre ce qu’elles disent qu’à deviner ce qu’elles taisent. La visite, au fond, ne sert plus à découvrir un logement, mais à vérifier jusqu’à quel point on avait bien traduit.",
+    "question": "Quelle est l’attitude de l’auteur envers les agents immobiliers ?",
+    "options_fr": [
+      "Il les accuse de mentir délibérément à leurs clients",
+      "Il admire sincèrement leur talent littéraire",
+      "Il recommande de ne jamais visiter les logements",
+      "Il se moque de leur langage sans vraiment les condamner"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "L’auteur tourne en dérision leurs formules, mais précise : « Il serait injuste d’accabler les agents immobiliers », qui ne font que présenter les choses « sous leur meilleur jour ».",
+    "explanation_en": "The author mocks their stock phrases but adds that it would be unfair to blame estate agents, who simply present things in their best light."
+  },
+  {
+    "id": "ce-078",
+    "level": "C1",
+    "docType": "Article",
+    "text": "Longtemps perçu comme une voie de relégation, réservée aux élèves en difficulté, l’apprentissage a changé d’image en quelques années. Le nombre de contrats signés a plus que doublé, et cette progression touche désormais aussi l’enseignement supérieur : on prépare aujourd’hui un diplôme d’ingénieur ou un master en alternance, en partageant son temps entre l’établissement de formation et l’entreprise. Les avantages sont connus : un salaire pendant les études, une expérience professionnelle valorisée par les recruteurs et un taux d’insertion souvent supérieur à celui des formations classiques. Ce succès mérite toutefois d’être examiné de plus près. L’essentiel de la hausse concerne les niveaux bac + 2 et au-delà, c’est-à-dire des étudiants qui auraient sans doute réussi leur insertion de toute façon. Pour les jeunes peu qualifiés, à qui l’apprentissage était initialement destiné, la progression est beaucoup plus modeste, et beaucoup peinent toujours à trouver une entreprise d’accueil. Par ailleurs, les aides versées aux employeurs, très généreuses, représentent un coût important pour les finances publiques. Le dispositif fonctionne, en somme ; reste à savoir s’il bénéficie à ceux qui en ont le plus besoin.",
+    "question": "Quelle réserve l’auteur exprime-t-il ?",
+    "options_fr": [
+      "L’apprentissage ne permet pas de trouver un emploi",
+      "Les entreprises refusent d’accueillir des apprentis ingénieurs",
+      "La hausse profite surtout à des étudiants déjà bien armés, plutôt qu’aux jeunes peu qualifiés",
+      "Les apprentis ne sont pas rémunérés pendant leur formation"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "L’auteur note que « l’essentiel de la hausse concerne les niveaux bac + 2 et au-delà », alors que, pour les jeunes peu qualifiés, « la progression est beaucoup plus modeste ».",
+    "explanation_en": "The author notes that most of the growth is at post-secondary level, whereas for low-qualified young people progress has been much more modest."
+  },
+  {
+    "id": "ce-079",
+    "level": "C1",
+    "docType": "Critique",
+    "text": "On ne pourra pas reprocher à la nouvelle mise en scène du « Misanthrope », présentée au Théâtre municipal, de manquer d’idées. Elle en a beaucoup, et même un peu trop. Alceste arrive en trottinette électrique, Célimène répond à ses soupirants par messages vocaux, et les célèbres alexandrins de Molière sont régulièrement interrompus par des extraits de vidéos projetés sur un écran géant. L’intention, expliquée dans le programme, est louable : montrer que la pièce n’a rien perdu de son actualité à l’ère des réseaux sociaux. Encore fallait-il faire confiance au texte, qui le démontrait très bien tout seul. À force de vouloir souligner la modernité de Molière, le metteur en scène finit par la masquer, et le spectateur, sollicité de toutes parts, ne sait plus très bien s’il doit écouter, regarder ou consulter son propre téléphone – ce que certains, autour de moi, ont fini par faire. Saluons toutefois la performance de l’actrice qui joue Célimène, seule à parvenir à exister au milieu de ce dispositif envahissant, et dont la diction impeccable rappelle, par moments, qu’il s’agit bien d’une pièce de théâtre. Le public a applaudi poliment. C’est peut-être la critique la plus sévère qui soit.",
+    "question": "Que pense le critique de cette mise en scène ?",
+    "options_fr": [
+      "Il la trouve audacieuse et pleinement réussie",
+      "Il estime qu’elle étouffe le texte sous trop d’effets modernes",
+      "Il reproche au metteur en scène de manquer d’imagination",
+      "Il pense que Molière n’est plus d’actualité"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le critique juge que la mise en scène a « un peu trop » d’idées et qu’« à force de vouloir souligner la modernité de Molière », elle « finit par la masquer ». La première phrase dit qu’on ne peut pas lui reprocher de manquer d’idées.",
+    "explanation_en": "The critic says the production has 'rather too many' ideas and ends up hiding Molière's modernity. The opening line rules out a lack of imagination."
+  },
+  {
+    "id": "ce-080",
+    "level": "C1",
+    "docType": "Article",
+    "text": "Supprimer ses vieux courriels pour sauver la planète : le conseil revient régulièrement dans les guides de bonnes pratiques écologiques. Il a le mérite de la simplicité, mais il repose sur une vision assez trompeuse de l’impact du numérique. Selon les études disponibles, l’essentiel de l’empreinte environnementale du secteur ne provient pas du stockage de nos données, ni même du fonctionnement des centres de données, mais de la fabrication des équipements : smartphones, ordinateurs, téléviseurs. L’extraction des métaux, la production des composants et le transport représentent, selon les estimations, la majeure partie de l’impact total, souvent plus des deux tiers. Autrement dit, vider sa boîte de réception a un effet à peu près négligeable, alors que conserver son téléphone deux ans de plus réduit sensiblement son empreinte. Cela ne veut pas dire que les usages ne comptent pas : la vidéo en haute définition, par exemple, mobilise d’importantes capacités de réseau. Mais en concentrant l’attention sur des gestes symboliques, on risque de donner bonne conscience à peu de frais et de détourner le regard de la question essentielle, celle du renouvellement effréné de nos appareils.",
+    "question": "Pourquoi l’auteur juge-t-il « trompeur » le conseil de supprimer ses courriels ?",
+    "options_fr": [
+      "Parce que supprimer des courriels consomme davantage d’énergie",
+      "Parce que les centres de données représentent l’essentiel du problème",
+      "Parce qu’il détourne l’attention de la principale source d’impact, la fabrication des appareils",
+      "Parce que les usages numériques n’ont aucun impact"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Selon l’auteur, l’essentiel de l’empreinte vient de « la fabrication des équipements », et ces « gestes symboliques » risquent de « détourner le regard de la question essentielle ». Il précise que les usages comptent quand même.",
+    "explanation_en": "The author says most of the footprint comes from manufacturing devices, and symbolic gestures risk diverting attention from the key issue. He adds that usage still matters."
+  }
+]

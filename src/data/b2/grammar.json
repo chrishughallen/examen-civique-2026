@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "gr-001",
+    "topic": "Subjonctif",
+    "level": "B1",
+    "sentence": "Il faut que vous ___ votre dossier complet avant la fin du mois.",
+    "options_fr": [
+      "envoyez",
+      "enverrez",
+      "envoyiez",
+      "envoyer"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« Il faut que » exprime une obligation et est toujours suivi du subjonctif.",
+    "explanation_en": "« Il faut que » expresses obligation and is always followed by the subjunctive."
+  },
+  {
+    "id": "gr-002",
+    "topic": "Subjonctif",
+    "level": "B1",
+    "sentence": "Bien qu’il ___ souvent, Paul continue à aller au travail à vélo.",
+    "options_fr": [
+      "pleut",
+      "pleuve",
+      "pleuvra",
+      "pleuvait"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "« Bien que » exprime une concession et se construit avec le subjonctif.",
+    "explanation_en": "« Bien que » (although) introduces a concession and takes the subjunctive."
+  },
+  {
+    "id": "gr-003",
+    "topic": "Subjonctif",
+    "level": "B2",
+    "sentence": "Je vous laisse mon numéro pour que vous ___ me joindre en cas de problème.",
+    "options_fr": [
+      "pouvez",
+      "pourrez",
+      "puissiez",
+      "pourriez"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« Pour que » exprime le but et impose le subjonctif.",
+    "explanation_en": "« Pour que » (so that) expresses purpose and requires the subjunctive."
+  },
+  {
+    "id": "gr-004",
+    "topic": "Subjonctif",
+    "level": "B1",
+    "sentence": "Rentre le linge avant qu’il ne ___ à pleuvoir.",
+    "options_fr": [
+      "commencera",
+      "commençait",
+      "a commencé",
+      "commence"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "« Avant que » est suivi du subjonctif ; le « ne » qui l’accompagne souvent est explétif (il n’a pas de sens négatif).",
+    "explanation_en": "« Avant que » is followed by the subjunctive; the optional « ne » after it is not negative."
+  },
+  {
+    "id": "gr-005",
+    "topic": "Subjonctif",
+    "level": "B2",
+    "sentence": "Nous partirons samedi matin, à moins que la grève ne ___ prolongée.",
+    "options_fr": [
+      "est",
+      "sera",
+      "soit",
+      "serait"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« À moins que » (sauf si) est suivi du subjonctif, souvent avec un « ne » explétif.",
+    "explanation_en": "« À moins que » (unless) takes the subjunctive, often with a non-negative « ne »."
+  },
+  {
+    "id": "gr-006",
+    "topic": "Subjonctif",
+    "level": "B2",
+    "sentence": "Je doute que le propriétaire ___ les travaux avant l’hiver.",
+    "options_fr": [
+      "fait",
+      "fera",
+      "fasse",
+      "ferait"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Les verbes de doute comme « douter que » sont suivis du subjonctif.",
+    "explanation_en": "Verbs of doubt such as « douter que » are followed by the subjunctive."
+  },
+  {
+    "id": "gr-007",
+    "topic": "Subjonctif",
+    "level": "B1",
+    "sentence": "Ma mère est ravie que nous ___ la voir à Noël.",
+    "options_fr": [
+      "venions",
+      "venons",
+      "viendrons",
+      "venir"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Après une expression de sentiment (être ravi, content, triste que…), on emploie le subjonctif.",
+    "explanation_en": "After expressions of emotion (être ravi, content, triste que…), French uses the subjunctive."
+  },
+  {
+    "id": "gr-008",
+    "topic": "Subjonctif",
+    "level": "B2",
+    "sentence": "C’est dommage que tu ___ manquer la réunion d’hier.",
+    "options_fr": [
+      "as dû",
+      "avais dû",
+      "devras",
+      "aies dû"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "« C’est dommage que » demande le subjonctif ; on utilise le subjonctif passé pour une action déjà accomplie.",
+    "explanation_en": "« C’est dommage que » takes the subjunctive; the past subjunctive is used for an action that has already happened."
+  },
+  {
+    "id": "gr-009",
+    "topic": "Indicatif ou subjonctif",
+    "level": "B1",
+    "sentence": "Je pense que cette formation ___ très utile pour ma carrière.",
+    "options_fr": [
+      "soit",
+      "sois",
+      "sera",
+      "être"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« Penser que » à la forme affirmative exprime une certitude : il est suivi de l’indicatif.",
+    "explanation_en": "Affirmative « penser que » expresses belief and is followed by the indicative."
+  },
+  {
+    "id": "gr-010",
+    "topic": "Indicatif ou subjonctif",
+    "level": "B2",
+    "sentence": "Je ne crois pas que la mairie ___ ouverte le samedi après-midi.",
+    "options_fr": [
+      "est",
+      "sera",
+      "était",
+      "soit"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "À la forme négative, « croire que » et « penser que » expriment un doute : ils sont suivis du subjonctif.",
+    "explanation_en": "In the negative, « croire que » and « penser que » express doubt and take the subjunctive."
+  },
+  {
+    "id": "gr-011",
+    "topic": "Indicatif ou subjonctif",
+    "level": "B1",
+    "sentence": "J’espère que vous ___ bon voyage.",
+    "options_fr": [
+      "fassiez",
+      "feriez",
+      "ferez",
+      "faire"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« Espérer que » est suivi de l’indicatif (souvent au futur), contrairement à « souhaiter que ».",
+    "explanation_en": "« Espérer que » takes the indicative (often the future), unlike « souhaiter que », which takes the subjunctive."
+  },
+  {
+    "id": "gr-012",
+    "topic": "Indicatif ou subjonctif",
+    "level": "B2",
+    "sentence": "Il est probable que la réforme ___ adoptée avant l’été.",
+    "options_fr": [
+      "soit",
+      "sera",
+      "serait",
+      "être"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "« Il est probable que » exprime une forte probabilité et se construit avec l’indicatif.",
+    "explanation_en": "« Il est probable que » expresses strong likelihood and takes the indicative."
+  },
+  {
+    "id": "gr-013",
+    "topic": "Indicatif ou subjonctif",
+    "level": "B2",
+    "sentence": "Il est possible que le médecin ___ en retard ce matin.",
+    "options_fr": [
+      "sera",
+      "est",
+      "serait",
+      "soit"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "« Il est possible que » exprime une simple possibilité et impose le subjonctif.",
+    "explanation_en": "« Il est possible que » expresses mere possibility and requires the subjunctive."
+  },
+  {
+    "id": "gr-014",
+    "topic": "Indicatif ou subjonctif",
+    "level": "B2",
+    "sentence": "Il me semble que les loyers ___ beaucoup augmenté dans ce quartier.",
+    "options_fr": [
+      "ont",
+      "aient",
+      "avoir",
+      "eussent"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "« Il me semble que » est suivi de l’indicatif, alors que « il semble que » est souvent suivi du subjonctif.",
+    "explanation_en": "« Il me semble que » takes the indicative, whereas « il semble que » usually takes the subjunctive."
+  },
+  {
+    "id": "gr-015",
+    "topic": "Indicatif ou subjonctif",
+    "level": "B1",
+    "sentence": "Il est évident que nous ___ trouver une solution rapidement.",
+    "options_fr": [
+      "devions",
+      "doive",
+      "devons",
+      "devoir"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Les expressions de certitude (il est évident, certain, clair que…) sont suivies de l’indicatif.",
+    "explanation_en": "Expressions of certainty (il est évident, certain, clair que…) are followed by the indicative."
+  },
+  {
+    "id": "gr-016",
+    "topic": "Indicatif ou subjonctif",
+    "level": "B2",
+    "sentence": "Il n’est pas certain que l’entreprise ___ embaucher cette année.",
+    "options_fr": [
+      "puisse",
+      "peut",
+      "pourra",
+      "pouvait"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Une expression de certitude à la forme négative exprime un doute : elle est suivie du subjonctif.",
+    "explanation_en": "When an expression of certainty is negated, it expresses doubt and takes the subjunctive."
+  },
+  {
+    "id": "gr-017",
+    "topic": "Discours indirect et concordance des temps",
+    "level": "B1",
+    "sentence": "Mon collègue m’a dit qu’il ___ en congé la semaine suivante.",
+    "options_fr": [
+      "serait",
+      "sera",
+      "est",
+      "soit"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Au discours indirect introduit par un verbe au passé, le futur devient conditionnel présent.",
+    "explanation_en": "In reported speech after a past-tense verb, the future becomes the present conditional."
+  },
+  {
+    "id": "gr-018",
+    "topic": "Discours indirect et concordance des temps",
+    "level": "B1",
+    "sentence": "La secrétaire m’a demandé ___ j’avais apporté mon justificatif de domicile.",
+    "options_fr": [
+      "que",
+      "ce que",
+      "qu’est-ce que",
+      "si"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Une question fermée (réponse oui/non) se rapporte avec « si » au discours indirect.",
+    "explanation_en": "A yes/no question is reported with « si » (whether/if)."
+  },
+  {
+    "id": "gr-019",
+    "topic": "Discours indirect et concordance des temps",
+    "level": "B2",
+    "sentence": "Le voisin m’a expliqué qu’il ___ sa clé la veille.",
+    "options_fr": [
+      "a perdu",
+      "perdait",
+      "perdra",
+      "avait perdu"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Après un verbe au passé, le passé composé du discours direct devient plus-que-parfait.",
+    "explanation_en": "After a past-tense reporting verb, the passé composé becomes the plus-que-parfait."
+  },
+  {
+    "id": "gr-020",
+    "topic": "Discours indirect et concordance des temps",
+    "level": "B1",
+    "sentence": "Elle m’a demandé ___ je voulais faire après ma formation.",
+    "options_fr": [
+      "qu’est-ce que",
+      "que",
+      "si",
+      "ce que"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "« Qu’est-ce que » devient « ce que » au discours indirect.",
+    "explanation_en": "« Qu’est-ce que » becomes « ce que » in reported speech."
+  },
+  {
+    "id": "gr-021",
+    "topic": "Discours indirect et concordance des temps",
+    "level": "B2",
+    "sentence": "Il m’a assuré qu’il ___ terminé le rapport avant vendredi.",
+    "options_fr": [
+      "aurait",
+      "aura",
+      "a",
+      "avait eu"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Après un verbe au passé, le futur antérieur devient conditionnel passé.",
+    "explanation_en": "After a past-tense reporting verb, the futur antérieur becomes the past conditional."
+  },
+  {
+    "id": "gr-022",
+    "topic": "Discours indirect et concordance des temps",
+    "level": "B1",
+    "sentence": "Le médecin m’a conseillé ___ moins de sel.",
+    "options_fr": [
+      "que je mange",
+      "de manger",
+      "manger",
+      "à manger"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Un ordre ou un conseil à l’impératif se rapporte avec « de » + infinitif.",
+    "explanation_en": "An instruction or advice in the imperative is reported with « de » + infinitive."
+  },
+  {
+    "id": "gr-023",
+    "topic": "Discours indirect et concordance des temps",
+    "level": "B2",
+    "sentence": "Ma sœur m’a écrit qu’elle ___ en Bretagne depuis deux mois.",
+    "options_fr": [
+      "vit",
+      "a vécu",
+      "vivait",
+      "vivra"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Après un verbe introducteur au passé, le présent du discours direct devient imparfait.",
+    "explanation_en": "After a past-tense reporting verb, the present tense becomes the imperfect."
+  },
+  {
+    "id": "gr-024",
+    "topic": "Discours indirect et concordance des temps",
+    "level": "B2",
+    "sentence": "Le guichetier nous a demandé ___ s’était passé.",
+    "options_fr": [
+      "ce que",
+      "ce qui",
+      "qu’est-ce qui",
+      "si"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "« Qu’est-ce qui » (sujet) devient « ce qui » au discours indirect.",
+    "explanation_en": "« Qu’est-ce qui » (subject) becomes « ce qui » in reported speech."
+  },
+  {
+    "id": "gr-025",
+    "topic": "Conditionnel passé",
+    "level": "B1",
+    "sentence": "Nous ___ partir plus tôt pour éviter les bouchons.",
+    "options_fr": [
+      "avons dû",
+      "aurions dû",
+      "devrons",
+      "aurons dû"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "« Devoir » au conditionnel passé exprime un regret ou un reproche sur une action passée.",
+    "explanation_en": "« Devoir » in the past conditional expresses regret or reproach about something in the past (should have)."
+  },
+  {
+    "id": "gr-026",
+    "topic": "Conditionnel passé",
+    "level": "B2",
+    "sentence": "D’après des sources non confirmées, l’incendie ___ par un court-circuit hier soir.",
+    "options_fr": [
+      "avait été provoqué",
+      "aurait été provoqué",
+      "sera provoqué",
+      "serait provoqué"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le conditionnel passé présente un fait passé non confirmé, notamment dans la presse.",
+    "explanation_en": "The past conditional presents an unconfirmed past event, especially in news reporting."
+  },
+  {
+    "id": "gr-027",
+    "topic": "Conditionnel passé",
+    "level": "B1",
+    "sentence": "Tu ___ me prévenir hier que tu ne viendrais pas !",
+    "options_fr": [
+      "pourrais",
+      "as pu",
+      "pourras",
+      "aurais pu"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "« Pouvoir » au conditionnel passé exprime un reproche sur une action passée.",
+    "explanation_en": "« Pouvoir » in the past conditional expresses reproach about the past (you could have)."
+  },
+  {
+    "id": "gr-028",
+    "topic": "Conditionnel passé",
+    "level": "B2",
+    "sentence": "À ta place, je ___ le contrat avant de le signer.",
+    "options_fr": [
+      "avais relu",
+      "relirai",
+      "aurai relu",
+      "aurais relu"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "« À ta place » introduit un conseil ou une hypothèse : on emploie le conditionnel, ici passé pour une situation révolue.",
+    "explanation_en": "« À ta place » introduces advice or a hypothesis: use the conditional, here the past conditional for a situation now over."
+  },
+  {
+    "id": "gr-029",
+    "topic": "Conditionnel passé",
+    "level": "B2",
+    "sentence": "Selon la police, le suspect ___ le pays la semaine dernière.",
+    "options_fr": [
+      "quitterait",
+      "aurait quitté",
+      "quittera",
+      "aura quitté"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Pour rapporter une information passée non vérifiée, on utilise le conditionnel passé.",
+    "explanation_en": "To report unverified information about the past, use the past conditional."
+  },
+  {
+    "id": "gr-030",
+    "topic": "Conditionnel passé",
+    "level": "B2",
+    "sentence": "Sans ton aide, je ne ___ jamais à remplir ce formulaire.",
+    "options_fr": [
+      "serai arrivé",
+      "serais arrivé",
+      "suis arrivé",
+      "arrivais"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "« Sans » + nom remplace une condition irréelle du passé : le verbe est au conditionnel passé (« arriver » prend « être »).",
+    "explanation_en": "« Sans » + noun replaces an unreal past condition, so the verb is in the past conditional (« arriver » takes « être »)."
+  },
+  {
+    "id": "gr-031",
+    "topic": "Conditionnel passé",
+    "level": "B2",
+    "sentence": "Ils ___ venir à notre mariage, mais leur train a été annulé.",
+    "options_fr": [
+      "devraient",
+      "ont dû",
+      "avaient dû",
+      "auraient dû"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le conditionnel passé de « devoir » indique ce qui était prévu mais ne s’est pas réalisé.",
+    "explanation_en": "The past conditional of « devoir » shows what was planned but did not happen (should have / were meant to)."
+  },
+  {
+    "id": "gr-032",
+    "topic": "Hypothèse avec si",
+    "level": "B1",
+    "sentence": "Si j’avais plus de temps, je ___ une association de quartier.",
+    "options_fr": [
+      "rejoindrais",
+      "rejoindrai",
+      "rejoignais",
+      "rejoindre"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Si + imparfait est suivi du conditionnel présent pour une hypothèse sur le présent.",
+    "explanation_en": "Si + imperfect is followed by the present conditional for a hypothesis about the present."
+  },
+  {
+    "id": "gr-033",
+    "topic": "Hypothèse avec si",
+    "level": "B1",
+    "sentence": "Si tu ___ ta demande en ligne, tu recevras une réponse plus rapide.",
+    "options_fr": [
+      "fais",
+      "ferais",
+      "feras",
+      "faisais"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Si + présent est suivi du futur pour une condition réalisable ; jamais de futur ni de conditionnel après « si ».",
+    "explanation_en": "Si + present is followed by the future for a likely condition; never use the future or conditional after « si »."
+  },
+  {
+    "id": "gr-034",
+    "topic": "Hypothèse avec si",
+    "level": "B2",
+    "sentence": "Si nous ___ le train de 8 heures, nous serions arrivés à temps.",
+    "options_fr": [
+      "aurions pris",
+      "avions pris",
+      "prendrions",
+      "avons pris"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Pour une hypothèse irréelle dans le passé : si + plus-que-parfait, puis conditionnel passé.",
+    "explanation_en": "For an unreal past condition: si + plus-que-parfait, then the past conditional."
+  },
+  {
+    "id": "gr-035",
+    "topic": "Hypothèse avec si",
+    "level": "B2",
+    "sentence": "Si elle avait accepté ce poste à Lyon, elle ___ aujourd’hui loin de sa famille.",
+    "options_fr": [
+      "aurait vécu",
+      "vivrait",
+      "vivra",
+      "vivait"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Hypothèse mixte : une condition passée (plus-que-parfait) a une conséquence présente (conditionnel présent).",
+    "explanation_en": "Mixed conditional: a past condition (plus-que-parfait) with a present consequence (present conditional)."
+  },
+  {
+    "id": "gr-036",
+    "topic": "Hypothèse avec si",
+    "level": "B2",
+    "sentence": "Si j’étais plus organisé, je n’___ pas oublié le rendez-vous chez le dentiste hier.",
+    "options_fr": [
+      "avais",
+      "aurai",
+      "aurais",
+      "ai"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Hypothèse mixte : un état permanent (imparfait) a une conséquence passée (conditionnel passé).",
+    "explanation_en": "Mixed conditional: a permanent state (imperfect) with a past consequence (past conditional)."
+  },
+  {
+    "id": "gr-037",
+    "topic": "Hypothèse avec si",
+    "level": "B1",
+    "sentence": "Que ferais-tu si tu ___ au loto ?",
+    "options_fr": [
+      "gagnerais",
+      "gagnes",
+      "gagneras",
+      "gagnais"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Avec un conditionnel présent dans la principale, la subordonnée en « si » est à l’imparfait.",
+    "explanation_en": "When the main clause is in the present conditional, the « si » clause is in the imperfect."
+  },
+  {
+    "id": "gr-038",
+    "topic": "Hypothèse avec si",
+    "level": "B2",
+    "sentence": "Si le propriétaire avait fait les réparations, nous ___ évité ce dégât des eaux.",
+    "options_fr": [
+      "avions",
+      "aurions",
+      "aurons",
+      "aurait"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Si + plus-que-parfait entraîne le conditionnel passé dans la principale.",
+    "explanation_en": "Si + plus-que-parfait leads to the past conditional in the main clause."
+  },
+  {
+    "id": "gr-039",
+    "topic": "Hypothèse avec si",
+    "level": "B1",
+    "sentence": "Si vous ___ des questions, n’hésitez pas à nous contacter.",
+    "options_fr": [
+      "aviez",
+      "auriez",
+      "aurez",
+      "avez"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Si + présent peut être suivi d’un impératif pour un conseil ou une consigne.",
+    "explanation_en": "Si + present can be followed by an imperative for advice or an instruction."
+  },
+  {
+    "id": "gr-040",
+    "topic": "Pronoms relatifs",
+    "level": "B1",
+    "sentence": "C’est le quartier ___ j’ai grandi.",
+    "options_fr": [
+      "où",
+      "dont",
+      "que",
+      "lequel"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "« Où » remplace un complément de lieu (ou de temps).",
+    "explanation_en": "« Où » replaces a complement of place (or time)."
+  },
+  {
+    "id": "gr-041",
+    "topic": "Pronoms relatifs",
+    "level": "B1",
+    "sentence": "Voici le document ___ vous aurez besoin pour l’inscription.",
+    "options_fr": [
+      "que",
+      "dont",
+      "où",
+      "duquel"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "« Dont » remplace un complément introduit par « de » : avoir besoin de quelque chose.",
+    "explanation_en": "« Dont » replaces a complement introduced by « de »: avoir besoin de quelque chose."
+  },
+  {
+    "id": "gr-042",
+    "topic": "Pronoms relatifs",
+    "level": "B2",
+    "sentence": "La collègue ___ j’ai confié le projet part à la retraite.",
+    "options_fr": [
+      "dont",
+      "que",
+      "laquelle",
+      "à qui"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Avec « confier quelque chose à quelqu’un », on utilise « à qui » pour une personne.",
+    "explanation_en": "With « confier quelque chose à quelqu’un », use « à qui » for a person."
+  },
+  {
+    "id": "gr-043",
+    "topic": "Pronoms relatifs",
+    "level": "B2",
+    "sentence": "C’est une question ___ je n’avais jamais pensé.",
+    "options_fr": [
+      "dont",
+      "que",
+      "auquel",
+      "à laquelle"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "« Penser à » + chose : on utilise « à » + lequel, accordé au féminin (« à laquelle »).",
+    "explanation_en": "« Penser à » + thing: use « à » + lequel, agreeing in the feminine (« à laquelle »)."
+  },
+  {
+    "id": "gr-044",
+    "topic": "Pronoms relatifs",
+    "level": "B2",
+    "sentence": "Le parc au milieu ___ se trouve la fontaine vient d’être rénové.",
+    "options_fr": [
+      "dont",
+      "duquel",
+      "de qui",
+      "lequel"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Après une locution prépositionnelle avec « de » (au milieu de, près de…), on utilise « duquel » et non « dont ».",
+    "explanation_en": "After a prepositional phrase ending in « de » (au milieu de, près de…), use « duquel », not « dont »."
+  },
+  {
+    "id": "gr-045",
+    "topic": "Pronoms relatifs",
+    "level": "B1",
+    "sentence": "Dis-moi ___ te ferait plaisir pour ton anniversaire.",
+    "options_fr": [
+      "ce que",
+      "qui",
+      "ce qui",
+      "que"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« Ce qui » est sujet du verbe qui suit (ici « ferait »).",
+    "explanation_en": "« Ce qui » is the subject of the following verb (here « ferait »)."
+  },
+  {
+    "id": "gr-046",
+    "topic": "Pronoms relatifs",
+    "level": "B2",
+    "sentence": "Ce ___ je me souviens surtout, c’est l’accueil chaleureux des habitants.",
+    "options_fr": [
+      "que",
+      "qui",
+      "à quoi",
+      "dont"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "« Se souvenir de » : on utilise « ce dont ».",
+    "explanation_en": "« Se souvenir de » requires « ce dont »."
+  },
+  {
+    "id": "gr-047",
+    "topic": "Pronoms relatifs",
+    "level": "B2",
+    "sentence": "Le colloque ___ nous avons assisté était passionnant.",
+    "options_fr": [
+      "dont",
+      "que",
+      "auquel",
+      "duquel"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« Assister à » + chose masculine : à + lequel = « auquel ».",
+    "explanation_en": "« Assister à » + masculine thing: à + lequel = « auquel »."
+  },
+  {
+    "id": "gr-048",
+    "topic": "Pronoms compléments",
+    "level": "B1",
+    "sentence": "Tu as parlé de ton projet à tes parents ? — Oui, je ___ ai parlé hier.",
+    "options_fr": [
+      "leur en",
+      "les en",
+      "en leur",
+      "leur y"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "« Leur » remplace « à tes parents » et « en » remplace « de ton projet » ; « leur » se place avant « en ».",
+    "explanation_en": "« Leur » replaces « à tes parents » and « en » replaces « de ton projet »; « leur » comes before « en »."
+  },
+  {
+    "id": "gr-049",
+    "topic": "Pronoms compléments",
+    "level": "B1",
+    "sentence": "Tu vas à la piscine ce soir ? — Non, j’___ suis allé hier.",
+    "options_fr": [
+      "en",
+      "le",
+      "y",
+      "lui"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« Y » remplace un lieu introduit par « à », « dans », « en »…",
+    "explanation_en": "« Y » replaces a place introduced by « à », « dans », « en »…"
+  },
+  {
+    "id": "gr-050",
+    "topic": "Pronoms compléments",
+    "level": "B2",
+    "sentence": "Tu as rendu les clés au propriétaire ? — Oui, je ___ ai rendues ce matin.",
+    "options_fr": [
+      "les lui",
+      "lui les",
+      "les y",
+      "leur les"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Avec deux pronoms de 3e personne, le COD (le, la, les) précède le COI (lui, leur).",
+    "explanation_en": "With two third-person pronouns, the direct object (le, la, les) comes before the indirect object (lui, leur)."
+  },
+  {
+    "id": "gr-051",
+    "topic": "Pronoms compléments",
+    "level": "B1",
+    "sentence": "Combien de rendez-vous avez-vous cette semaine ? — J’___ ai trois.",
+    "options_fr": [
+      "y",
+      "les",
+      "en",
+      "le"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« En » remplace un nom précédé d’une quantité ; la quantité reste après le verbe.",
+    "explanation_en": "« En » replaces a noun after a quantity; the number stays after the verb."
+  },
+  {
+    "id": "gr-052",
+    "topic": "Pronoms compléments",
+    "level": "B2",
+    "sentence": "Tu peux me prêter ta voiture ? — D’accord, je te ___ prête ce week-end.",
+    "options_fr": [
+      "le",
+      "la",
+      "lui",
+      "en"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "« La » remplace « ta voiture » (COD féminin) et se place après « te ».",
+    "explanation_en": "« La » replaces « ta voiture » (feminine direct object) and comes after « te »."
+  },
+  {
+    "id": "gr-053",
+    "topic": "Pronoms compléments",
+    "level": "B2",
+    "sentence": "Tu m’envoies les photos de la fête ? — Oui, je ___ envoie ce soir.",
+    "options_fr": [
+      "les te",
+      "te leur",
+      "te les",
+      "leur les"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Les pronoms me, te, nous, vous se placent avant le, la, les.",
+    "explanation_en": "The pronouns me, te, nous, vous come before le, la, les."
+  },
+  {
+    "id": "gr-054",
+    "topic": "Pronoms compléments",
+    "level": "B2",
+    "sentence": "Il te reste des tickets de métro ? Donne-___ deux, s’il te plaît.",
+    "options_fr": [
+      "moi-en",
+      "m’en",
+      "en-moi",
+      "me-les"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "À l’impératif affirmatif, « moi » + « en » devient « m’en » (donne-m’en).",
+    "explanation_en": "In the affirmative imperative, « moi » + « en » becomes « m’en » (donne-m’en)."
+  },
+  {
+    "id": "gr-055",
+    "topic": "Pronoms compléments",
+    "level": "B2",
+    "sentence": "Tu penses à ton entretien de demain ? — Oui, j’___ pense sans arrêt.",
+    "options_fr": [
+      "en",
+      "y",
+      "lui",
+      "le"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "« Penser à » + chose se remplace par « y » (pour une personne, on dit « penser à lui/elle »).",
+    "explanation_en": "« Penser à » + thing is replaced by « y » (for a person, say « penser à lui/elle »)."
+  },
+  {
+    "id": "gr-056",
+    "topic": "Gérondif et participe présent",
+    "level": "B1",
+    "sentence": "Je me suis fait mal au dos ___ des cartons.",
+    "options_fr": [
+      "porté",
+      "en portant",
+      "en porter",
+      "à porter"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le gérondif (en + participe présent) indique une action simultanée ou la manière, avec le même sujet.",
+    "explanation_en": "The gerund (en + present participle) shows a simultaneous action or the manner, with the same subject."
+  },
+  {
+    "id": "gr-057",
+    "topic": "Gérondif et participe présent",
+    "level": "B1",
+    "sentence": "Elle écoute la radio ___ le dîner.",
+    "options_fr": [
+      "préparé",
+      "en préparant",
+      "en préparer",
+      "pour préparant"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le gérondif exprime deux actions simultanées faites par le même sujet.",
+    "explanation_en": "The gerund expresses two simultaneous actions by the same subject."
+  },
+  {
+    "id": "gr-058",
+    "topic": "Gérondif et participe présent",
+    "level": "B2",
+    "sentence": "Les candidats ___ le diplôme requis peuvent postuler en ligne.",
+    "options_fr": [
+      "en possédant",
+      "possédants",
+      "possédés",
+      "possédant"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le participe présent, invariable, peut remplacer une relative (« qui possèdent »).",
+    "explanation_en": "The present participle, which never agrees, can replace a relative clause (« qui possèdent »)."
+  },
+  {
+    "id": "gr-059",
+    "topic": "Gérondif et participe présent",
+    "level": "B2",
+    "sentence": "___ trop fatigué, il a préféré rester chez lui.",
+    "options_fr": [
+      "En étant",
+      "Étant",
+      "Été",
+      "Être"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le participe présent en début de phrase peut exprimer la cause (« comme il était »).",
+    "explanation_en": "A present participle at the start of a sentence can express cause (« comme il était »)."
+  },
+  {
+    "id": "gr-060",
+    "topic": "Gérondif et participe présent",
+    "level": "B2",
+    "sentence": "C’est ___ régulièrement qu’on progresse dans une langue.",
+    "options_fr": [
+      "en pratiquant",
+      "pratiquant",
+      "pratiqué",
+      "à pratiquer"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le gérondif peut exprimer le moyen ; « c’est en… que » le met en relief.",
+    "explanation_en": "The gerund can express the means; « c’est en… que » highlights it."
+  },
+  {
+    "id": "gr-061",
+    "topic": "Gérondif et participe présent",
+    "level": "B2",
+    "sentence": "Les enfants, ___ peur de l’orage, se sont réfugiés sous la table.",
+    "options_fr": [
+      "en ayant",
+      "ayant",
+      "ayants",
+      "eu"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le participe présent est invariable et peut exprimer la cause (« comme ils avaient peur »).",
+    "explanation_en": "The present participle is invariable and can express cause (« because they were scared »)."
+  },
+  {
+    "id": "gr-062",
+    "topic": "Gérondif et participe présent",
+    "level": "B1",
+    "sentence": "Nous avons trouvé cet appartement ___ une annonce sur internet.",
+    "options_fr": [
+      "en consultant",
+      "consultant",
+      "consultée",
+      "en consulter"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le gérondif indique comment l’action principale s’est réalisée (le moyen).",
+    "explanation_en": "The gerund shows how the main action was achieved (the means)."
+  },
+  {
+    "id": "gr-063",
+    "topic": "Voix passive",
+    "level": "B1",
+    "sentence": "Le nouveau pont ___ par le maire la semaine dernière.",
+    "options_fr": [
+      "a inauguré",
+      "est inauguré",
+      "a été inauguré",
+      "était inaugurant"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Au passif, on emploie « être » au temps voulu + participe passé ; ici, passé composé : « a été inauguré ».",
+    "explanation_en": "The passive uses « être » in the required tense + past participle; here the passé composé: « a été inauguré »."
+  },
+  {
+    "id": "gr-064",
+    "topic": "Voix passive",
+    "level": "B1",
+    "sentence": "Les déchets ___ tous les mardis matin.",
+    "options_fr": [
+      "sont ramassés",
+      "ont ramassé",
+      "ramassent",
+      "sont ramassé"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Au passif, le participe passé s’accorde avec le sujet (« les déchets » : masculin pluriel).",
+    "explanation_en": "In the passive, the past participle agrees with the subject (« les déchets »: masculine plural)."
+  },
+  {
+    "id": "gr-065",
+    "topic": "Voix passive",
+    "level": "B2",
+    "sentence": "Cette décision ___ prise sans consulter les habitants.",
+    "options_fr": [
+      "a",
+      "a été",
+      "est été",
+      "avait"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le passé composé du passif se forme avec « avoir été » + participe passé.",
+    "explanation_en": "The passive in the passé composé is formed with « avoir été » + past participle."
+  },
+  {
+    "id": "gr-066",
+    "topic": "Voix passive",
+    "level": "B2",
+    "sentence": "Les résultats du concours ___ publiés dès la semaine prochaine.",
+    "options_fr": [
+      "auront",
+      "seront",
+      "sont été",
+      "seraient été"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Au futur, le passif se forme avec « être » au futur + participe passé.",
+    "explanation_en": "In the future, the passive uses « être » in the future + past participle."
+  },
+  {
+    "id": "gr-067",
+    "topic": "Voix passive",
+    "level": "B2",
+    "sentence": "Le village était entouré ___ vignes.",
+    "options_fr": [
+      "par",
+      "de",
+      "à",
+      "avec"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Avec les verbes qui décrivent un état (entourer, couvrir, aimer…), le complément d’agent est souvent introduit par « de ».",
+    "explanation_en": "With verbs describing a state (entourer, couvrir, aimer…), the agent is often introduced by « de »."
+  },
+  {
+    "id": "gr-068",
+    "topic": "Voix passive",
+    "level": "B2",
+    "sentence": "Il faut que le formulaire ___ par les deux parents.",
+    "options_fr": [
+      "soit signé",
+      "est signé",
+      "soit signée",
+      "ait signé"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le passif au subjonctif : « être » au subjonctif + participe passé accordé avec le sujet.",
+    "explanation_en": "The passive in the subjunctive: « être » in the subjunctive + past participle agreeing with the subject."
+  },
+  {
+    "id": "gr-069",
+    "topic": "Voix passive",
+    "level": "B2",
+    "sentence": "Ce gâteau ___ froid, idéalement le lendemain.",
+    "options_fr": [
+      "se mangent",
+      "s’est mangé",
+      "mangé",
+      "se mange"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "La forme pronominale à sens passif (« se mange » = « est mangé ») exprime une habitude ou une règle.",
+    "explanation_en": "The pronominal form with passive meaning (« se mange » = « is eaten ») expresses a habit or a rule."
+  },
+  {
+    "id": "gr-070",
+    "topic": "Connecteurs logiques",
+    "level": "B1",
+    "sentence": "Je n’ai pas pu venir à la réunion ___ j’étais malade.",
+    "options_fr": [
+      "donc",
+      "car",
+      "pourtant",
+      "afin que"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "« Car » introduit une cause, généralement après la proposition principale.",
+    "explanation_en": "« Car » introduces a cause, usually after the main clause."
+  },
+  {
+    "id": "gr-071",
+    "topic": "Connecteurs logiques",
+    "level": "B1",
+    "sentence": "Il a beaucoup neigé cette nuit, ___ les écoles sont fermées.",
+    "options_fr": [
+      "car",
+      "puisque",
+      "donc",
+      "bien que"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« Donc » introduit une conséquence.",
+    "explanation_en": "« Donc » introduces a consequence."
+  },
+  {
+    "id": "gr-072",
+    "topic": "Connecteurs logiques",
+    "level": "B2",
+    "sentence": "Il a révisé pendant des semaines ; ___, il a échoué à l’examen.",
+    "options_fr": [
+      "par conséquent",
+      "c’est pourquoi",
+      "puisque",
+      "pourtant"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "« Pourtant » marque une opposition entre un fait et le résultat attendu.",
+    "explanation_en": "« Pourtant » marks a contrast between a fact and the expected result (and yet)."
+  },
+  {
+    "id": "gr-073",
+    "topic": "Connecteurs logiques",
+    "level": "B2",
+    "sentence": "Mon frère adore la campagne, ___ ma sœur ne jure que par Paris.",
+    "options_fr": [
+      "puisque",
+      "afin que",
+      "alors que",
+      "donc"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« Alors que » + indicatif exprime une opposition entre deux faits.",
+    "explanation_en": "« Alors que » + indicative expresses a contrast between two facts (whereas)."
+  },
+  {
+    "id": "gr-074",
+    "topic": "Connecteurs logiques",
+    "level": "B2",
+    "sentence": "Nous avons isolé la maison ___ réduire notre facture de chauffage.",
+    "options_fr": [
+      "afin que",
+      "de sorte que",
+      "afin de",
+      "pour que"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« Afin de » + infinitif exprime le but quand le sujet est le même ; « afin que » demande une proposition.",
+    "explanation_en": "« Afin de » + infinitive expresses purpose when the subject is the same; « afin que » needs a full clause."
+  },
+  {
+    "id": "gr-075",
+    "topic": "Connecteurs logiques",
+    "level": "B2",
+    "sentence": "Parlez plus fort ___ tout le monde vous entende.",
+    "options_fr": [
+      "de sorte que",
+      "afin de",
+      "puisque",
+      "si bien que"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "« De sorte que » + subjonctif exprime le but ; « si bien que » exprime une conséquence et se construit avec l’indicatif.",
+    "explanation_en": "« De sorte que » + subjunctive expresses purpose; « si bien que » expresses a result and takes the indicative."
+  },
+  {
+    "id": "gr-076",
+    "topic": "Connecteurs logiques",
+    "level": "B1",
+    "sentence": "___ tu es libre demain, viens m’aider à déménager !",
+    "options_fr": [
+      "Car",
+      "Donc",
+      "Puisque",
+      "Pourtant"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« Puisque » introduit une cause connue de l’interlocuteur et peut commencer la phrase, contrairement à « car ».",
+    "explanation_en": "« Puisque » introduces a cause the listener already knows and can start a sentence, unlike « car »."
+  },
+  {
+    "id": "gr-077",
+    "topic": "Connecteurs logiques",
+    "level": "B2",
+    "sentence": "Le loyer est élevé ; l’appartement est, ___, très bien situé.",
+    "options_fr": [
+      "par conséquent",
+      "en revanche",
+      "ainsi",
+      "car"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "« En revanche » introduit un contraste qui compense l’idée précédente.",
+    "explanation_en": "« En revanche » introduces a contrast that balances the previous idea (on the other hand)."
+  },
+  {
+    "id": "gr-078",
+    "topic": "Accord du participe passé",
+    "level": "B1",
+    "sentence": "Les lettres que j’ai ___ sont arrivées hier.",
+    "options_fr": [
+      "envoyé",
+      "envoyés",
+      "envoyées",
+      "envoyer"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Avec « avoir », le participe s’accorde avec le COD placé avant (ici « que » = « les lettres »).",
+    "explanation_en": "With « avoir », the participle agrees with a direct object placed before it (here « que » = « les lettres »)."
+  },
+  {
+    "id": "gr-079",
+    "topic": "Accord du participe passé",
+    "level": "B1",
+    "sentence": "Mes amies sont ___ au marché ce matin.",
+    "options_fr": [
+      "allé",
+      "allés",
+      "allées",
+      "allée"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Avec « être », le participe passé s’accorde avec le sujet (féminin pluriel).",
+    "explanation_en": "With « être », the past participle agrees with the subject (feminine plural)."
+  },
+  {
+    "id": "gr-080",
+    "topic": "Accord du participe passé",
+    "level": "B2",
+    "sentence": "Elle s’est ___ les mains avant de passer à table.",
+    "options_fr": [
+      "lavée",
+      "lavé",
+      "lavées",
+      "laver"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le COD « les mains » est placé après le verbe : pas d’accord, même avec un verbe pronominal.",
+    "explanation_en": "The direct object « les mains » comes after the verb, so there is no agreement, even with a reflexive verb."
+  },
+  {
+    "id": "gr-081",
+    "topic": "Accord du participe passé",
+    "level": "B2",
+    "sentence": "Les deux sœurs se sont ___ pendant des années.",
+    "options_fr": [
+      "téléphonées",
+      "téléphoné",
+      "téléphonés",
+      "téléphoner"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "« Se » est COI (téléphoner à quelqu’un) : le participe ne s’accorde pas.",
+    "explanation_en": "« Se » is an indirect object (téléphoner à quelqu’un), so the participle does not agree."
+  },
+  {
+    "id": "gr-082",
+    "topic": "Accord du participe passé",
+    "level": "B2",
+    "sentence": "Quelle robe as-tu finalement ___ pour le mariage ?",
+    "options_fr": [
+      "choisi",
+      "choisies",
+      "choisis",
+      "choisie"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le COD « quelle robe » est placé avant le verbe : accord au féminin singulier.",
+    "explanation_en": "The direct object « quelle robe » comes before the verb, so the participle agrees (feminine singular)."
+  },
+  {
+    "id": "gr-083",
+    "topic": "Accord du participe passé",
+    "level": "B2",
+    "sentence": "Des fraises ? J’en ai ___ au marché.",
+    "options_fr": [
+      "acheté",
+      "achetées",
+      "achetés",
+      "achetée"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Quand le COD est « en », le participe passé reste en général invariable.",
+    "explanation_en": "When the direct object is « en », the past participle normally stays invariable."
+  },
+  {
+    "id": "gr-084",
+    "topic": "Accord du participe passé",
+    "level": "B1",
+    "sentence": "Ma voisine est ___ en vacances hier matin.",
+    "options_fr": [
+      "parti",
+      "parties",
+      "partie",
+      "partir"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« Partir » se conjugue avec « être » : le participe s’accorde avec le sujet.",
+    "explanation_en": "« Partir » takes « être », so the participle agrees with the subject."
+  },
+  {
+    "id": "gr-085",
+    "topic": "Accord du participe passé",
+    "level": "B2",
+    "sentence": "Les décisions qu’elle a ___ prendre étaient difficiles.",
+    "options_fr": [
+      "dues",
+      "due",
+      "devoir",
+      "dû"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le participe de « devoir » suivi d’un infinitif (même sous-entendu) reste invariable : le COD est celui de l’infinitif.",
+    "explanation_en": "The participle of « devoir » followed by an infinitive stays invariable: the object belongs to the infinitive."
+  },
+  {
+    "id": "gr-086",
+    "topic": "Prépositions et verbes",
+    "level": "B1",
+    "sentence": "Le prix du billet dépend ___ la date du voyage.",
+    "options_fr": [
+      "à",
+      "sur",
+      "de",
+      "en"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "On dit « dépendre de quelque chose ».",
+    "explanation_en": "The verb is « dépendre de » (to depend on)."
+  },
+  {
+    "id": "gr-087",
+    "topic": "Prépositions et verbes",
+    "level": "B1",
+    "sentence": "Mon fils s’intéresse beaucoup ___ l’astronomie.",
+    "options_fr": [
+      "à",
+      "de",
+      "pour",
+      "en"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "On dit « s’intéresser à quelque chose » (et non « pour »).",
+    "explanation_en": "The verb is « s’intéresser à » (not « pour »)."
+  },
+  {
+    "id": "gr-088",
+    "topic": "Prépositions et verbes",
+    "level": "B1",
+    "sentence": "Est-ce que tu te souviens ___ notre premier appartement ?",
+    "options_fr": [
+      "à",
+      "sur",
+      "de",
+      "pour"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "On dit « se souvenir de quelque chose / quelqu’un ».",
+    "explanation_en": "The verb is « se souvenir de » (to remember)."
+  },
+  {
+    "id": "gr-089",
+    "topic": "Prépositions et verbes",
+    "level": "B2",
+    "sentence": "Que penses-tu ___ la nouvelle directrice ?",
+    "options_fr": [
+      "à",
+      "sur",
+      "de",
+      "pour"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« Penser de » sert à demander ou donner une opinion ; « penser à » signifie avoir à l’esprit.",
+    "explanation_en": "« Penser de » is used for opinions; « penser à » means to think about or have in mind."
+  },
+  {
+    "id": "gr-090",
+    "topic": "Prépositions et verbes",
+    "level": "B2",
+    "sentence": "Il a renoncé ___ acheter une maison à cause des taux d’intérêt.",
+    "options_fr": [
+      "de",
+      "à",
+      "pour",
+      "en"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "On dit « renoncer à quelque chose / à faire quelque chose ».",
+    "explanation_en": "The verb is « renoncer à » (to give up)."
+  },
+  {
+    "id": "gr-091",
+    "topic": "Prépositions et verbes",
+    "level": "B2",
+    "sentence": "Après des semaines d’hésitation, elle a fini ___ accepter la mutation.",
+    "options_fr": [
+      "de",
+      "à",
+      "pour",
+      "par"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "« Finir par » + infinitif signifie « en fin de compte » ; « finir de » signifie terminer une action.",
+    "explanation_en": "« Finir par » + infinitive means « to end up doing »; « finir de » means to finish doing something."
+  },
+  {
+    "id": "gr-092",
+    "topic": "Prépositions et verbes",
+    "level": "B1",
+    "sentence": "N’oublie pas ___ prendre ta carte Vitale pour le rendez-vous.",
+    "options_fr": [
+      "à",
+      "pour",
+      "de",
+      "par"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "On dit « oublier de faire quelque chose ».",
+    "explanation_en": "The verb is « oublier de » + infinitive (to forget to)."
+  },
+  {
+    "id": "gr-093",
+    "topic": "Futur antérieur et temps du futur",
+    "level": "B1",
+    "sentence": "Quand tu ___ à Lyon, appelle-moi.",
+    "options_fr": [
+      "arrives",
+      "arriveras",
+      "arriverais",
+      "arrivé"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Après « quand » pour une action future, le français utilise le futur (et non le présent comme en anglais).",
+    "explanation_en": "After « quand » referring to the future, French uses the future tense (not the present, as in English)."
+  },
+  {
+    "id": "gr-094",
+    "topic": "Futur antérieur et temps du futur",
+    "level": "B2",
+    "sentence": "Je te rendrai ton livre dès que je l’___ terminé.",
+    "options_fr": [
+      "ai",
+      "aurais",
+      "avais",
+      "aurai"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le futur antérieur exprime une action future accomplie avant une autre action future.",
+    "explanation_en": "The futur antérieur expresses a future action completed before another future action."
+  },
+  {
+    "id": "gr-095",
+    "topic": "Futur antérieur et temps du futur",
+    "level": "B2",
+    "sentence": "Une fois que vous ___ votre dossier, vous recevrez un accusé de réception.",
+    "options_fr": [
+      "déposiez",
+      "aviez déposé",
+      "auriez déposé",
+      "aurez déposé"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Après « une fois que », « dès que », « quand », on emploie le futur antérieur pour l’action antérieure.",
+    "explanation_en": "After « une fois que », « dès que », « quand », use the futur antérieur for the earlier future action."
+  },
+  {
+    "id": "gr-096",
+    "topic": "Futur antérieur et temps du futur",
+    "level": "B1",
+    "sentence": "L’année prochaine, nous ___ dans une maison avec jardin.",
+    "options_fr": [
+      "vivions",
+      "vivrons",
+      "vivrions",
+      "vivrez"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le futur simple exprime un projet ou une prévision ; terminaison « -ons » pour « nous ».",
+    "explanation_en": "The simple future expresses a plan or prediction; the « nous » ending is « -ons »."
+  },
+  {
+    "id": "gr-097",
+    "topic": "Futur antérieur et temps du futur",
+    "level": "B2",
+    "sentence": "Il n’est pas encore là ; il ___ son train.",
+    "options_fr": [
+      "aura raté",
+      "ratera",
+      "ratait",
+      "rate"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le futur antérieur peut exprimer une supposition sur un fait passé.",
+    "explanation_en": "The futur antérieur can express a guess about a past event (he must have missed)."
+  },
+  {
+    "id": "gr-098",
+    "topic": "Futur antérieur et temps du futur",
+    "level": "B1",
+    "sentence": "Je ___ te voir dès que j’aurai un moment.",
+    "options_fr": [
+      "venais",
+      "viendrais",
+      "viendrai",
+      "vienne"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Une action future dans la principale se met au futur simple, en accord avec « dès que » + futur.",
+    "explanation_en": "A future action in the main clause takes the simple future, matching « dès que » + future."
+  },
+  {
+    "id": "gr-099",
+    "topic": "Futur antérieur et temps du futur",
+    "level": "B2",
+    "sentence": "D’ici la fin de l’année, la mairie ___ les travaux de la place.",
+    "options_fr": [
+      "avait terminé",
+      "a terminé",
+      "aura terminé",
+      "terminait"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "« D’ici + date future » appelle souvent le futur antérieur : l’action sera accomplie avant ce moment.",
+    "explanation_en": "« D’ici + future date » often calls for the futur antérieur: the action will be complete by then."
+  },
+  {
+    "id": "gr-100",
+    "topic": "Futur antérieur et temps du futur",
+    "level": "B1",
+    "sentence": "Nous ___ partir demain de bonne heure.",
+    "options_fr": [
+      "allions",
+      "irons",
+      "sommes allés",
+      "allons"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le futur proche se forme avec « aller » au présent + infinitif.",
+    "explanation_en": "The near future is formed with « aller » in the present + infinitive."
+  }
+]

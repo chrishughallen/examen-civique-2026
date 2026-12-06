@@ -1,0 +1,818 @@
+[
+  {
+    "id": "eo-1-01",
+    "task": 1,
+    "title": "Votre quartier",
+    "questions": [
+      "Où habitez-vous actuellement ?",
+      "Pouvez-vous me décrire votre quartier ?",
+      "Qu’est-ce que vous appréciez le plus dans ce quartier ?",
+      "Y a-t-il des choses qui vous manquent ou que vous aimeriez changer ?",
+      "Quelles relations avez-vous avec vos voisins ?",
+      "Aimeriez-vous vivre encore dans ce quartier dans dix ans ? Pourquoi ?"
+    ],
+    "tips": [
+      "Donnez des détails concrets : commerces, transports, ambiance.",
+      "Utilisez le présent pour décrire et le conditionnel pour exprimer des souhaits.",
+      "Ne répondez jamais seulement par oui ou non : justifiez toujours.",
+      "Si vous n’avez pas compris, demandez poliment à l’examinateur de répéter."
+    ],
+    "model": "J’habite à [votre ville], dans un quartier plutôt calme, à une vingtaine de minutes du centre. C’est un quartier résidentiel, avec surtout des petits immeubles et quelques maisons. Ce que j’apprécie le plus, c’est qu’on peut tout faire à pied : il y a une boulangerie, une pharmacie, un marché le samedi matin et un grand parc où je vais courir le week-end. En plus, l’arrêt de bus se trouve juste en bas de chez moi, ce qui est très pratique pour aller au travail. En revanche, le quartier manque un peu de vie le soir : il n’y a presque pas de cafés ni de restaurants, donc il faut aller en ville pour sortir. Si je pouvais changer quelque chose, j’aimerais qu’on ouvre un petit cinéma. Quant à mes voisins, je les connais assez bien. On se rend service, et l’été, nous organisons même une fête des voisins dans la cour."
+  },
+  {
+    "id": "eo-1-02",
+    "task": 1,
+    "title": "Votre travail",
+    "questions": [
+      "Que faites-vous dans la vie ?",
+      "Depuis combien de temps exercez-vous ce métier ?",
+      "Pouvez-vous décrire une journée de travail typique ?",
+      "Qu’est-ce qui vous plaît dans votre travail, et qu’est-ce qui vous plaît moins ?",
+      "Avez-vous remarqué des différences entre le monde du travail en France et dans votre pays d’origine ?",
+      "Comment imaginez-vous votre carrière dans cinq ans ?"
+    ],
+    "tips": [
+      "Expliquez votre métier simplement, sans trop de vocabulaire technique.",
+      "Utilisez « depuis » + présent pour parler d’une durée qui continue.",
+      "Passé composé pour votre parcours, futur pour vos projets.",
+      "Nuancez : « ce qui me plaît, c’est… », « en revanche… »."
+    ],
+    "model": "Je travaille comme [votre métier] dans une entreprise de [secteur] à [votre ville], et j’occupe ce poste depuis [nombre] ans. Avant, j’avais un emploi similaire en [votre pays d’origine], mais les méthodes de travail étaient assez différentes. En général, ma journée commence vers huit heures et demie. Je lis d’abord mes messages, puis j’ai souvent une réunion avec mon équipe pour faire le point sur les projets en cours. L’après-midi, je travaille plutôt seul sur mes dossiers. Ce qui me plaît le plus, c’est la variété des tâches et l’ambiance avec mes collègues, qui sont très solidaires. En revanche, je trouve que les réunions sont parfois trop longues. Au début, j’ai dû m’habituer à certaines habitudes françaises, comme la pause déjeuner qui dure vraiment une heure ! Aujourd’hui, j’apprécie beaucoup ce moment de convivialité, parce qu’il permet de mieux connaître ses collègues."
+  },
+  {
+    "id": "eo-1-03",
+    "task": 1,
+    "title": "Votre famille",
+    "questions": [
+      "Pouvez-vous me parler un peu de votre famille ?",
+      "Vivez-vous près de vos proches ?",
+      "Que faites-vous ensemble pendant votre temps libre ?",
+      "Y a-t-il des traditions familiales qui comptent pour vous ?",
+      "Comment restez-vous en contact avec les membres de votre famille qui vivent loin ?",
+      "À votre avis, la place de la famille a-t-elle changé depuis la génération de vos parents ?"
+    ],
+    "tips": [
+      "Ne partagez que les informations personnelles que vous souhaitez donner.",
+      "Utilisez l’imparfait pour évoquer vos souvenirs d’enfance.",
+      "Illustrez vos propos par une courte anecdote.",
+      "Employez des pronoms (les, leur, y, en) pour éviter les répétitions."
+    ],
+    "model": "Je suis [marié(e)] et nous avons [nombre] enfants. Mes parents et mon frère, eux, vivent encore en [votre pays d’origine], donc je ne les vois qu’une ou deux fois par an. Pour garder le contact, nous nous appelons en vidéo presque tous les dimanches, et les enfants en profitent pour leur montrer leurs dessins. Ici, en France, nous passons beaucoup de temps ensemble le week-end. Nous aimons nous promener en forêt et, le samedi soir, c’est soirée jeux de société : c’est devenu une vraie tradition ! Quand j’étais petit(e), ma grand-mère préparait un grand repas chaque dimanche et toute la famille se retrouvait chez elle. J’essaie de transmettre cette habitude à mes enfants, même si nous sommes moins nombreux autour de la table. Pour moi, ces moments partagés sont essentiels, surtout quand on vit loin de ses racines."
+  },
+  {
+    "id": "eo-1-04",
+    "task": 1,
+    "title": "Vos loisirs",
+    "questions": [
+      "Qu’est-ce que vous aimez faire pendant votre temps libre ?",
+      "Depuis quand pratiquez-vous cette activité ?",
+      "Préférez-vous les activités en solitaire ou en groupe ?",
+      "Avez-vous découvert de nouveaux loisirs depuis que vous vivez en France ?",
+      "Combien de temps consacrez-vous à vos loisirs chaque semaine ?",
+      "Y a-t-il une activité que vous aimeriez essayer à l’avenir ?"
+    ],
+    "tips": [
+      "Parlez d’une ou deux activités en détail plutôt que d’en citer dix.",
+      "Expliquez pourquoi vous aimez cette activité : ce qu’elle vous apporte.",
+      "Utilisez des expressions de fréquence : « deux fois par semaine », « de temps en temps ».",
+      "Terminez par un projet au futur ou au conditionnel."
+    ],
+    "model": "Pendant mon temps libre, j’aime surtout courir et aller au cinéma. Je cours depuis environ cinq ans, deux ou trois fois par semaine, en général tôt le matin, avant le travail. Ça me permet de me vider la tête et de commencer la journée de bonne humeur. Depuis l’année dernière, je fais partie d’un club de course à pied dans mon quartier. Au début, j’étais un peu timide, mais courir en groupe m’a beaucoup aidé(e) à rencontrer des gens et à pratiquer mon français ! Le cinéma, c’est plutôt une passion que je partage avec mon conjoint. Nous essayons de voir au moins un film par semaine, souvent des films français en version originale. À l’avenir, j’aimerais bien m’inscrire à un atelier de poterie. Une amie en fait et elle m’a montré ses créations : j’ai trouvé ça vraiment apaisant et créatif."
+  },
+  {
+    "id": "eo-1-05",
+    "task": 1,
+    "title": "Vos études et votre formation",
+    "questions": [
+      "Quelles études avez-vous faites ?",
+      "Pourquoi avez-vous choisi cette filière ?",
+      "Quel souvenir gardez-vous de vos années d’études ?",
+      "Vos études vous ont-elles été utiles dans votre vie professionnelle ?",
+      "Suivez-vous actuellement une formation ou des cours ?",
+      "Si vous pouviez reprendre des études aujourd’hui, que choisiriez-vous ?"
+    ],
+    "tips": [
+      "Situez votre parcours dans le temps : « après le bac », « pendant trois ans ».",
+      "Le passé composé raconte les étapes, l’imparfait décrit le contexte.",
+      "Faites le lien entre vos études et votre vie actuelle.",
+      "Utilisez le conditionnel pour la question hypothétique."
+    ],
+    "model": "Après le lycée, j’ai fait des études de [domaine] à l’université de [ville]. J’ai choisi cette filière parce que j’étais passionné(e) par [matière] depuis le collège et que je voulais un métier concret. J’en garde un très bon souvenir : nous étions une petite promotion, les professeurs étaient disponibles et j’ai rencontré des amis que je vois encore aujourd’hui. En revanche, la dernière année a été très exigeante, avec un stage et un mémoire à rendre en même temps. Ces études m’ont beaucoup servi, notamment pour apprendre à organiser mon travail. Depuis que je suis en France, j’ai aussi suivi une formation pour faire reconnaître mon diplôme. Si je pouvais reprendre des études aujourd’hui, je choisirais sans doute quelque chose de très différent, comme l’architecture du paysage, parce que j’adore les jardins et la nature."
+  },
+  {
+    "id": "eo-1-06",
+    "task": 1,
+    "title": "Votre installation en France",
+    "questions": [
+      "Depuis combien de temps vivez-vous en France ?",
+      "Pourquoi êtes-vous venu(e) vous installer ici ?",
+      "Comment se sont passés vos premiers mois ?",
+      "Qu’est-ce qui vous a le plus surpris en arrivant ?",
+      "Qu’est-ce qui vous manque de votre pays d’origine ?",
+      "Aujourd’hui, vous sentez-vous chez vous en France ?"
+    ],
+    "tips": [
+      "Racontez de façon chronologique : d’abord, ensuite, finalement.",
+      "Évoquez des difficultés, mais aussi ce qui vous a aidé.",
+      "Exprimez vos sentiments : « j’ai été surpris(e) que… » + subjonctif.",
+      "Restez positif et personnel, sans entrer dans des débats politiques."
+    ],
+    "model": "Je vis en France depuis [nombre] ans. Je suis venu(e) m’installer ici pour des raisons [professionnelles / familiales], d’abord à [ville], puis à [votre ville]. Les premiers mois n’ont pas été faciles : je parlais encore mal français et les démarches administratives me semblaient interminables. Heureusement, une collègue m’a beaucoup aidé(e) à remplir les formulaires et à comprendre le fonctionnement des services publics. Ce qui m’a le plus surpris(e), c’est l’importance des repas. J’ai été étonné(e) que les gens passent autant de temps à table, même en semaine ! Ce qui me manque de mon pays, c’est surtout ma famille et certains plats que je ne trouve pas ici. Mais aujourd’hui, je me sens vraiment chez moi : j’ai mes habitudes, mes amis, mon boulanger préféré… Et quand je rentre en vacances dans mon pays, j’ai presque hâte de revenir !"
+  },
+  {
+    "id": "eo-1-07",
+    "task": 1,
+    "title": "Votre logement",
+    "questions": [
+      "Dans quel type de logement habitez-vous ?",
+      "Pouvez-vous décrire votre appartement ou votre maison ?",
+      "Quelle est votre pièce préférée et pourquoi ?",
+      "Comment avez-vous trouvé ce logement ?",
+      "Êtes-vous locataire ou propriétaire ? Avez-vous des projets à ce sujet ?",
+      "Selon vous, qu’est-ce qui rend un logement vraiment agréable ?"
+    ],
+    "tips": [
+      "Utilisez le vocabulaire du logement : pièce, étage, lumineux, charges, loyer.",
+      "Localisez avec précision : « au troisième étage », « donne sur la cour ».",
+      "Racontez brièvement la recherche de logement au passé.",
+      "Donnez votre avis personnel sur la dernière question, plus ouverte."
+    ],
+    "model": "J’habite dans un appartement de trois pièces au quatrième étage d’un immeuble ancien, sans ascenseur malheureusement ! Il y a un salon, deux chambres, une petite cuisine et une salle de bains. Ma pièce préférée, c’est le salon, parce qu’il est très lumineux : il a deux grandes fenêtres qui donnent sur un jardin public. Le dimanche matin, j’aime y lire en prenant mon café. Nous avons trouvé cet appartement il y a [nombre] ans, après des mois de recherche. À [votre ville], les logements partent très vite, donc il faut préparer un dossier complet et être réactif. Pour l’instant, nous sommes locataires, mais nous aimerions acheter dans les prochaines années, peut-être une maison avec un petit jardin. Pour moi, un logement agréable doit surtout être lumineux et calme. La taille compte moins que l’ambiance."
+  },
+  {
+    "id": "eo-1-08",
+    "task": 1,
+    "title": "La cuisine et les repas",
+    "questions": [
+      "Aimez-vous cuisiner ?",
+      "Qui prépare les repas chez vous ?",
+      "Quel est votre plat préféré ?",
+      "Avez-vous adopté certaines habitudes alimentaires françaises ?",
+      "Où faites-vous vos courses en général ?",
+      "Pensez-vous que l’on mange mieux aujourd’hui qu’il y a vingt ans ?"
+    ],
+    "tips": [
+      "Décrivez un plat précisément : ingrédients, préparation, occasion.",
+      "Comparez vos habitudes d’avant et d’aujourd’hui (imparfait / présent).",
+      "Utilisez les partitifs correctement : du pain, de la crème, pas de sucre.",
+      "Montrez de l’enthousiasme : la convivialité est un bon sujet."
+    ],
+    "model": "Oui, j’adore cuisiner, surtout le week-end, quand j’ai le temps. En semaine, c’est plutôt mon conjoint qui prépare le dîner, parce qu’il rentre plus tôt que moi. Mon plat préféré, c’est [un plat de votre pays], que ma mère me préparait pour mon anniversaire. Il faut du riz, des légumes et beaucoup d’épices, et ça prend presque trois heures, donc je le réserve aux grandes occasions. Depuis que je vis en France, j’ai adopté plusieurs habitudes. Avant, je mangeais souvent devant un écran, rapidement. Maintenant, je prends le temps de déjeuner à table, et je ne peux plus me passer du fromage après le plat principal ! Pour les courses, je vais au supermarché une fois par semaine, mais j’achète les fruits et les légumes au marché, parce qu’ils sont plus frais et qu’on peut discuter avec les producteurs."
+  },
+  {
+    "id": "eo-1-09",
+    "task": 1,
+    "title": "Vos vacances",
+    "questions": [
+      "Où partez-vous en vacances en général ?",
+      "Préférez-vous la mer, la montagne ou la ville ?",
+      "Racontez-moi vos dernières vacances.",
+      "Avec qui aimez-vous voyager ?",
+      "Comment organisez-vous vos voyages ?",
+      "Quelle région de France aimeriez-vous découvrir, et pourquoi ?"
+    ],
+    "tips": [
+      "Racontez vos dernières vacances au passé composé et à l’imparfait.",
+      "Ajoutez des détails sensoriels : paysages, plats, météo.",
+      "Exprimez des préférences : « je préfère… plutôt que… ».",
+      "Terminez sur un projet ou un rêve de voyage."
+    ],
+    "model": "En général, nous partons deux fois par an : une semaine en hiver et deux ou trois semaines en été. Personnellement, je préfère la montagne à la mer, parce que je n’aime pas trop la chaleur et que j’adore la randonnée. L’été dernier, nous sommes allés dans les Pyrénées avec des amis. Nous avions loué un gîte dans un petit village. Tous les matins, nous partions marcher, et le soir, nous dînions sur la terrasse en regardant le coucher du soleil. Un jour, il y a eu un orage terrible pendant une randonnée et nous avons dû nous abriter dans une cabane de berger : c’est le meilleur souvenir du séjour ! Pour l’organisation, c’est plutôt moi qui m’en occupe : je compare les prix en ligne et je réserve longtemps à l’avance. L’année prochaine, j’aimerais beaucoup découvrir la Bretagne, pour ses côtes sauvages et ses crêpes."
+  },
+  {
+    "id": "eo-1-10",
+    "task": 1,
+    "title": "Vos projets",
+    "questions": [
+      "Quels sont vos projets pour les mois à venir ?",
+      "Avez-vous des projets professionnels ?",
+      "Pourquoi souhaitez-vous obtenir la nationalité française ?",
+      "Comment imaginez-vous votre vie dans dix ans ?",
+      "Y a-t-il un rêve que vous aimeriez réaliser ?",
+      "Qu’est-ce qui pourrait vous empêcher de réaliser ces projets ?"
+    ],
+    "tips": [
+      "Alternez futur proche, futur simple et conditionnel.",
+      "Utilisez « j’ai l’intention de », « je compte », « j’envisage de ».",
+      "Expliquez vos motivations avec « parce que », « afin de », « pour que ».",
+      "Restez sincère et concret, même pour une question personnelle."
+    ],
+    "model": "Dans les mois à venir, mon projet principal, c’est de réussir cet examen et de finaliser ma demande de naturalisation. Je vis en France depuis [nombre] ans, j’y travaille, mes enfants y vont à l’école : je me sens français(e) au quotidien et j’aimerais que ce soit aussi officiel. Sur le plan professionnel, j’envisage de suivre une formation en gestion de projet l’année prochaine, afin d’évoluer vers un poste avec plus de responsabilités. Dans dix ans, je m’imagine toujours à [votre ville], peut-être propriétaire d’une maison avec un jardin. Et puis, j’ai un rêve un peu fou : faire le tour de France à vélo, étape par étape, pour découvrir toutes les régions. Bien sûr, le manque de temps pourrait m’en empêcher, mais je compte commencer par de petites étapes pendant mes vacances."
+  },
+  {
+    "id": "eo-1-11",
+    "task": 1,
+    "title": "Votre engagement associatif",
+    "questions": [
+      "Faites-vous partie d’une association ou d’un club ?",
+      "Comment avez-vous découvert cette association ?",
+      "Quel est votre rôle dans cette association ?",
+      "Qu’est-ce que cet engagement vous apporte ?",
+      "Combien de temps y consacrez-vous ?",
+      "Pensez-vous que le bénévolat est important dans la société ? Pourquoi ?"
+    ],
+    "tips": [
+      "Si vous n’êtes pas bénévole, parlez d’un club, d’une activité collective ou d’un projet.",
+      "Décrivez une action précise que vous avez menée.",
+      "Expliquez ce que vous en retirez : rencontres, compétences, sentiment d’utilité.",
+      "Élargissez à la fin avec une phrase plus générale."
+    ],
+    "model": "Oui, depuis deux ans, je suis bénévole dans une association d’aide aux devoirs dans mon quartier. Je l’ai découverte au forum des associations, en septembre : il y avait un stand, j’ai discuté avec la responsable et je me suis inscrit(e) le jour même. Concrètement, j’aide des collégiens en anglais et en mathématiques, deux fins d’après-midi par semaine. Parfois, j’aide aussi à organiser la fête de fin d’année. Cet engagement m’apporte énormément. D’abord, j’ai le sentiment d’être utile, surtout quand un élève me dit qu’il a eu une bonne note. Ensuite, j’ai rencontré des gens de tous les âges que je n’aurais jamais connus autrement. Et franchement, expliquer des exercices en français m’a obligé(e) à faire beaucoup de progrès ! Je pense que les associations sont indispensables, parce qu’elles créent du lien là où les gens se croisent sans se parler."
+  },
+  {
+    "id": "eo-1-12",
+    "task": 1,
+    "title": "Votre apprentissage du français",
+    "questions": [
+      "Depuis combien de temps apprenez-vous le français ?",
+      "Comment l’avez-vous appris ?",
+      "Qu’est-ce qui est le plus difficile pour vous en français ?",
+      "Dans quelles situations parlez-vous français au quotidien ?",
+      "Que faites-vous pour continuer à progresser ?",
+      "Quel conseil donneriez-vous à quelqu’un qui commence à apprendre le français ?"
+    ],
+    "tips": [
+      "Soyez honnête sur vos difficultés : c’est un sujet naturel pour l’examinateur.",
+      "Donnez des exemples concrets (prononciation, genre des noms, subjonctif…).",
+      "Citez vos méthodes : podcasts, séries, conversations, applications.",
+      "Utilisez l’impératif ou « il faut » pour donner un conseil."
+    ],
+    "model": "J’apprends le français depuis environ [nombre] ans. J’ai commencé par des cours du soir quand je suis arrivé(e), puis j’ai surtout progressé en parlant avec mes collègues et mes voisins. Pour moi, le plus difficile, c’est la compréhension orale, parce que les Français parlent vite et utilisent beaucoup d’expressions familières. Le genre des noms me pose aussi problème : je ne sais jamais si on dit « un » ou « une » pour certains mots ! Aujourd’hui, je parle français presque toute la journée, au travail, chez le médecin, à la réunion de parents d’élèves. Pour continuer à progresser, j’écoute la radio dans la voiture et je regarde des séries françaises avec les sous-titres en français. À quelqu’un qui débute, je conseillerais de ne pas avoir peur de faire des erreurs. Il faut parler dès le premier jour, même mal, parce que c’est comme ça qu’on apprend."
+  },
+  {
+    "id": "eo-2-01",
+    "task": 2,
+    "title": "Inscription à une salle de sport",
+    "situation": "Vous venez d’emménager et vous voulez vous inscrire dans une salle de sport près de chez vous. L’examinateur est le responsable de l’accueil. Posez-lui des questions pour obtenir des informations : horaires, tarifs, types d’abonnement, cours collectifs, conditions de résiliation…",
+    "questionsToAsk": [
+      "Quels sont vos horaires d’ouverture, en semaine et le week-end ?",
+      "Proposez-vous plusieurs formules d’abonnement ?",
+      "Pourriez-vous me dire si les cours collectifs sont compris dans le prix ?",
+      "Est-ce qu’il faut s’engager pour un an minimum ?",
+      "Comment se passe la résiliation si je déménage ?",
+      "Y a-t-il un coach qui peut m’aider à établir un programme ?",
+      "Serait-il possible de faire une séance d’essai gratuite ?",
+      "Je voudrais savoir s’il y a des réductions pour les couples."
+    ],
+    "tips": [
+      "Saluez et présentez votre demande en une phrase.",
+      "Variez les formes de questions : inversion, est-ce que, question indirecte.",
+      "Réagissez aux réponses (« Ah, d’accord », « C’est intéressant ») avant d’enchaîner.",
+      "Résumez ce que vous avez compris et remerciez avant de partir."
+    ],
+    "model": "Candidat : Bonjour monsieur. Je viens d’emménager dans le quartier et je voudrais quelques renseignements sur vos abonnements.\nExaminateur : Bonjour, bien sûr. Nous avons deux formules : sans engagement à 39 euros par mois, ou avec engagement d’un an à 29 euros.\nCandidat : D’accord. Pourriez-vous me dire si les cours collectifs sont compris dans ces tarifs ?\nExaminateur : Oui, tous les cours sont inclus : yoga, pilates, cardio… Il suffit de réserver sur l’application.\nCandidat : Très bien. Et quels sont vos horaires ? Je travaille tard, donc je viendrais plutôt le soir.\nExaminateur : Nous sommes ouverts de 6 heures à 23 heures en semaine, et de 8 heures à 20 heures le week-end.\nCandidat : Parfait. Si je choisis l’engagement d’un an et que je dois déménager, est-ce que je peux résilier ?\nExaminateur : Oui, sur présentation d’un justificatif de domicile, sans frais.\nCandidat : C’est rassurant. Serait-il possible de faire une séance d’essai avant de m’inscrire ?\nExaminateur : Tout à fait, la première séance est gratuite. Vous pouvez venir quand vous voulez.\nCandidat : Alors si j’ai bien compris, c’est 29 euros par mois avec les cours, résiliable en cas de déménagement. Je reviens jeudi soir pour l’essai.\nExaminateur : C’est noté. À jeudi !\nCandidat : Merci beaucoup pour ces informations. Bonne journée !"
+  },
+  {
+    "id": "eo-2-02",
+    "task": 2,
+    "title": "Visite d’un appartement",
+    "situation": "Vous cherchez un appartement à louer et vous avez vu une annonce dans une agence immobilière. L’examinateur est l’agent immobilier. Posez-lui des questions pour en savoir plus : loyer et charges, surface, quartier, transports, documents à fournir, date de disponibilité…",
+    "questionsToAsk": [
+      "Le loyer indiqué comprend-il les charges ?",
+      "Quelle est la surface exacte de l’appartement ?",
+      "Pourriez-vous me dire à quel étage il se trouve et s’il y a un ascenseur ?",
+      "Est-ce que le quartier est bien desservi par les transports en commun ?",
+      "Quels documents dois-je fournir pour constituer mon dossier ?",
+      "À partir de quand l’appartement sera-t-il disponible ?",
+      "Je voudrais savoir si le chauffage est individuel ou collectif.",
+      "Faut-il prévoir des frais d’agence ?"
+    ],
+    "tips": [
+      "Présentez-vous et précisez quelle annonce vous intéresse.",
+      "Posez des questions sur le prix total : loyer, charges, dépôt de garantie, frais.",
+      "Demandez à l’examinateur de répéter un chiffre si nécessaire.",
+      "Concluez en proposant une visite ou une prochaine étape."
+    ],
+    "model": "Candidat : Bonjour madame. Je vous appelle au sujet du deux-pièces de la rue des Lilas que j’ai vu sur votre site.\nExaminateur : Bonjour. Oui, il est toujours disponible. Que souhaitez-vous savoir ?\nCandidat : D’abord, le loyer de 850 euros comprend-il les charges ?\nExaminateur : Non, il faut ajouter 60 euros de charges, qui comprennent l’eau froide et l’entretien de l’immeuble.\nCandidat : D’accord. Et le chauffage, il est individuel ou collectif ?\nExaminateur : Individuel, au gaz. L’appartement a été rénové il y a deux ans, il est bien isolé.\nCandidat : Très bien. Pourriez-vous me dire à quel étage il se trouve ?\nExaminateur : Au troisième, avec ascenseur. Et il y a une station de tramway à cinq minutes à pied.\nCandidat : C’est parfait pour moi. Quels documents faut-il fournir pour le dossier ?\nExaminateur : Une pièce d’identité, vos trois derniers bulletins de salaire et votre dernier avis d’imposition.\nCandidat : Entendu. Et à partir de quand serait-il disponible ?\nExaminateur : Le 1er du mois prochain.\nCandidat : Serait-il possible de le visiter samedi matin ? Je vous remercie, au revoir."
+  },
+  {
+    "id": "eo-2-03",
+    "task": 2,
+    "title": "Inscription à la médiathèque",
+    "situation": "Vous souhaitez vous inscrire à la médiathèque de votre ville. L’examinateur est le bibliothécaire. Posez-lui des questions pour connaître les conditions d’inscription, le nombre de documents empruntables, la durée des prêts, les services proposés (ateliers, ressources en ligne)…",
+    "questionsToAsk": [
+      "Que faut-il apporter pour s’inscrire ?",
+      "L’inscription est-elle gratuite pour les habitants de la ville ?",
+      "Combien de livres peut-on emprunter à la fois ?",
+      "Pourriez-vous m’expliquer combien de temps durent les prêts ?",
+      "Est-ce qu’on peut prolonger un emprunt en ligne ?",
+      "Proposez-vous des activités pour les enfants ?",
+      "Je voudrais savoir si vous avez des ressources numériques, comme des cours de langue.",
+      "Que se passe-t-il si je rends un livre en retard ?"
+    ],
+    "tips": [
+      "Commencez par une formule polie : « Excusez-moi, je voudrais… ».",
+      "Organisez vos questions : conditions, puis prêts, puis services.",
+      "Rebondissez sur les réponses avec « Et pour… ? ».",
+      "Remerciez en résumant l’essentiel."
+    ],
+    "model": "Candidat : Bonjour, excusez-moi. Je voudrais m’inscrire à la médiathèque. Comment est-ce que ça se passe ?\nExaminateur : Bonjour. Il vous faut une pièce d’identité et un justificatif de domicile de moins de trois mois.\nCandidat : D’accord. L’inscription est-elle payante ?\nExaminateur : Elle est gratuite pour les habitants de la ville. Sinon, c’est 20 euros par an.\nCandidat : J’habite ici, donc c’est parfait. Combien de documents peut-on emprunter à la fois ?\nExaminateur : Jusqu’à dix documents : livres, BD, DVD, revues… pour trois semaines.\nCandidat : Et s’il me faut plus de temps, est-ce que je peux prolonger le prêt ?\nExaminateur : Oui, une fois, directement sur notre site, sauf si le document est réservé par quelqu’un d’autre.\nCandidat : Très bien. Pourriez-vous me dire si vous proposez des activités pour les enfants ? Mon fils a six ans.\nExaminateur : Il y a une heure du conte tous les mercredis à 15 heures, et des ateliers jeux le samedi.\nCandidat : Super. Dernière question : avez-vous des ressources en ligne, comme des cours de langue ?\nExaminateur : Oui, avec votre carte, vous avez accès gratuitement à une plateforme d’autoformation.\nCandidat : Merci beaucoup. Je reviens demain avec mes justificatifs. Bonne journée !"
+  },
+  {
+    "id": "eo-2-04",
+    "task": 2,
+    "title": "Place en crèche",
+    "situation": "Vous cherchez un mode de garde pour votre enfant de dix mois. L’examinateur est la directrice d’une crèche de votre quartier. Posez-lui des questions sur les places disponibles, les horaires, les tarifs, les repas, l’adaptation, les démarches…",
+    "questionsToAsk": [
+      "Avez-vous encore des places disponibles pour la rentrée ?",
+      "Quels sont les horaires d’accueil ?",
+      "Comment les tarifs sont-ils calculés ?",
+      "Pourriez-vous m’expliquer comment se passe la période d’adaptation ?",
+      "Est-ce que les repas sont fournis par la crèche ?",
+      "Combien d’enfants y a-t-il par professionnel ?",
+      "Je voudrais savoir quelles démarches je dois faire pour déposer une demande.",
+      "Que se passe-t-il si mon enfant tombe malade ?"
+    ],
+    "tips": [
+      "Expliquez brièvement votre situation (âge de l’enfant, horaires de travail).",
+      "Posez des questions pratiques et des questions sur le bien-être de l’enfant.",
+      "Montrez que vous écoutez : reformulez une information importante.",
+      "Terminez en demandant la prochaine étape."
+    ],
+    "model": "Candidat : Bonjour madame. J’ai une fille de dix mois et je reprends le travail en septembre. Auriez-vous encore des places ?\nExaminateur : Bonjour. Il nous reste quelques places, mais les demandes passent par une commission en mai.\nCandidat : D’accord. Quels sont vos horaires d’accueil ?\nExaminateur : Nous sommes ouverts de 7 h 30 à 18 h 30, du lundi au vendredi.\nCandidat : Ça me conviendrait. Comment les tarifs sont-ils calculés ?\nExaminateur : Ils dépendent des revenus du foyer et du nombre d’enfants. Je peux vous faire une simulation.\nCandidat : Volontiers. Est-ce que les repas sont compris ?\nExaminateur : Oui, ils sont préparés sur place, et les couches sont fournies aussi.\nCandidat : Pourriez-vous m’expliquer comment se passe l’adaptation ? Ma fille n’a jamais été gardée.\nExaminateur : Elle dure environ deux semaines. Au début, vous restez avec elle, puis nous allongeons progressivement le temps d’accueil.\nCandidat : C’est rassurant. Que dois-je faire pour déposer une demande ?\nExaminateur : Remplir le formulaire en ligne sur le site de la mairie avant le 30 avril.\nCandidat : Si j’ai bien compris, je remplis le formulaire avant fin avril et la réponse arrive après la commission de mai. Merci beaucoup !"
+  },
+  {
+    "id": "eo-2-05",
+    "task": 2,
+    "title": "Location d’une voiture",
+    "situation": "Vous voulez louer une voiture pour un week-end à la campagne. L’examinateur est l’employé de l’agence de location. Posez-lui des questions sur les modèles disponibles, le prix, l’assurance, le kilométrage, le carburant, les horaires de retour…",
+    "questionsToAsk": [
+      "Quels véhicules avez-vous de disponible pour ce week-end ?",
+      "Le prix comprend-il l’assurance ?",
+      "Est-ce que le kilométrage est illimité ?",
+      "Pourriez-vous me dire quel est le montant de la caution ?",
+      "Faut-il rendre la voiture avec le plein ?",
+      "Puis-je ajouter un deuxième conducteur ?",
+      "Je voudrais savoir si je peux rendre le véhicule le dimanche soir.",
+      "Que dois-je faire en cas de panne ?"
+    ],
+    "tips": [
+      "Précisez les dates et vos besoins (nombre de passagers, bagages).",
+      "Demandez de clarifier ce qui est inclus ou non dans le prix.",
+      "Utilisez le conditionnel pour rester poli : « Je voudrais », « Serait-il possible ».",
+      "Récapitulez l’offre avant de conclure."
+    ],
+    "model": "Candidat : Bonjour. Je voudrais louer une voiture du vendredi soir au dimanche soir. Qu’avez-vous de disponible ?\nExaminateur : Bonjour. J’ai une citadine à 95 euros ou une familiale à 140 euros pour le week-end.\nCandidat : Nous serons quatre avec des bagages, donc plutôt la familiale. Le prix comprend-il l’assurance ?\nExaminateur : L’assurance de base, oui, mais avec une franchise de 1 000 euros. Vous pouvez la réduire pour 15 euros par jour.\nCandidat : Je vois. Et est-ce que le kilométrage est illimité ?\nExaminateur : Non, il est limité à 600 kilomètres. Au-delà, c’est 25 centimes par kilomètre.\nCandidat : Ça devrait suffire. Faut-il rendre la voiture avec le plein ?\nExaminateur : Oui, sinon nous facturons le carburant manquant, un peu plus cher qu’à la pompe.\nCandidat : D’accord. Pourriez-vous me dire si je peux la rendre dimanche après la fermeture ?\nExaminateur : Oui, il y a une boîte à clés devant l’agence.\nCandidat : Parfait. Et serait-il possible d’ajouter mon conjoint comme deuxième conducteur ?\nExaminateur : Bien sûr, c’est gratuit. Il faudra simplement présenter son permis.\nCandidat : Alors je prends la familiale avec l’assurance complémentaire. Merci pour votre aide !"
+  },
+  {
+    "id": "eo-2-06",
+    "task": 2,
+    "title": "Devenir bénévole",
+    "situation": "Vous aimeriez devenir bénévole dans une association qui distribue des repas aux personnes en difficulté. L’examinateur est le responsable des bénévoles. Posez-lui des questions sur les missions, le temps à consacrer, la formation, l’organisation, les conditions pour participer…",
+    "questionsToAsk": [
+      "En quoi consistent exactement les missions des bénévoles ?",
+      "Combien d’heures par semaine faut-il consacrer à l’association ?",
+      "Est-il nécessaire d’avoir de l’expérience ?",
+      "Pourriez-vous me dire si une formation est prévue ?",
+      "Est-ce que je pourrais venir seulement le week-end ?",
+      "Comment les plannings sont-ils organisés ?",
+      "Je voudrais savoir si je peux venir avec mon fils de seize ans.",
+      "Quelle est la prochaine étape si je souhaite m’engager ?"
+    ],
+    "tips": [
+      "Expliquez votre motivation en une ou deux phrases au début.",
+      "Mentionnez vos disponibilités pour rendre l’échange réaliste.",
+      "Utilisez des questions indirectes : « J’aimerais savoir si… ».",
+      "Concluez en vous engageant sur une date ou une action."
+    ],
+    "model": "Candidat : Bonjour. Je souhaiterais devenir bénévole chez vous. J’ai un peu de temps libre et j’aimerais me rendre utile.\nExaminateur : Bonjour, c’est une excellente nouvelle, nous avons toujours besoin de monde !\nCandidat : En quoi consistent exactement les missions ?\nExaminateur : Il y a la collecte dans les supermarchés, le tri des denrées et la distribution des repas le soir.\nCandidat : Je vois. Est-il nécessaire d’avoir de l’expérience ?\nExaminateur : Pas du tout. Une demi-journée de formation est prévue, notamment sur les règles d’hygiène.\nCandidat : Très bien. Je travaille en semaine : est-ce que je pourrais venir seulement le samedi ?\nExaminateur : Oui, la collecte a justement lieu le samedi. Nous demandons simplement un samedi sur deux.\nCandidat : Ça me convient. Comment les plannings sont-ils organisés ?\nExaminateur : Chaque bénévole s’inscrit sur un tableau en ligne, un mois à l’avance.\nCandidat : Je voudrais aussi savoir si mon fils de seize ans pourrait m’accompagner.\nExaminateur : Oui, à partir de seize ans, c’est possible avec une autorisation parentale.\nCandidat : Parfait. Je m’inscris à la prochaine formation, alors. Merci beaucoup et à bientôt !"
+  },
+  {
+    "id": "eo-2-07",
+    "task": 2,
+    "title": "Séjour en agence de voyages",
+    "situation": "Vous voulez organiser un séjour d’une semaine en famille au bord de la mer. L’examinateur est conseiller dans une agence de voyages. Posez-lui des questions sur les destinations, l’hébergement, les activités, le transport, le prix, les conditions d’annulation…",
+    "questionsToAsk": [
+      "Quelles destinations me conseilleriez-vous pour une famille avec deux jeunes enfants ?",
+      "Le transport est-il compris dans le prix ?",
+      "Pourriez-vous me dire quel type d’hébergement est proposé ?",
+      "Est-ce qu’il y a des activités pour les enfants sur place ?",
+      "La pension complète est-elle possible ?",
+      "Que se passe-t-il si nous devons annuler ?",
+      "Je voudrais savoir s’il y a des réductions pour les enfants.",
+      "Faut-il verser un acompte à la réservation ?"
+    ],
+    "tips": [
+      "Donnez le contexte : dates, nombre de personnes, budget.",
+      "Comparez deux propositions : « Quelle est la différence entre… ? ».",
+      "Demandez des précisions sur les conditions (annulation, acompte).",
+      "Prenez congé en disant ce que vous allez faire (réfléchir, réserver)."
+    ],
+    "model": "Candidat : Bonjour. Nous voudrions partir une semaine en juillet, à la mer, avec nos deux enfants de quatre et sept ans. Que pourriez-vous nous proposer ?\nExaminateur : Bonjour. J’ai un village vacances en Vendée ou une résidence en Corse, plus chère à cause du transport.\nCandidat : Quelle est la différence au niveau de l’hébergement ?\nExaminateur : En Vendée, ce sont des petits bungalows ; en Corse, des appartements avec vue sur la mer.\nCandidat : Et est-ce qu’il y a des activités pour les enfants ?\nExaminateur : Le village vacances a un club enfants gratuit tous les matins, et une piscine.\nCandidat : Ça, c’est intéressant ! Le prix comprend-il la pension complète ?\nExaminateur : Non, c’est la demi-pension : le petit-déjeuner et le dîner. Pour une semaine, ça fait 1 800 euros pour quatre.\nCandidat : Y a-t-il des réductions pour les enfants ?\nExaminateur : Oui, c’est déjà compris : moins 50 % pour les moins de huit ans.\nCandidat : Très bien. Pourriez-vous me dire quelles sont les conditions d’annulation ?\nExaminateur : L’annulation est gratuite jusqu’à 30 jours avant le départ. Il faut verser 30 % d’acompte.\nCandidat : Merci, je vais en parler à mon conjoint et je vous rappelle demain."
+  },
+  {
+    "id": "eo-2-08",
+    "task": 2,
+    "title": "Un déménagement",
+    "situation": "Vous allez déménager dans une autre ville et vous contactez une entreprise de déménagement. L’examinateur est le commercial de l’entreprise. Posez-lui des questions sur les services proposés, le devis, l’emballage, l’assurance, les délais, le stationnement du camion…",
+    "questionsToAsk": [
+      "Quelles formules de déménagement proposez-vous ?",
+      "Comment établissez-vous le devis ?",
+      "Est-ce que vous fournissez les cartons ?",
+      "Pourriez-vous me dire si les meubles sont démontés et remontés ?",
+      "Les objets fragiles sont-ils assurés en cas de casse ?",
+      "Combien de temps à l’avance faut-il réserver ?",
+      "Je voudrais savoir qui s’occupe de l’autorisation de stationnement.",
+      "Le prix change-t-il si le déménagement a lieu en semaine ?"
+    ],
+    "tips": [
+      "Situez votre demande : distance, volume, date.",
+      "Posez des questions de comparaison et de condition (« si… »).",
+      "Faites préciser les responsabilités de chacun.",
+      "Concluez en demandant un devis écrit."
+    ],
+    "model": "Candidat : Bonjour. Je déménage de Lille à Bordeaux fin juin et je voudrais quelques informations sur vos services.\nExaminateur : Bonjour. Nous avons trois formules : économique, standard et confort, selon ce que vous voulez faire vous-même.\nCandidat : Quelle est la différence entre les formules standard et confort ?\nExaminateur : En standard, vous emballez vos affaires. En confort, nous emballons tout, y compris la vaisselle.\nCandidat : D’accord. Pourriez-vous me dire si les meubles sont démontés et remontés ?\nExaminateur : Oui, dans les deux formules.\nCandidat : Et comment établissez-vous le devis ?\nExaminateur : Un conseiller passe chez vous pour estimer le volume. C’est gratuit et sans engagement.\nCandidat : Très bien. Les objets fragiles sont-ils assurés en cas de casse ?\nExaminateur : Oui, s’ils ont été emballés par nos soins. Sinon, l’assurance ne couvre que les dommages visibles sur les cartons.\nCandidat : Je comprends. Et qui demande l’autorisation de stationnement pour le camion ?\nExaminateur : Nous nous en chargeons, c’est compris dans le prix.\nCandidat : Parfait. Pourriez-vous m’envoyer un conseiller la semaine prochaine pour le devis ? Merci beaucoup."
+  },
+  {
+    "id": "eo-2-09",
+    "task": 2,
+    "title": "Forfait téléphone et internet",
+    "situation": "Vous voulez changer d’opérateur pour votre téléphone portable et votre connexion internet. L’examinateur est le vendeur dans une boutique. Posez-lui des questions sur les offres, les prix, la durée d’engagement, l’installation, la conservation de votre numéro…",
+    "questionsToAsk": [
+      "Quelles offres avez-vous qui combinent internet et téléphone portable ?",
+      "Le prix reste-t-il le même après la première année ?",
+      "Y a-t-il une durée d’engagement ?",
+      "Pourriez-vous me dire si je peux garder mon numéro actuel ?",
+      "Est-ce que la fibre est disponible à mon adresse ?",
+      "Combien de temps faut-il attendre pour l’installation ?",
+      "Je voudrais savoir si les appels vers l’étranger sont inclus.",
+      "Qui s’occupe de résilier mon ancien contrat ?"
+    ],
+    "tips": [
+      "Expliquez vos besoins avant de demander les prix.",
+      "Méfiez-vous des promotions : demandez le prix « après la première année ».",
+      "Reformulez les conditions pour vérifier votre compréhension.",
+      "Terminez poliment, sans forcément signer tout de suite."
+    ],
+    "model": "Candidat : Bonjour. Je voudrais changer d’opérateur pour mon portable et internet. Quelles offres avez-vous ?\nExaminateur : Bonjour. Notre offre groupée fibre et mobile est à 35 euros par mois en ce moment.\nCandidat : Ce prix reste-t-il le même après la première année ?\nExaminateur : Non, il passe à 45 euros à partir du treizième mois.\nCandidat : D’accord. Y a-t-il une durée d’engagement ?\nExaminateur : Pour internet, c’est un an. Pour le mobile, il n’y a aucun engagement.\nCandidat : Pourriez-vous me dire si la fibre est disponible à mon adresse ?\nExaminateur : Je vérifie… Oui, votre immeuble est raccordé. L’installation se fait sous dix jours environ.\nCandidat : Très bien. Est-ce que je peux garder mon numéro de portable ?\nExaminateur : Bien sûr. Il suffit de me donner votre code de portabilité, et nous nous occupons de résilier l’ancien contrat.\nCandidat : Parfait. J’appelle souvent ma famille à l’étranger : ces appels sont-ils inclus ?\nExaminateur : Vers l’Europe, oui. Pour les autres pays, il y a une option à 5 euros par mois.\nCandidat : Merci. Je vais réfléchir ce soir et je repasserai demain pour signer."
+  },
+  {
+    "id": "eo-2-10",
+    "task": 2,
+    "title": "Cours de musique au conservatoire",
+    "situation": "Votre fille de neuf ans voudrait apprendre le violon. L’examinateur est la secrétaire du conservatoire municipal. Posez-lui des questions sur les inscriptions, les cours, les horaires, les tarifs, la location d’instruments, les concerts…",
+    "questionsToAsk": [
+      "À partir de quel âge peut-on commencer le violon ?",
+      "Comment se déroulent les inscriptions ?",
+      "Combien d’heures de cours y a-t-il par semaine ?",
+      "Pourriez-vous me dire si le solfège est obligatoire ?",
+      "Est-ce que le conservatoire loue des instruments ?",
+      "Les tarifs dépendent-ils des revenus de la famille ?",
+      "Je voudrais savoir si les élèves participent à des concerts.",
+      "Y a-t-il une liste d’attente ?"
+    ],
+    "tips": [
+      "Commencez par présenter la demande de l’enfant.",
+      "Enchaînez avec des connecteurs : « Et en ce qui concerne… ? ».",
+      "Montrez votre réaction : « Ah, je ne savais pas ! ».",
+      "Résumez les démarches avant de conclure."
+    ],
+    "model": "Candidat : Bonjour madame. Ma fille de neuf ans aimerait apprendre le violon. Comment se passent les inscriptions ?\nExaminateur : Bonjour. Les inscriptions ont lieu en juin, en ligne. Ensuite, il y a un tirage au sort si les demandes sont trop nombreuses.\nCandidat : D’accord. Combien d’heures de cours y a-t-il par semaine ?\nExaminateur : Une demi-heure de violon en cours individuel, plus une heure de formation musicale en groupe.\nCandidat : Pourriez-vous me dire si cette formation musicale est obligatoire ?\nExaminateur : Oui, pendant les premières années, c’est indispensable pour apprendre à lire la musique.\nCandidat : Je comprends. Et en ce qui concerne l’instrument, est-ce que vous en louez ?\nExaminateur : Oui, pour 80 euros par an, la première année seulement.\nCandidat : C’est pratique. Les tarifs des cours dépendent-ils des revenus ?\nExaminateur : Oui, il y a six tranches, de 90 à 450 euros par an pour les habitants de la commune.\nCandidat : Très bien. Et les élèves jouent-ils parfois en public ?\nExaminateur : Il y a une audition en décembre et un grand concert de fin d’année en juin.\nCandidat : Elle va adorer ! Donc je l’inscris en ligne en juin. Merci beaucoup, au revoir."
+  },
+  {
+    "id": "eo-2-11",
+    "task": 2,
+    "title": "Un jardin partagé",
+    "situation": "Vous avez entendu parler d’un jardin partagé dans votre quartier et vous aimeriez y participer. L’examinateur est le président de l’association qui gère le jardin. Posez-lui des questions sur le fonctionnement, les parcelles, la cotisation, les outils, les règles, les événements…",
+    "questionsToAsk": [
+      "Comment fonctionne le jardin partagé ?",
+      "Est-ce que chaque membre a sa propre parcelle ?",
+      "Faut-il payer une cotisation ?",
+      "Pourriez-vous me dire si les outils sont fournis ?",
+      "Y a-t-il des règles particulières à respecter, par exemple pour l’arrosage ?",
+      "Les débutants peuvent-ils être accompagnés ?",
+      "Je voudrais savoir si vous organisez des événements dans l’année.",
+      "Combien de temps faut-il attendre pour obtenir une parcelle ?"
+    ],
+    "tips": [
+      "Montrez votre intérêt et votre niveau (« je suis débutant(e) »).",
+      "Utilisez des questions variées pour éviter la répétition de « est-ce que ».",
+      "Demandez des exemples concrets.",
+      "Terminez en proposant une action : venir visiter, assister à une réunion."
+    ],
+    "model": "Candidat : Bonjour. J’habite à côté et je suis passé(e) devant votre jardin partagé. Comment ça fonctionne ?\nExaminateur : Bonjour ! C’est un terrain prêté par la mairie. Il y a des parcelles individuelles et un espace commun.\nCandidat : Est-ce que chaque membre a sa propre parcelle ?\nExaminateur : Oui, environ dix mètres carrés, mais il y a une liste d’attente de quelques mois.\nCandidat : D’accord. Et faut-il payer une cotisation ?\nExaminateur : 15 euros par an, pour l’eau et l’assurance.\nCandidat : Pourriez-vous me dire si les outils sont fournis ?\nExaminateur : Oui, ils sont rangés dans la cabane. Chacun a un code pour l’ouvrir.\nCandidat : Très bien. Je suis complètement débutant(e). Est-ce que quelqu’un peut m’aider au début ?\nExaminateur : Bien sûr, un samedi par mois, nous faisons un atelier pour les nouveaux.\nCandidat : C’est parfait. Y a-t-il des règles à respecter ?\nExaminateur : Pas de pesticides, et chacun arrose à tour de rôle pendant les vacances.\nCandidat : C’est logique. Je viendrai à l’atelier de samedi, alors. Merci beaucoup !"
+  },
+  {
+    "id": "eo-2-12",
+    "task": 2,
+    "title": "Une formation professionnelle",
+    "situation": "Vous voulez suivre une formation en comptabilité pour évoluer dans votre carrière. L’examinateur est le conseiller d’un organisme de formation. Posez-lui des questions sur le programme, la durée, le rythme, le coût, les financements possibles, le diplôme obtenu…",
+    "questionsToAsk": [
+      "Pourriez-vous me présenter le programme de la formation ?",
+      "Combien de temps dure-t-elle ?",
+      "Est-il possible de la suivre tout en continuant à travailler ?",
+      "Les cours ont-ils lieu en présentiel ou à distance ?",
+      "Quel est le coût total de la formation ?",
+      "Je voudrais savoir si je peux utiliser mon compte personnel de formation.",
+      "Le diplôme est-il reconnu par l’État ?",
+      "Y a-t-il des conditions d’accès, comme un test d’entrée ?"
+    ],
+    "tips": [
+      "Présentez votre projet professionnel en une phrase.",
+      "Posez des questions précises sur l’organisation et le financement.",
+      "Vérifiez les informations importantes : « Vous voulez dire que… ? ».",
+      "Concluez en demandant une documentation ou un rendez-vous."
+    ],
+    "model": "Candidat : Bonjour monsieur. Je travaille dans l’administration d’une PME et j’aimerais me former en comptabilité. Pourriez-vous me présenter votre formation ?\nExaminateur : Bonjour. Il s’agit d’un titre professionnel de gestionnaire comptable, sur neuf mois.\nCandidat : Est-il possible de la suivre tout en continuant à travailler ?\nExaminateur : Oui, nous avons une version en soirée, deux soirs par semaine, plus un samedi par mois.\nCandidat : Les cours ont-ils lieu en présentiel ou à distance ?\nExaminateur : Les deux. Les cours du soir sont en visioconférence, et les samedis se passent dans nos locaux.\nCandidat : D’accord. Et quel est le coût total ?\nExaminateur : 3 200 euros, mais elle est éligible au compte personnel de formation.\nCandidat : Vous voulez dire que je pourrais la financer entièrement avec mon CPF ?\nExaminateur : En partie, selon vos droits. Le reste peut être pris en charge par votre employeur.\nCandidat : Je vois. Le diplôme est-il reconnu par l’État ?\nExaminateur : Oui, il est inscrit au répertoire national des certifications professionnelles.\nCandidat : Très bien. Pourriez-vous m’envoyer la brochure par e-mail ? Merci pour votre temps."
+  },
+  {
+    "id": "eo-3-01",
+    "task": 3,
+    "title": "Les voitures en centre-ville",
+    "question": "Faut-il interdire les voitures dans le centre des villes ?",
+    "ideas": {
+      "pour": [
+        "Moins de pollution de l’air et de bruit, donc une meilleure santé pour les habitants.",
+        "Plus d’espace pour les piétons, les vélos, les terrasses et les espaces verts.",
+        "Des rues plus sûres, notamment pour les enfants et les personnes âgées."
+      ],
+      "contre": [
+        "Les personnes âgées ou handicapées ont parfois besoin de leur voiture.",
+        "Les commerçants craignent de perdre des clients venant de la périphérie.",
+        "Les transports en commun ne sont pas toujours suffisants, surtout le soir ou en zone rurale."
+      ]
+    },
+    "tips": [
+      "Annoncez votre position et votre plan dès la première phrase.",
+      "Utilisez des connecteurs pour structurer : d’abord, de plus, en revanche.",
+      "Appuyez-vous sur un exemple d’une ville que vous connaissez.",
+      "Proposez une conclusion nuancée, avec des conditions ou des exceptions."
+    ],
+    "model": "C’est une question qui concerne directement la qualité de vie en ville. Personnellement, je suis plutôt favorable à cette idée, mais à certaines conditions. D’abord, il est évident que les voitures polluent et font beaucoup de bruit. Dans les grandes villes, la pollution de l’air provoque des maladies respiratoires, en particulier chez les enfants. Si l’on supprime la circulation dans le centre, l’air devient plus respirable et les rues plus calmes. De plus, cela libère de l’espace. Les places de stationnement peuvent être transformées en pistes cyclables, en terrasses ou en jardins. Par exemple, à [une ville que vous connaissez], la rue principale est devenue piétonne il y a quelques années. Au début, les commerçants étaient inquiets, mais aujourd’hui, le quartier est plus animé que jamais et les gens s’y promènent avec plaisir. En revanche, on ne peut pas interdire les voitures du jour au lendemain. Certaines personnes en ont vraiment besoin : les personnes âgées, les personnes handicapées, les artisans qui transportent du matériel. Il faut aussi que les transports en commun soient fiables et fréquents, sinon les habitants de la périphérie seront pénalisés. C’est pourquoi je pense qu’il faudrait procéder progressivement : développer d’abord les bus, les tramways et les parkings relais, puis fermer le centre aux voitures en prévoyant des exceptions. En conclusion, interdire les voitures peut être une très bonne mesure, à condition de proposer de vraies alternatives à tout le monde."
+  },
+  {
+    "id": "eo-3-02",
+    "task": 3,
+    "title": "Le télétravail",
+    "question": "Le télétravail est-il une bonne chose pour les salariés ?",
+    "ideas": {
+      "pour": [
+        "On gagne du temps et de l’argent en évitant les trajets.",
+        "On peut mieux concilier vie professionnelle et vie familiale.",
+        "Beaucoup de salariés se concentrent mieux chez eux, au calme."
+      ],
+      "contre": [
+        "Le risque d’isolement et de perte de lien avec les collègues.",
+        "La frontière entre travail et vie privée devient floue.",
+        "Tous les métiers et tous les logements ne s’y prêtent pas."
+      ]
+    },
+    "tips": [
+      "Commencez par définir rapidement le sujet.",
+      "Présentez les avantages puis les limites, ou l’inverse.",
+      "Citez votre propre expérience ou celle d’un proche.",
+      "Concluez sur une solution intermédiaire (télétravail partiel)."
+    ],
+    "model": "Depuis quelques années, le télétravail s’est beaucoup développé en France. À mon avis, c’est globalement une bonne chose, mais il ne faut pas en abuser. D’abord, le premier avantage, c’est le temps gagné. Dans les grandes villes, beaucoup de salariés passent plus d’une heure par jour dans les transports. En travaillant chez eux, ils sont moins fatigués et moins stressés. De plus, le télétravail permet de mieux organiser sa vie familiale : on peut accompagner ses enfants à l’école ou être là quand ils rentrent. Par exemple, dans mon entreprise, je télétravaille deux jours par semaine. Ces jours-là, je commence plus tôt, je suis plus concentré(e) parce que personne ne me dérange, et je termine à temps pour aller chercher mes enfants. Cependant, le télétravail a aussi des inconvénients. Le principal, c’est l’isolement. Quand on ne voit jamais ses collègues, on perd l’esprit d’équipe et les échanges informels, qui sont pourtant très utiles. Par ailleurs, il est parfois difficile de s’arrêter de travailler le soir, puisque l’ordinateur est toujours là. Enfin, tout le monde n’a pas un logement adapté avec un bureau au calme. C’est pourquoi je pense que la meilleure solution est un équilibre : deux ou trois jours à la maison, et le reste au bureau. En conclusion, le télétravail est un vrai progrès, à condition qu’il reste un choix et qu’on garde des moments en équipe."
+  },
+  {
+    "id": "eo-3-03",
+    "task": 3,
+    "title": "Le smartphone chez les enfants",
+    "question": "Faut-il attendre l’âge de quinze ans pour donner un smartphone à un enfant ?",
+    "ideas": {
+      "pour": [
+        "Les écrans peuvent nuire au sommeil, à la concentration et aux résultats scolaires.",
+        "Les jeunes enfants sont exposés à des contenus inadaptés et au harcèlement en ligne.",
+        "Sans smartphone, les enfants jouent davantage dehors et voient leurs amis en vrai."
+      ],
+      "contre": [
+        "Le téléphone rassure les parents quand l’enfant se déplace seul.",
+        "L’enfant risque d’être exclu si tous ses camarades en ont un.",
+        "Il vaut mieux apprendre progressivement à bien l’utiliser, avec l’aide des parents."
+      ]
+    },
+    "tips": [
+      "Reformulez la question pour montrer que vous l’avez comprise.",
+      "Distinguez « téléphone simple » et « smartphone » pour nuancer.",
+      "Utilisez un exemple familial ou observé autour de vous.",
+      "Terminez par une proposition concrète."
+    ],
+    "model": "C’est un débat que beaucoup de parents connaissent bien. Selon moi, il est préférable d’attendre le plus longtemps possible, mais fixer un âge précis pour tout le monde me semble difficile. D’abord, de nombreuses études montrent que l’usage excessif des écrans a des effets négatifs sur les enfants : ils dorment moins bien, se concentrent moins en classe et bougent moins. De plus, un smartphone donne accès à internet et aux réseaux sociaux, où l’on peut voir des contenus choquants ou être victime de harcèlement. À dix ou onze ans, un enfant n’est pas toujours capable de se protéger. En revanche, je comprends les parents qui veulent pouvoir joindre leur enfant, par exemple quand il commence à prendre le bus seul pour aller au collège. C’est rassurant pour tout le monde. Il y a aussi la pression sociale : un enfant qui est le seul de sa classe à ne pas avoir de téléphone peut se sentir exclu. Par exemple, mon neveu a eu un téléphone simple à onze ans, qui permettait seulement d’appeler et d’envoyer des messages. Il a eu son premier smartphone à quatorze ans, avec des règles claires : pas de téléphone à table ni dans la chambre la nuit. Cela a très bien fonctionné. C’est pourquoi je pense qu’il faut avancer par étapes. En conclusion, plutôt qu’une interdiction stricte, je défends un accompagnement progressif, adapté à la maturité de chaque enfant."
+  },
+  {
+    "id": "eo-3-04",
+    "task": 3,
+    "title": "Les réseaux sociaux",
+    "question": "Les réseaux sociaux rapprochent-ils les gens ou les isolent-ils ?",
+    "ideas": {
+      "pour": [
+        "Ils permettent de garder le contact avec la famille et les amis éloignés.",
+        "Ils facilitent la rencontre de personnes qui partagent les mêmes passions.",
+        "Ils aident à organiser des événements ou des actions solidaires."
+      ],
+      "contre": [
+        "Les échanges virtuels remplacent parfois les vraies rencontres.",
+        "La comparaison permanente peut faire baisser l’estime de soi.",
+        "Les algorithmes enferment chacun dans ses propres opinions."
+      ]
+    },
+    "tips": [
+      "Annoncez que vous allez examiner les deux aspects de la question.",
+      "Variez les connecteurs d’opposition : pourtant, néanmoins, en revanche.",
+      "Donnez un exemple personnel positif ou négatif.",
+      "Concluez en disant que tout dépend de l’usage."
+    ],
+    "model": "Les réseaux sociaux font partie de notre vie quotidienne, et je pense qu’ils peuvent à la fois rapprocher et isoler. Tout dépend de la manière dont on les utilise. D’abord, il faut reconnaître qu’ils ont un grand avantage : ils permettent de rester en contact avec des gens qui vivent loin. Par exemple, quand je suis arrivé(e) en France, c’est grâce à un groupe sur un réseau social que j’ai pu partager ma vie avec ma famille et suivre la croissance de mes neveux. De plus, ils aident à rencontrer des personnes qui ont les mêmes passions. Dans mon quartier, un groupe en ligne permet aux voisins de s’entraider, d’échanger des objets ou de trouver un baby-sitter. Pourtant, les réseaux sociaux peuvent aussi isoler. Certaines personnes passent des heures à faire défiler des photos au lieu de voir leurs amis en vrai. Il suffit de regarder un groupe d’adolescents au café : souvent, chacun regarde son téléphone. Par ailleurs, on compare sans cesse sa vie à celle des autres, qui semble toujours parfaite, ce qui peut rendre malheureux. Enfin, les algorithmes nous montrent surtout des opinions proches des nôtres, ce qui ne favorise pas le dialogue. C’est pourquoi je pense qu’il faut apprendre à les utiliser avec modération, par exemple en limitant son temps d’écran. En conclusion, les réseaux sociaux sont un outil : ils rapprochent quand ils servent à préparer de vraies rencontres, mais ils isolent quand ils les remplacent."
+  },
+  {
+    "id": "eo-3-05",
+    "task": 3,
+    "title": "Vivre en ville ou à la campagne",
+    "question": "Vaut-il mieux vivre en ville ou à la campagne ?",
+    "ideas": {
+      "pour": [
+        "En ville : les emplois, les services et l’offre culturelle sont plus nombreux.",
+        "En ville : les transports en commun évitent d’avoir besoin d’une voiture.",
+        "En ville : il est plus facile de rencontrer du monde et de sortir."
+      ],
+      "contre": [
+        "À la campagne : le calme, la nature et un air plus pur.",
+        "À la campagne : des logements plus grands et moins chers.",
+        "À la campagne : une vie de village plus solidaire, où l’on connaît ses voisins."
+      ]
+    },
+    "tips": [
+      "Dans ce type de question, « pour » = la ville, « contre » = la campagne : comparez.",
+      "Utilisez les comparatifs : plus… que, moins… que, aussi… que.",
+      "Parlez de votre situation actuelle et de vos préférences.",
+      "Concluez en montrant que la réponse dépend de l’âge et des besoins."
+    ],
+    "model": "C’est une question que beaucoup de Français se posent, surtout depuis quelques années. Pour ma part, je pense qu’il n’y a pas de bonne réponse pour tout le monde : cela dépend du moment de la vie. D’abord, la ville offre des avantages évidents. On y trouve plus facilement du travail, les écoles, les hôpitaux et les commerces sont proches, et on peut se déplacer sans voiture. De plus, la vie culturelle y est beaucoup plus riche : cinémas, théâtres, musées, concerts… Quand on est jeune et qu’on veut faire des rencontres, c’est idéal. En revanche, la vie en ville est souvent stressante. Les logements sont petits et chers, il y a du bruit, de la pollution, et on passe beaucoup de temps dans les transports. La campagne, au contraire, offre le calme, la nature et des maisons plus grandes pour le même prix. Les gens s’y connaissent davantage et l’entraide est plus naturelle. Par exemple, des amis à moi ont quitté [votre ville] pour un village à quarante kilomètres. Ils ont maintenant un jardin et leurs enfants jouent dehors. Cependant, ils reconnaissent que la voiture est indispensable et que les services publics sont parfois loin. C’est pourquoi je pense que la solution idéale, pour beaucoup, serait une petite ville bien reliée à une grande. En conclusion, je préfère aujourd’hui la ville pour son dynamisme, mais je m’imagine bien vivre à la campagne plus tard."
+  },
+  {
+    "id": "eo-3-06",
+    "task": 3,
+    "title": "Achats en ligne et commerces de proximité",
+    "question": "Le commerce en ligne menace-t-il les petits commerces de quartier ?",
+    "ideas": {
+      "pour": [
+        "Les prix en ligne sont souvent plus bas et les petits commerces ne peuvent pas suivre.",
+        "La livraison à domicile est très pratique, ce qui réduit la fréquentation des magasins.",
+        "Dans certaines villes, de nombreuses boutiques ont déjà fermé."
+      ],
+      "contre": [
+        "Les commerces de proximité offrent des conseils et un contact humain.",
+        "Beaucoup de petits commerçants vendent aussi en ligne aujourd’hui.",
+        "De plus en plus de consommateurs veulent acheter local et responsable."
+      ]
+    },
+    "tips": [
+      "Donnez une position claire dès l’introduction.",
+      "Utilisez des exemples de produits concrets (livres, vêtements, alimentation).",
+      "Pensez aux conséquences : emploi, vie de quartier, environnement.",
+      "Proposez une conclusion ouverte sur l’avenir."
+    ],
+    "model": "Le commerce en ligne a beaucoup progressé ces dernières années, et je pense qu’il représente effectivement une menace pour les petits commerces, mais pas forcément une condamnation. D’abord, il faut reconnaître que les achats sur internet sont très pratiques. On peut commander à toute heure, comparer les prix en quelques secondes et se faire livrer chez soi. Pour un petit commerçant, il est difficile de rivaliser avec ces prix et ce choix immense. De plus, dans beaucoup de villes moyennes, on voit des vitrines vides dans le centre, ce qui rend les rues moins vivantes. Cependant, les commerces de quartier ont des atouts que le commerce en ligne ne peut pas remplacer. Le premier, c’est le contact humain. Par exemple, dans ma rue, il y a une petite librairie. Le libraire connaît mes goûts, il me conseille des romans que je n’aurais jamais trouvés seul(e), et on discute toujours quelques minutes. Ce lien crée une vraie vie de quartier. Par ailleurs, de plus en plus de consommateurs veulent acheter local, pour soutenir l’économie de leur ville et limiter les livraisons, qui polluent. Enfin, beaucoup de commerçants ont compris qu’ils pouvaient eux aussi vendre en ligne, avec un retrait en boutique. C’est pourquoi je pense que les commerces qui sauront s’adapter et miser sur le conseil survivront. En conclusion, le commerce en ligne est un défi, mais c’est aussi à nous, consommateurs, de faire des choix pour garder des quartiers vivants."
+  },
+  {
+    "id": "eo-3-07",
+    "task": 3,
+    "title": "Les devoirs à la maison",
+    "question": "Faut-il supprimer les devoirs à la maison pour les élèves de l’école primaire ?",
+    "ideas": {
+      "pour": [
+        "Les journées d’école sont déjà longues et les enfants ont besoin de repos.",
+        "Les devoirs créent des inégalités : tous les parents ne peuvent pas aider.",
+        "Ils sont souvent source de conflits et de stress en famille."
+      ],
+      "contre": [
+        "Les devoirs permettent de revoir et de mémoriser les leçons.",
+        "Ils apprennent l’autonomie et l’organisation.",
+        "Ils permettent aux parents de suivre ce que fait leur enfant à l’école."
+      ]
+    },
+    "tips": [
+      "Précisez de quel niveau scolaire vous parlez.",
+      "Utilisez « il est nécessaire que » ou « il faut que » + subjonctif.",
+      "Racontez une situation vécue avec un enfant de votre entourage.",
+      "Concluez par un compromis réaliste."
+    ],
+    "model": "C’est un sujet qui fait souvent débat entre parents et enseignants. À mon avis, il ne faut pas supprimer complètement les devoirs, mais il est nécessaire de les limiter et de les repenser. D’abord, je comprends les arguments de ceux qui veulent les supprimer. Les enfants de primaire passent déjà six heures par jour à l’école. Le soir, ils ont besoin de jouer, de se détendre et de dormir. De plus, les devoirs renforcent les inégalités : certains enfants sont aidés par leurs parents, d’autres non, parce que leurs parents travaillent tard ou ne maîtrisent pas bien la langue. En revanche, un peu de travail à la maison peut être utile. Relire une leçon ou apprendre une poésie aide à mémoriser, et cela habitue l’enfant à s’organiser seul. Les devoirs permettent aussi aux parents de savoir ce que leur enfant apprend en classe. Par exemple, ma fille est en CE2. Chaque soir, elle a dix minutes de lecture et parfois quelques mots à apprendre. C’est court, elle le fait seule, et ce moment me permet de discuter avec elle de sa journée. En revanche, l’année dernière, elle avait des exercices longs et difficiles, et cela finissait souvent en disputes. C’est pourquoi je pense que la bonne solution, ce sont des devoirs courts, de révision uniquement, ou bien des études surveillées à l’école. En conclusion, les devoirs ne sont pas mauvais en soi, mais ils doivent rester légers et accessibles à tous les enfants."
+  },
+  {
+    "id": "eo-3-08",
+    "task": 3,
+    "title": "La semaine de quatre jours",
+    "question": "La semaine de travail de quatre jours est-elle une bonne idée ?",
+    "ideas": {
+      "pour": [
+        "Un jour libre de plus améliore l’équilibre entre vie professionnelle et personnelle.",
+        "Des salariés plus reposés sont souvent plus motivés et plus efficaces.",
+        "Moins de trajets, donc moins de fatigue et de pollution."
+      ],
+      "contre": [
+        "Si les heures sont concentrées sur quatre jours, les journées deviennent épuisantes.",
+        "Ce n’est pas adapté à tous les secteurs (commerce, santé, services publics).",
+        "L’organisation peut être compliquée pour les équipes et les clients."
+      ]
+    },
+    "tips": [
+      "Distinguez deux modèles : mêmes heures en quatre jours, ou moins d’heures.",
+      "Pensez aux différents points de vue : salarié, employeur, client.",
+      "Appuyez-vous sur un exemple d’entreprise que vous connaissez.",
+      "Concluez en disant à quelles conditions vous y êtes favorable."
+    ],
+    "model": "On parle de plus en plus de la semaine de quatre jours, et certaines entreprises l’ont déjà adoptée. Personnellement, je trouve l’idée séduisante, mais elle ne peut pas s’appliquer partout de la même manière. D’abord, l’avantage principal, c’est d’avoir un jour libre supplémentaire. Ce jour permet de se reposer, de s’occuper de sa famille, de faire du sport ou ses démarches administratives sans stress. De plus, des salariés reposés sont généralement plus motivés et commettent moins d’erreurs. Il y a aussi un intérêt écologique : un jour de trajet en moins, c’est moins de voitures sur les routes. Par exemple, une amie travaille dans une agence de communication qui est passée à la semaine de quatre jours l’année dernière. Elle m’a dit que les réunions étaient devenues plus courtes et mieux préparées, et que l’ambiance s’était améliorée. Cependant, il faut faire attention. Si l’on garde le même nombre d’heures, les journées deviennent très longues, ce qui est fatigant, surtout pour les parents qui doivent récupérer leurs enfants. Par ailleurs, ce modèle est difficile à mettre en place dans certains métiers : un hôpital ou un supermarché doit rester ouvert, et il faut alors beaucoup plus de personnel. C’est pourquoi je pense qu’il faudrait laisser chaque entreprise tester cette organisation, en concertation avec les salariés. En conclusion, la semaine de quatre jours est une piste intéressante pour mieux vivre son travail, à condition de ne pas la transformer en quatre journées épuisantes."
+  },
+  {
+    "id": "eo-3-09",
+    "task": 3,
+    "title": "Le bénévolat obligatoire pour les lycéens",
+    "question": "Faudrait-il que chaque lycéen consacre quelques heures par an à une association ?",
+    "ideas": {
+      "pour": [
+        "Cela développe la solidarité et le sens des responsabilités.",
+        "Les jeunes découvrent des milieux et des personnes différents.",
+        "C’est une expérience utile à mentionner dans un CV."
+      ],
+      "contre": [
+        "Le bénévolat perd son sens s’il devient obligatoire.",
+        "Les lycéens ont déjà un emploi du temps très chargé.",
+        "Les associations n’ont pas toujours les moyens d’encadrer beaucoup de jeunes."
+      ]
+    },
+    "tips": [
+      "Rappelez la définition du bénévolat : un engagement libre.",
+      "Exprimez votre opinion avec « je suis convaincu(e) que », « il me semble que ».",
+      "Évoquez une expérience associative, la vôtre ou celle d’un proche.",
+      "Proposez une alternative dans la conclusion."
+    ],
+    "model": "Cette question est intéressante, car le bénévolat repose normalement sur un engagement libre. Pourtant, je suis plutôt favorable à cette idée, à condition qu’elle soit bien organisée. D’abord, consacrer quelques heures à une association permet aux jeunes de découvrir la solidarité de manière concrète. Aider à distribuer des repas, accompagner des personnes âgées ou nettoyer une plage, cela fait prendre conscience de réalités qu’on ne voit pas toujours. De plus, c’est l’occasion de rencontrer des gens d’autres générations et d’autres milieux, ce qui est très enrichissant. Enfin, ces expériences apportent des compétences utiles : le travail en équipe, la communication, l’autonomie. Par exemple, mon neveu a participé à un projet avec une association de protection de la nature pendant son année de seconde. Au départ, il n’était pas motivé du tout. Finalement, il a tellement aimé qu’il continue à y aller le samedi, deux ans plus tard. Cependant, il y a aussi des risques. Si l’engagement est imposé, certains élèves le feront à contrecœur, et cela n’aura pas beaucoup de sens. De plus, les lycéens ont déjà beaucoup de cours et de devoirs, et les associations ne peuvent pas forcément accueillir tous ces jeunes. C’est pourquoi il me semble préférable de proposer un choix large de missions et de l’intégrer au temps scolaire. En conclusion, rendre ces heures obligatoires peut être une bonne porte d’entrée vers l’engagement, à condition de laisser à chaque jeune la liberté de choisir sa mission."
+  },
+  {
+    "id": "eo-3-10",
+    "task": 3,
+    "title": "Les langues étrangères à l’école",
+    "question": "Faut-il apprendre une langue étrangère dès l’école maternelle ?",
+    "ideas": {
+      "pour": [
+        "Les jeunes enfants imitent facilement les sons et la prononciation.",
+        "Cela ouvre l’esprit à d’autres cultures très tôt.",
+        "Plus on commence tôt, plus on a de temps pour progresser."
+      ],
+      "contre": [
+        "Les enfants doivent d’abord bien maîtriser leur langue maternelle.",
+        "Les enseignants ne sont pas toujours formés pour enseigner une langue.",
+        "Quelques minutes par semaine ne suffisent pas à apprendre réellement."
+      ]
+    },
+    "tips": [
+      "Introduisez le sujet en le reliant à votre propre expérience des langues.",
+      "Utilisez des tournures de concession : « même si », « bien que » + subjonctif.",
+      "Donnez un exemple concret d’enfant bilingue ou d’apprentissage précoce.",
+      "Concluez en précisant comment cet apprentissage devrait se faire."
+    ],
+    "model": "En tant que personne qui a appris le français à l’âge adulte, ce sujet me touche particulièrement. Je pense qu’il est très positif de découvrir une langue étrangère dès la maternelle, même si cela doit se faire de manière adaptée. D’abord, les jeunes enfants ont une grande capacité à imiter les sons. Ils reproduisent facilement une prononciation que les adultes ont beaucoup de mal à acquérir. Je le sais bien : malgré mes efforts, j’ai encore un accent, alors que les enfants de mes amis bilingues passent d’une langue à l’autre sans difficulté. De plus, apprendre une langue tôt ouvre l’esprit. À travers des chansons, des comptines ou des fêtes traditionnelles, l’enfant comprend qu’il existe d’autres façons de parler et de vivre. Enfin, plus on commence tôt, plus on a d’années pour progresser. Cependant, il y a des limites. Certains spécialistes rappellent que l’enfant doit d’abord bien maîtriser sa langue maternelle, surtout s’il en parle déjà une autre à la maison. Par ailleurs, bien que l’idée soit bonne, les moyens ne suivent pas toujours : les enseignants de maternelle ne sont pas tous formés, et vingt minutes par semaine ne permettent pas de vraiment apprendre. C’est pourquoi je pense que cet apprentissage doit rester un jeu, avec des intervenants formés et une exposition régulière, plutôt que des cours de grammaire. En conclusion, commencer tôt est une chance, mais seulement si l’on se donne les moyens de le faire sérieusement et dans le plaisir."
+  },
+  {
+    "id": "eo-3-11",
+    "task": 3,
+    "title": "La mode et les vêtements d’occasion",
+    "question": "Devrait-on acheter moins de vêtements neufs et privilégier l’occasion ?",
+    "ideas": {
+      "pour": [
+        "L’industrie textile pollue beaucoup et consomme énormément d’eau.",
+        "Les vêtements d’occasion coûtent moins cher.",
+        "On trouve des pièces originales et de meilleure qualité qu’en fast fashion."
+      ],
+      "contre": [
+        "Il n’est pas toujours facile de trouver la bonne taille ou ce qu’on cherche.",
+        "Certaines personnes ont des réticences à porter des vêtements déjà portés.",
+        "Les sites de revente peuvent encourager à acheter encore plus."
+      ]
+    },
+    "tips": [
+      "Commencez par un constat sur la consommation actuelle.",
+      "Utilisez le vocabulaire de l’environnement et de la consommation.",
+      "Parlez de vos propres habitudes d’achat.",
+      "Terminez sur une idée de consommation raisonnable."
+    ],
+    "model": "Aujourd’hui, nous achetons beaucoup plus de vêtements qu’il y a trente ans, et nous les gardons beaucoup moins longtemps. Selon moi, privilégier l’occasion est une très bonne habitude, même si cela ne résout pas tout. D’abord, il y a l’argument écologique. L’industrie textile fait partie des plus polluantes au monde : elle consomme énormément d’eau, utilise des produits chimiques et produit beaucoup de déchets. Acheter d’occasion, c’est donner une seconde vie à un vêtement au lieu d’en fabriquer un nouveau. De plus, c’est économique. Pour le prix d’un tee-shirt neuf de mauvaise qualité, on peut trouver un pull en laine en très bon état. Par exemple, depuis deux ans, j’achète presque tous mes vêtements dans une friperie solidaire de mon quartier ou sur des sites de revente. J’ai dépensé beaucoup moins et j’ai trouvé des vêtements originaux que personne d’autre ne porte. En revanche, il faut reconnaître quelques difficultés. On ne trouve pas toujours sa taille, et cela demande plus de temps que d’aller dans un grand magasin. Par ailleurs, les applications de revente peuvent avoir un effet pervers : certaines personnes achètent davantage, parce que c’est bon marché, et les colis voyagent dans toute la France. C’est pourquoi je pense que la vraie solution consiste surtout à acheter moins, et mieux. En conclusion, l’occasion est un excellent réflexe, mais le plus important reste de se demander, avant chaque achat, si l’on a vraiment besoin de ce vêtement."
+  },
+  {
+    "id": "eo-3-12",
+    "task": 3,
+    "title": "Le tourisme de masse",
+    "question": "Faut-il limiter le nombre de touristes dans les sites les plus visités ?",
+    "ideas": {
+      "pour": [
+        "Protéger les sites naturels et les monuments de la dégradation.",
+        "Préserver la qualité de vie des habitants (logements, bruit, prix).",
+        "Offrir une meilleure expérience aux visiteurs, sans foule."
+      ],
+      "contre": [
+        "Le tourisme fait vivre de nombreux commerces et crée des emplois.",
+        "Limiter l’accès risque de réserver les voyages aux plus riches.",
+        "Tout le monde devrait pouvoir découvrir le patrimoine."
+      ]
+    },
+    "tips": [
+      "Donnez un exemple de lieu célèbre très fréquenté.",
+      "Pensez aux différents acteurs : habitants, touristes, commerçants.",
+      "Utilisez « d’un côté… de l’autre… » pour opposer les arguments.",
+      "Proposez des solutions concrètes (réservation, étalement des saisons)."
+    ],
+    "model": "Le tourisme est essentiel pour l’économie française, mais certains lieux reçoivent aujourd’hui tellement de visiteurs que la question se pose sérieusement. À mon avis, il est nécessaire de mieux réguler la fréquentation, sans pour autant fermer les portes. D’un côté, le tourisme de masse cause de vrais problèmes. Les sites naturels, comme certaines calanques ou certains sentiers de montagne, s’abîment à cause du piétinement et des déchets. De plus, dans les villes très touristiques, les habitants ont du mal à se loger, car beaucoup d’appartements sont loués aux vacanciers, et les prix augmentent. Enfin, pour les touristes eux-mêmes, visiter un lieu au milieu de la foule n’est pas très agréable. Par exemple, l’été dernier, j’ai visité un village perché très célèbre. Il y avait tellement de monde qu’on avançait à peine dans les ruelles, et je n’ai pas vraiment profité de la beauté de l’endroit. De l’autre côté, le tourisme fait vivre de nombreux restaurants, hôtels et artisans. Limiter le nombre de visiteurs pourrait faire perdre des emplois. Par ailleurs, si l’accès devient payant ou très limité, seules les personnes aisées pourront en profiter, ce qui serait injuste. C’est pourquoi je pense qu’il faut des solutions intermédiaires : un système de réservation gratuit pour les sites fragiles, une meilleure promotion des régions moins connues et des vacances mieux réparties dans l’année. En conclusion, il ne s’agit pas d’empêcher les gens de voyager, mais de trouver un équilibre entre accueil des visiteurs et respect des lieux et des habitants."
+  }
+]

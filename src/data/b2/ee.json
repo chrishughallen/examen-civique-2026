@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ee-1-01",
+    "task": 1,
+    "prompt": "Votre ami Julien vous demande comment est le quartier où vous venez d’emménager. Vous lui écrivez un message pour lui décrire votre nouveau quartier (ambiance, commerces, transports…). Répondez-lui en 30 à 60 mots.",
+    "minWords": 30,
+    "maxWords": 60,
+    "model": "Salut Julien ! Mon nouveau quartier me plaît beaucoup. C’est un coin calme et verdoyant, avec un grand parc à deux pas de chez moi. On y trouve une boulangerie, une pharmacie et un petit marché le samedi matin. En plus, le métro est à cinq minutes, ce qui est très pratique. Viens me voir !",
+    "keyPhrases": [
+      "C’est un coin calme et verdoyant",
+      "à deux pas de chez moi",
+      "On y trouve…",
+      "ce qui est très pratique"
+    ]
+  },
+  {
+    "id": "ee-1-02",
+    "task": 1,
+    "prompt": "Votre amie Sofia, qui travaille dans une autre agence de votre entreprise, vous demande comment est votre nouvelle responsable. Vous lui écrivez un message pour la décrire. Répondez-lui en 30 à 60 mots.",
+    "minWords": 30,
+    "maxWords": 60,
+    "model": "Bonjour Sofia ! Ma nouvelle responsable s’appelle Claire. Elle a une quarantaine d’années, elle est grande et toujours élégante, avec des lunettes rondes. Elle est exigeante mais juste, et elle prend le temps d’écouter chacun. Ce que j’apprécie surtout, c’est qu’elle reconnaît nos efforts. Je pense qu’on va bien s’entendre !",
+    "keyPhrases": [
+      "Elle a une quarantaine d’années",
+      "exigeante mais juste",
+      "Ce que j’apprécie surtout, c’est que…",
+      "On va bien s’entendre"
+    ]
+  },
+  {
+    "id": "ee-1-03",
+    "task": 1,
+    "prompt": "Votre amie Léa vous demande à quoi ressemble votre nouvel appartement. Vous lui écrivez un message pour le lui décrire. Répondez-lui en 30 à 60 mots.",
+    "minWords": 30,
+    "maxWords": 60,
+    "model": "Coucou Léa ! Mon nouvel appartement est au troisième étage d’un vieil immeuble, sans ascenseur. Il fait environ cinquante mètres carrés : un salon lumineux, une petite cuisine équipée et deux chambres. Le plus agréable, c’est le balcon qui donne sur une cour fleurie. Il reste un peu de peinture à faire, mais je m’y sens déjà bien !",
+    "keyPhrases": [
+      "Il fait environ cinquante mètres carrés",
+      "Le plus agréable, c’est…",
+      "qui donne sur une cour",
+      "Je m’y sens déjà bien"
+    ]
+  },
+  {
+    "id": "ee-1-04",
+    "task": 1,
+    "prompt": "Votre cousin Marc va passer quelques jours chez vous et vous demande comment est la ville où vous habitez. Vous lui écrivez un message pour la lui décrire. Répondez-lui en 30 à 60 mots.",
+    "minWords": 30,
+    "maxWords": 60,
+    "model": "Salut Marc ! J’habite à Angers, une ville moyenne au bord de la Maine. Le centre historique est très joli, avec son château et ses ruelles piétonnes. C’est une ville étudiante, donc assez animée le soir. Il y a beaucoup d’espaces verts et on se déplace facilement à vélo. Tu vas adorer !",
+    "keyPhrases": [
+      "une ville moyenne au bord de…",
+      "Le centre historique est très joli",
+      "assez animée le soir",
+      "On se déplace facilement à vélo"
+    ]
+  },
+  {
+    "id": "ee-1-05",
+    "task": 1,
+    "prompt": "Votre chat a disparu. Sur le groupe de messagerie de votre immeuble, une voisine vous propose son aide et vous demande de décrire l’animal. Vous lui répondez. Répondez-lui en 30 à 60 mots.",
+    "minWords": 30,
+    "maxWords": 60,
+    "model": "Merci beaucoup pour votre aide ! Mon chat s’appelle Filou. C’est un mâle de trois ans, au pelage gris rayé de noir, avec une tache blanche sur la poitrine. Il porte un collier rouge avec une clochette. Il est craintif, donc il se cache sans doute dans une cave ou un garage. Prévenez-moi si vous le voyez !",
+    "keyPhrases": [
+      "au pelage gris rayé de noir",
+      "avec une tache blanche sur…",
+      "Il se cache sans doute…",
+      "Prévenez-moi si vous le voyez"
+    ]
+  },
+  {
+    "id": "ee-1-06",
+    "task": 1,
+    "prompt": "Votre ami Thomas vous demande comment sont les collègues de votre nouvelle équipe. Vous lui écrivez un message pour les lui décrire. Répondez-lui en 30 à 60 mots.",
+    "minWords": 30,
+    "maxWords": 60,
+    "model": "Salut Thomas ! Mon équipe compte cinq personnes, plutôt jeunes et dynamiques. Il y a Nadia, la plus expérimentée, qui est toujours prête à aider. Karim, lui, est très drôle et met une bonne ambiance au bureau. Les autres sont plus discrets, mais sérieux. Dans l’ensemble, l’atmosphère est conviviale et je me sens bien accueilli.",
+    "keyPhrases": [
+      "Mon équipe compte…",
+      "toujours prête à aider",
+      "Il met une bonne ambiance",
+      "Dans l’ensemble, l’atmosphère est conviviale"
+    ]
+  },
+  {
+    "id": "ee-1-07",
+    "task": 1,
+    "prompt": "Vous avez réservé une table dans un restaurant pour samedi soir. Votre amie Inès, qui vous y rejoindra, vous demande comment il est. Vous lui écrivez un message pour le lui décrire. Répondez-lui en 30 à 60 mots.",
+    "minWords": 30,
+    "maxWords": 60,
+    "model": "Coucou Inès ! Le restaurant s’appelle « Le Petit Jardin ». C’est un bistrot familial près de la place du marché. La salle est petite mais chaleureuse, avec des murs en pierre et des bougies sur les tables. On y sert une cuisine du terroir faite avec des produits locaux. Tu verras, la terrasse est charmante !",
+    "keyPhrases": [
+      "C’est un bistrot familial",
+      "petite mais chaleureuse",
+      "On y sert une cuisine du terroir",
+      "Tu verras, …"
+    ]
+  },
+  {
+    "id": "ee-1-08",
+    "task": 1,
+    "prompt": "Vous avez oublié votre sac dans le train. Le service des objets trouvés vous demande par courriel de décrire précisément ce sac. Vous répondez à ce service. Répondez-lui en 30 à 60 mots.",
+    "minWords": 30,
+    "maxWords": 60,
+    "model": "Bonjour, j’ai oublié mon sac dans le train Paris-Lyon de 9 h 04, mardi dernier, voiture 12. Il s’agit d’un sac à dos bleu marine en toile, de taille moyenne, avec une poche avant zippée. À l’intérieur se trouvent un ordinateur portable, un carnet noir et une trousse. Merci d’avance pour votre aide. Cordialement.",
+    "keyPhrases": [
+      "Il s’agit d’un sac à dos…",
+      "en toile, de taille moyenne",
+      "À l’intérieur se trouvent…",
+      "Merci d’avance pour votre aide"
+    ]
+  },
+  {
+    "id": "ee-1-09",
+    "task": 1,
+    "prompt": "Votre amie Anna voudrait s’inscrire au cours de français que vous suivez. Elle vous demande comment est votre formatrice. Vous lui écrivez un message pour la lui décrire. Répondez-lui en 30 à 60 mots.",
+    "minWords": 30,
+    "maxWords": 60,
+    "model": "Bonjour Anna ! Ma formatrice s’appelle Mme Dubois. C’est une femme d’une cinquantaine d’années, souriante et pleine d’énergie. Elle explique la grammaire avec beaucoup de patience et propose des activités variées : jeux de rôle, débats, chansons… Elle est exigeante sur la prononciation, mais jamais sévère. Grâce à elle, j’ai fait de gros progrès !",
+    "keyPhrases": [
+      "une femme d’une cinquantaine d’années",
+      "souriante et pleine d’énergie",
+      "exigeante, mais jamais sévère",
+      "Grâce à elle, j’ai fait de gros progrès"
+    ]
+  },
+  {
+    "id": "ee-1-10",
+    "task": 1,
+    "prompt": "Votre collègue Paul cherche une salle de sport et vous demande comment est celle que vous fréquentez. Vous lui écrivez un message pour la lui décrire. Répondez-lui en 30 à 60 mots.",
+    "minWords": 30,
+    "maxWords": 60,
+    "model": "Salut Paul ! Ma salle de sport se trouve à côté de la gare. Elle est récente, spacieuse et propre. Il y a un grand espace musculation, des tapis de course et une salle pour les cours collectifs, comme le yoga. Les coachs sont disponibles et de bon conseil. L’abonnement coûte trente euros par mois.",
+    "keyPhrases": [
+      "Elle se trouve à côté de…",
+      "récente, spacieuse et propre",
+      "de bon conseil",
+      "L’abonnement coûte…"
+    ]
+  },
+  {
+    "id": "ee-1-11",
+    "task": 1,
+    "prompt": "Votre amie Clara vient d’arriver dans votre ville et vous demande comment est le marché dont vous lui avez parlé. Vous lui écrivez un message pour le lui décrire. Répondez-lui en 30 à 60 mots.",
+    "minWords": 30,
+    "maxWords": 60,
+    "model": "Salut Clara ! Le marché a lieu tous les dimanches matin sur la place de l’Église. Il est assez grand : on y trouve des fruits et légumes de saison, du fromage, du poisson frais et quelques stands de vêtements. Les producteurs sont très sympathiques. Je te conseille d’y aller tôt, avant la foule. On y va ensemble ?",
+    "keyPhrases": [
+      "Le marché a lieu tous les…",
+      "on y trouve…",
+      "des fruits et légumes de saison",
+      "Je te conseille d’y aller tôt"
+    ]
+  },
+  {
+    "id": "ee-1-12",
+    "task": 1,
+    "prompt": "Votre ami Hugo a accepté d’aller chercher votre mère à la gare, car vous travaillez. Il ne l’a jamais rencontrée. Vous lui écrivez un message pour la lui décrire. Répondez-lui en 30 à 60 mots.",
+    "minWords": 30,
+    "maxWords": 60,
+    "model": "Merci encore, Hugo ! Ma mère est assez petite, elle a les cheveux courts et gris, et elle porte des lunettes. Elle aura sans doute son manteau vert et une grosse valise noire à roulettes. Elle est souriante, mais un peu timide. Elle t’attendra devant le panneau des départs. Préviens-moi quand vous serez ensemble !",
+    "keyPhrases": [
+      "Elle est assez petite",
+      "Elle a les cheveux courts et gris",
+      "Elle aura sans doute…",
+      "Préviens-moi quand…"
+    ]
+  },
+  {
+    "id": "ee-2-01",
+    "task": 2,
+    "prompt": "Vous venez de commencer un nouveau travail. Vous écrivez un courriel à votre amie Camille pour lui raconter votre première journée (accueil, collègues, tâches, impressions). (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Chère Camille, ça y est, j’ai commencé mon nouveau poste lundi ! Dès mon arrivée, ma responsable m’a fait visiter les locaux et m’a présentée à l’équipe. Le matin, j’ai surtout lu des documents et installé mon ordinateur. L’après-midi, j’ai assisté à ma première réunion, ce qui m’a permis de mieux comprendre les projets en cours. Mes collègues ont été très accueillants : on a même déjeuné ensemble. Je suis épuisée, mais ravie ! Bises, Amira",
+    "keyPhrases": [
+      "Dès mon arrivée, …",
+      "ce qui m’a permis de…",
+      "Mes collègues ont été très accueillants",
+      "Je suis épuisée, mais ravie"
+    ]
+  },
+  {
+    "id": "ee-2-02",
+    "task": 2,
+    "prompt": "Vous avez passé un week-end au bord de la mer. Vous écrivez un message à votre famille pour raconter ce que vous avez fait. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Coucou tout le monde ! Nous rentrons d’un super week-end à Saint-Malo. Samedi, nous avons fait le tour des remparts, puis nous avons dégusté des galettes dans une petite crêperie. Le soir, nous avons regardé la marée monter : c’était impressionnant ! Dimanche matin, malgré le vent, nous nous sommes baignés. Ce qui m’a le plus plu, c’est la promenade sur la plage à marée basse. On y retournera cet été avec vous, promis !",
+    "keyPhrases": [
+      "Nous rentrons d’un super week-end à…",
+      "malgré le vent",
+      "c’était impressionnant",
+      "Ce qui m’a le plus plu, c’est…"
+    ]
+  },
+  {
+    "id": "ee-2-03",
+    "task": 2,
+    "prompt": "Vous avez un blog sur votre vie en France. Vous écrivez un article pour raconter à vos lecteurs votre déménagement du week-end dernier. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Le grand jour est enfin arrivé ! Samedi, à huit heures, quatre amis sont venus m’aider à charger le camion que j’avais loué. Nous avons transporté une trentaine de cartons, un canapé et une armoire très lourde. Évidemment, l’ascenseur de mon nouvel immeuble était en panne ! Après une matinée épuisante, nous avons fêté ça autour d’une pizza. Dimanche, j’ai commencé à déballer mes affaires. Il reste du travail, mais je me sens déjà chez moi.",
+    "keyPhrases": [
+      "Le grand jour est enfin arrivé",
+      "Évidemment, …",
+      "Après une matinée épuisante, …",
+      "Je me sens déjà chez moi"
+    ]
+  },
+  {
+    "id": "ee-2-04",
+    "task": 2,
+    "prompt": "Votre collègue Marc n’a pas pu assister au pot de départ à la retraite de votre chef. Vous lui écrivez un courriel pour lui raconter comment s’est passée la soirée. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Salut Marc, dommage que tu n’aies pas pu venir vendredi ! Le pot de départ de Bernard s’est très bien passé. Nous lui avions préparé une surprise : un album avec des photos et des messages de l’équipe. Il était très ému en l’ouvrant. Ensuite, la directrice a fait un petit discours et Bernard a raconté quelques anecdotes de sa carrière. On a beaucoup ri ! Je t’enverrai les photos demain. À lundi, Sarah",
+    "keyPhrases": [
+      "Dommage que tu n’aies pas pu venir",
+      "s’est très bien passé",
+      "Il était très ému en l’ouvrant",
+      "On a beaucoup ri"
+    ]
+  },
+  {
+    "id": "ee-2-05",
+    "task": 2,
+    "prompt": "Vous êtes allé(e) à la préfecture pour renouveler votre titre de séjour. Votre ami Omar doit faire la même démarche. Vous lui écrivez un message pour lui raconter comment cela s’est passé. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Salut Omar ! Je suis allé à la préfecture ce matin pour mon titre de séjour. J’avais pris rendez-vous en ligne il y a un mois. Je suis arrivé en avance, mais j’ai quand même attendu presque une heure. L’agente a vérifié tous mes documents un par un. Heureusement, je n’avais rien oublié ! Elle m’a remis un récépissé et je recevrai un SMS quand la carte sera prête. Mon conseil : fais des photocopies de tout !",
+    "keyPhrases": [
+      "J’avais pris rendez-vous en ligne",
+      "j’ai quand même attendu…",
+      "Heureusement, je n’avais rien oublié",
+      "Mon conseil : …"
+    ]
+  },
+  {
+    "id": "ee-2-06",
+    "task": 2,
+    "prompt": "Vous suivez une formation professionnelle. Sur le blog de votre centre de formation, vous écrivez un article pour raconter une journée type aux futurs stagiaires. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Bonjour à tous ! Je suis en formation de comptabilité depuis trois mois et je voudrais vous raconter une journée type. Les cours commencent à 9 heures par une heure de théorie. Ensuite, nous faisons des exercices pratiques sur ordinateur, souvent en petits groupes. Nous déjeunons ensemble à la cafétéria, ce qui crée une bonne ambiance. L’après-midi est consacré à des études de cas réels. La journée se termine à 17 heures. C’est intense, mais très enrichissant !",
+    "keyPhrases": [
+      "Je voudrais vous raconter…",
+      "Ensuite, …",
+      "L’après-midi est consacré à…",
+      "C’est intense, mais très enrichissant"
+    ]
+  },
+  {
+    "id": "ee-2-07",
+    "task": 2,
+    "prompt": "Vous avez participé à la fête des voisins de votre immeuble. Vous écrivez un courriel à votre amie Julie pour lui raconter cette soirée. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Chère Julie, hier soir, c’était la fête des voisins dans mon immeuble ! Chacun avait apporté quelque chose : quiches, salades, gâteaux… Nous avons installé des tables dans la cour et un voisin a même joué de la guitare. J’ai enfin fait la connaissance de la dame du cinquième, qui vit ici depuis quarante ans et qui m’a raconté l’histoire du quartier. L’ambiance était vraiment chaleureuse. Je suis contente d’y être allée ! Je t’embrasse, Lina",
+    "keyPhrases": [
+      "Chacun avait apporté quelque chose",
+      "J’ai enfin fait la connaissance de…",
+      "L’ambiance était vraiment chaleureuse",
+      "Je suis contente d’y être allée"
+    ]
+  },
+  {
+    "id": "ee-2-08",
+    "task": 2,
+    "prompt": "À cause d’une grève des transports, vous êtes arrivé(e) très en retard au travail ce matin. Le soir, vous écrivez un message à votre frère pour lui raconter votre journée. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Salut frérot ! Quelle journée ! Ce matin, il n’y avait qu’un métro sur trois à cause de la grève. Les quais étaient bondés, alors j’ai décidé de marcher jusqu’à la station suivante. Résultat : je suis arrivé au bureau avec une heure et demie de retard, juste à temps pour ma réunion. Heureusement, ma cheffe a été compréhensive. Ce soir, j’ai pris un vélo en libre-service pour rentrer. Demain, je télétravaille !",
+    "keyPhrases": [
+      "Quelle journée !",
+      "à cause de la grève",
+      "Résultat : …",
+      "Heureusement, …"
+    ]
+  },
+  {
+    "id": "ee-2-09",
+    "task": 2,
+    "prompt": "Vous écrivez un courriel à votre ancienne professeure de français, dans votre pays d’origine, pour lui raconter votre vie depuis votre arrivée en France. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Chère Madame Martin, je vous écris de Toulouse, où je vis depuis un an maintenant. Les premiers mois ont été difficiles : je comprenais mal l’accent et j’hésitais à parler. Puis j’ai trouvé un emploi dans une entreprise d’informatique et je me suis inscrit dans un club de randonnée. Peu à peu, j’ai pris confiance en moi. Aujourd’hui, je prépare même un examen pour demander la nationalité française ! Merci pour tout ce que vous m’avez appris. Bien cordialement, David",
+    "keyPhrases": [
+      "Les premiers mois ont été difficiles",
+      "Peu à peu, …",
+      "j’ai pris confiance en moi",
+      "Merci pour tout ce que vous m’avez appris"
+    ]
+  },
+  {
+    "id": "ee-2-10",
+    "task": 2,
+    "prompt": "Le week-end dernier, vous êtes allé(e) à un festival de musique. Vous écrivez un message à vos amis pour leur raconter votre expérience. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Salut la bande ! Je reviens du festival et je suis encore sur un nuage ! Samedi, nous sommes arrivés vers midi et nous avons installé notre tente au camping. L’après-midi, nous avons découvert plusieurs groupes locaux vraiment talentueux. Le soir, le concert principal était incroyable, même s’il a commencé avec une heure de retard. Dimanche, il a plu toute la journée, mais l’ambiance est restée géniale. L’année prochaine, vous venez avec moi, c’est décidé !",
+    "keyPhrases": [
+      "Je suis encore sur un nuage",
+      "même s’il a commencé en retard",
+      "l’ambiance est restée géniale",
+      "c’est décidé !"
+    ]
+  },
+  {
+    "id": "ee-2-11",
+    "task": 2,
+    "prompt": "Vous avez participé à une journée de nettoyage d’un parc organisée par votre mairie. Vous écrivez un article sur le blog de votre quartier pour raconter cette expérience aux habitants. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Samedi dernier, une cinquantaine d’habitants se sont retrouvés au parc des Tilleuls pour une grande opération de nettoyage. Équipés de gants et de sacs fournis par la mairie, nous avons ramassé des déchets toute la matinée. J’ai été choqué par le nombre de mégots et de bouteilles en plastique ! À midi, nous avons partagé un pique-nique bien mérité. Au total, nous avons rempli plus de quatre-vingts sacs. Une belle initiative à renouveler !",
+    "keyPhrases": [
+      "une cinquantaine d’habitants",
+      "Équipés de…, nous avons…",
+      "J’ai été choqué par…",
+      "Une belle initiative à renouveler"
+    ]
+  },
+  {
+    "id": "ee-2-12",
+    "task": 2,
+    "prompt": "Vous avez recommencé à faire du sport après une longue pause. Vous écrivez un courriel à votre sœur pour lui raconter votre première semaine. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Coucou sœurette, devine quoi ? J’ai enfin repris le sport ! Lundi, je suis allée à la piscine et j’ai nagé vingt longueurs… avec beaucoup de pauses. Mercredi, j’ai essayé un cours de Pilates avec une collègue : c’était plus difficile que prévu ! Hier, j’ai couru trente minutes au bord du canal. J’ai des courbatures partout, mais je me sens beaucoup mieux et je dors mieux aussi. Tu veux venir courir avec moi dimanche ? Bisous, Nora",
+    "keyPhrases": [
+      "Devine quoi ?",
+      "J’ai enfin repris…",
+      "c’était plus difficile que prévu",
+      "J’ai des courbatures partout"
+    ]
+  },
+  {
+    "id": "ee-3-01",
+    "task": 3,
+    "prompt": "Sur le site de votre mairie, un forum pose la question : « Faut-il rendre le centre-ville entièrement piéton ? » Vous donnez votre opinion aux autres habitants. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "À mon avis, rendre le centre-ville piéton serait une excellente idée. D’abord, l’air y serait moins pollué et les rues beaucoup plus calmes. Ensuite, les commerces en profiteraient, car les gens prennent davantage le temps de flâner quand ils ne craignent pas les voitures. Cependant, il faudrait prévoir des parkings à l’entrée de la ville et des navettes pour les personnes âgées ou à mobilité réduite. Avec ces aménagements, je suis convaincu que tout le monde y gagnerait.",
+    "keyPhrases": [
+      "À mon avis, …",
+      "D’abord, … Ensuite, …",
+      "Cependant, il faudrait…",
+      "Je suis convaincu que…"
+    ]
+  },
+  {
+    "id": "ee-3-02",
+    "task": 3,
+    "prompt": "Un journal local demande l’avis de ses lecteurs sur les trottinettes électriques en libre-service. Vous écrivez un message sur le forum du journal pour donner votre opinion. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Personnellement, j’ai un avis partagé sur les trottinettes en libre-service. D’un côté, elles sont pratiques pour les petits trajets et constituent une alternative à la voiture. De l’autre, elles posent de vrais problèmes : beaucoup d’utilisateurs roulent sur les trottoirs et les abandonnent n’importe où, ce qui gêne les piétons, en particulier les personnes malvoyantes. Je pense qu’elles ont leur place en ville, à condition que les règles soient respectées et contrôlées.",
+    "keyPhrases": [
+      "J’ai un avis partagé sur…",
+      "D’un côté, … De l’autre, …",
+      "en particulier…",
+      "à condition que + subjonctif"
+    ]
+  },
+  {
+    "id": "ee-3-03",
+    "task": 3,
+    "prompt": "Votre ville souhaite connaître l’opinion des habitants sur sa médiathèque. Sur le forum municipal, vous donnez votre avis sur ce lieu. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Je fréquente la médiathèque depuis deux ans et je la trouve vraiment remarquable. Le bâtiment est moderne, lumineux et agréable pour travailler. Le choix de livres, de films et de magazines est très large, et le personnel est toujours disponible pour conseiller. Ce que j’apprécie particulièrement, ce sont les ateliers gratuits de conversation en français. En revanche, je regrette qu’elle soit fermée le dimanche, seul jour où beaucoup de familles sont disponibles.",
+    "keyPhrases": [
+      "Je la trouve vraiment remarquable",
+      "Ce que j’apprécie particulièrement, ce sont…",
+      "En revanche, …",
+      "Je regrette que + subjonctif"
+    ]
+  },
+  {
+    "id": "ee-3-04",
+    "task": 3,
+    "prompt": "Sur un forum de parents, une question est posée : « Faut-il donner un smartphone à un enfant avant 15 ans ? » Vous donnez votre opinion aux autres parents. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Selon moi, il vaut mieux attendre avant d’offrir un smartphone à un enfant. Certes, il permet aux parents de joindre facilement leurs enfants, ce qui est rassurant. Néanmoins, les risques me semblent trop importants : dépendance aux écrans, contenus inadaptés, harcèlement sur les réseaux sociaux… Sans compter qu’il nuit à la concentration et au sommeil. À mon sens, un simple téléphone pour appeler suffit jusqu’au lycée. Les enfants ont surtout besoin de jouer et de discuter en vrai.",
+    "keyPhrases": [
+      "Selon moi, il vaut mieux…",
+      "Certes, … Néanmoins, …",
+      "Sans compter que…",
+      "À mon sens, …"
+    ]
+  },
+  {
+    "id": "ee-3-05",
+    "task": 3,
+    "prompt": "Un magazine en ligne demande à ses lecteurs ce qu’ils pensent des influenceurs. Vous écrivez un commentaire pour donner votre opinion sur ce groupe. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Je trouve qu’il ne faut pas mettre tous les influenceurs dans le même sac. Certains partagent des contenus de qualité : recettes, conseils de bricolage, vulgarisation scientifique. Ils rendent le savoir accessible à tous, et c’est une bonne chose. D’autres, en revanche, font la promotion de produits douteux sans aucun scrupule et influencent des adolescents très jeunes. Je pense donc qu’une réglementation plus stricte est nécessaire, ainsi qu’une meilleure éducation aux médias à l’école.",
+    "keyPhrases": [
+      "Il ne faut pas mettre tout le monde dans le même sac",
+      "Certains… D’autres, en revanche, …",
+      "c’est une bonne chose",
+      "Je pense donc que…"
+    ]
+  },
+  {
+    "id": "ee-3-06",
+    "task": 3,
+    "prompt": "Votre quartier envisage de créer un jardin partagé sur un terrain vide. Sur le forum de l’association de quartier, vous donnez votre opinion sur ce projet. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Je suis tout à fait favorable à ce projet de jardin partagé. D’abord, ce serait une façon de transformer un terrain abandonné en un lieu vivant et agréable. Ensuite, cultiver ses propres légumes permet de manger plus sainement et de sensibiliser les enfants à la nature. Mais surtout, un tel jardin favorise les rencontres entre voisins de tous âges et de toutes origines. Il faudra simplement fixer des règles claires pour l’entretien et l’arrosage.",
+    "keyPhrases": [
+      "Je suis tout à fait favorable à…",
+      "ce serait une façon de…",
+      "Mais surtout, …",
+      "Il faudra simplement…"
+    ]
+  },
+  {
+    "id": "ee-3-07",
+    "task": 3,
+    "prompt": "Un site d’information locale lance un débat : « Les bénévoles sont-ils indispensables à la vie de notre ville ? » Vous donnez votre opinion sur les bénévoles. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Pour moi, les bénévoles sont absolument indispensables. Sans eux, de nombreuses associations ne pourraient pas fonctionner : distribution de repas, aide aux devoirs, clubs sportifs, festivals… Ils donnent de leur temps gratuitement et créent du lien social, notamment avec les personnes isolées. Toutefois, on ne doit pas tout leur demander. Certaines missions, comme l’accompagnement des personnes âgées, devraient être assurées par des professionnels rémunérés. Le bénévolat doit compléter le service public, pas le remplacer.",
+    "keyPhrases": [
+      "Pour moi, … sont absolument indispensables",
+      "Sans eux, … ne pourraient pas…",
+      "créer du lien social",
+      "Toutefois, …"
+    ]
+  },
+  {
+    "id": "ee-3-08",
+    "task": 3,
+    "prompt": "Sur le forum d’un magazine, on demande : « La voiture a-t-elle encore sa place en ville ? » Vous donnez votre opinion aux autres lecteurs. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Je pense que la voiture doit occuper une place de moins en moins importante en ville. Elle est responsable d’une grande partie de la pollution et du bruit, et elle prend énormément d’espace. De plus, dans les grandes villes, les transports en commun et le vélo sont souvent plus rapides. Il ne faut pas pour autant l’interdire : pour les artisans, les personnes handicapées ou les habitants de la périphérie, elle reste nécessaire. L’essentiel est de développer de vraies alternatives.",
+    "keyPhrases": [
+      "de moins en moins…",
+      "De plus, …",
+      "Il ne faut pas pour autant…",
+      "L’essentiel est de…"
+    ]
+  },
+  {
+    "id": "ee-3-09",
+    "task": 3,
+    "prompt": "Votre ville envisage d’autoriser l’ouverture des magasins tous les dimanches. Sur le forum municipal, vous donnez votre opinion aux autres habitants. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Je suis plutôt opposée à l’ouverture des magasins tous les dimanches. Bien sûr, c’est pratique pour ceux qui travaillent toute la semaine, et certains étudiants seraient contents de gagner un peu d’argent. Mais le dimanche est l’un des rares moments où les familles peuvent se retrouver. Les salariés du commerce ont, eux aussi, droit à ce temps de repos. Selon moi, quelques dimanches par an, avant Noël par exemple, suffiraient largement.",
+    "keyPhrases": [
+      "Je suis plutôt opposé(e) à…",
+      "Bien sûr, … Mais…",
+      "l’un des rares moments où…",
+      "Selon moi, … suffiraient largement"
+    ]
+  },
+  {
+    "id": "ee-3-10",
+    "task": 3,
+    "prompt": "Un blog littéraire demande à ses lecteurs : « Liseuse ou livre papier : que préférez-vous ? » Vous donnez votre opinion dans un commentaire. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Personnellement, je reste fidèle au livre papier. J’aime le toucher des pages, l’odeur du papier et le plaisir de voir ma bibliothèque se remplir. Un livre se prête facilement et ne tombe jamais en panne ! Cela dit, je reconnais que la liseuse a de vrais avantages : elle est légère, permet d’emporter des centaines de livres en voyage et d’agrandir les caractères. Je l’utilise donc pendant les vacances, mais chez moi, rien ne remplace le papier.",
+    "keyPhrases": [
+      "Je reste fidèle à…",
+      "Cela dit, je reconnais que…",
+      "a de vrais avantages",
+      "rien ne remplace…"
+    ]
+  },
+  {
+    "id": "ee-3-11",
+    "task": 3,
+    "prompt": "Le journal de votre quartier demande aux habitants leur avis sur les commerçants de proximité (boulangers, bouchers, libraires…). Vous donnez votre opinion sur le forum du journal. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "J’ai une grande estime pour les commerçants de mon quartier. Contrairement aux grandes surfaces, ils offrent de vrais conseils et connaissent bien leurs produits. Mon boucher m’explique comment cuisiner chaque morceau, et la libraire me recommande toujours des romans passionnants. Ils jouent aussi un rôle social important : on se salue, on prend des nouvelles les uns des autres. Leurs prix sont parfois plus élevés, mais je préfère payer un peu plus pour garder un quartier vivant.",
+    "keyPhrases": [
+      "J’ai une grande estime pour…",
+      "Contrairement à…",
+      "Ils jouent un rôle social important",
+      "Je préfère… pour…"
+    ]
+  },
+  {
+    "id": "ee-3-12",
+    "task": 3,
+    "prompt": "La piscine municipale de votre ville vient d’être rénovée. Sur le site de la mairie, les habitants sont invités à donner leur avis sur ce lieu. Vous écrivez votre opinion. (40 à 90 mots)",
+    "minWords": 40,
+    "maxWords": 90,
+    "model": "Je suis allé plusieurs fois à la nouvelle piscine et je suis globalement satisfait. Les bassins sont plus grands, l’eau est propre et les vestiaires sont enfin accessibles aux personnes handicapées. J’apprécie aussi le nouveau bassin pour les enfants, qui permet aux familles de venir ensemble. En revanche, les horaires restent trop limités pour les personnes qui travaillent : il faudrait ouvrir plus tôt le matin. Les tarifs, eux, sont raisonnables.",
+    "keyPhrases": [
+      "Je suis globalement satisfait",
+      "enfin accessibles à…",
+      "En revanche, …",
+      "il faudrait…"
+    ]
+  }
+]

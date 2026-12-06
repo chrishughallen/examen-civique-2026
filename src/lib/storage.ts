@@ -1,6 +1,28 @@
 import { useSyncExternalStore } from 'react';
 import type { Mode, Question } from '../types';
 import { MASTERY_RUN, type QStat } from './quiz';
+import { emptyLevelStats, type Level, type LevelStats, type Skill } from '../b2/types';
+
+export interface B2Mock {
+  section: Skill;
+  date: string; // ISO
+  /** correct answers (co/ce) or mark out of 20 (ee/eo) */
+  score: number;
+  total: number;
+  level: string | null;
+}
+
+export interface B2Progress {
+  co: LevelStats;
+  ce: LevelStats;
+  gr: { n: number; ok: number };
+  /** self-assessed marks out of 20, newest last */
+  ee: number[];
+  eo: number[];
+  mocks: B2Mock[];
+}
+
+export const emptyB2 = (): B2Progress => ({ co: emptyLevelStats(), ce: emptyLevelStats(), gr: { n: 0, ok: 0 }, ee: [], eo: [], mocks: [] });
 
 const PROGRESS_KEY = 'examen-civique:progress:v1';
 const SHOW_EN_KEY = 'examen-civique:show-en';
@@ -44,6 +66,8 @@ export interface Progress {
   examDate: string | null;
   /** interview questions marked as practised */
   practisedIds: string[];
+  /** Français B2 · TCF IRN */
+  b2: B2Progress;
 }
 
 export const DAILY_GOALS = [20, 50, 100, 200];
@@ -66,6 +90,7 @@ export const emptyProgress = (): Progress => ({
   lastReviewDate: null,
   examDate: null,
   practisedIds: [],
+  b2: emptyB2(),
 });
 
 function safeGet(key: string): string | null {
@@ -119,11 +144,27 @@ export function normaliseProgress(raw: unknown): Progress {
       lastReviewDate: dateOrNull(p.lastReviewDate),
       examDate: dateOrNull(p.examDate),
       practisedIds: strList(p.practisedIds),
+      b2: normaliseB2(p.b2),
     };
 }
 
 export const saveProgress = (p: Progress) => safeSet(PROGRESS_KEY, JSON.stringify(p));
 export const clearProgress = () => safeSet(PROGRESS_KEY, null);
+
+function normaliseB2(raw: unknown): B2Progress {
+  const b = (typeof raw === 'object' && raw !== null ? raw : {}) as Partial<B2Progress>;
+  const base = emptyB2();
+  const lv = (x: unknown): LevelStats => ({ ...base.co, ...(typeof x === 'object' && x !== null ? (x as LevelStats) : {}) });
+  const nums = (x: unknown) => (Array.isArray(x) ? x.filter((n) => typeof n === 'number') : []);
+  return {
+    co: lv(b.co),
+    ce: lv(b.ce),
+    gr: b.gr && typeof b.gr.n === 'number' ? b.gr : base.gr,
+    ee: nums(b.ee),
+    eo: nums(b.eo),
+    mocks: Array.isArray(b.mocks) ? b.mocks : [],
+  };
+}
 
 /* ---------- streak (consecutive study days, local time) ---------- */
 
@@ -342,4 +383,51 @@ export function readBackup(text: string): { progress: Progress; prefs: Record<st
 export function applyBackup(p: Progress, prefs: Record<string, string | null>) {
   saveProgress(p);
   for (const k of PREF_KEYS) if (k in prefs) safeSet(k, prefs[k]);
+}
+
+/* ---------- Français B2 ---------- */
+
+/** Records one B2 multiple-choice answer (grammar, reading or listening). */
+export function recordB2Answer(p: Progress, kind: 'co' | 'ce' | 'gr', id: string, level: Level | null, correct: boolean): Progress {
+  const b2 = { ...p.b2 };
+  if (kind === 'gr') b2.gr = { n: b2.gr.n + 1, ok: b2.gr.ok + (correct ? 1 : 0) };
+  else if (level) {
+    const s = b2[kind][level];
+    b2[kind] = { ...b2[kind], [level]: { n: s.n + 1, ok: s.ok + (correct ? 1 : 0) } };
+  }
+  const today = dayKey(new Date());
+  const st = p.qStats[id] ?? { n: 0, run: 0, last: today };
+  const qStats = { ...p.qStats, [id]: { n: st.n + 1, run: correct ? st.run + 1 : 0, last: today } };
+  return { ...p, b2, qStats, streak: bumpStreak(p.streak) };
+}
+
+/** Records a self-assessed writing/speaking mark out of 20. */
+export function recordB2Mark(p: Progress, skill: 'ee' | 'eo', mark: number): Progress {
+  const b2 = { ...p.b2, [skill]: [...p.b2[skill], mark].slice(-30) };
+  return { ...p, b2, streak: bumpStreak(p.streak) };
+}
+
+export function recordB2Mock(p: Progress, mock: Omit<B2Mock, 'date'>): Progress {
+  return { ...p, b2: { ...p.b2, mocks: [...p.b2.mocks, { ...mock, date: new Date().toISOString() }].slice(-30) } };
+}
+
+/* drafts for writing tasks: a per-device convenience, kept out of the backup */
+const DRAFTS_KEY = 'examen-civique:b2-drafts';
+export function loadDraft(id: string): string {
+  try {
+    return (JSON.parse(safeGet(DRAFTS_KEY) ?? '{}') as Record<string, string>)[id] ?? '';
+  } catch {
+    return '';
+  }
+}
+export function saveDraft(id: string, text: string) {
+  let all: Record<string, string> = {};
+  try {
+    all = JSON.parse(safeGet(DRAFTS_KEY) ?? '{}');
+  } catch {
+    /* ignore */
+  }
+  if (text.trim()) all[id] = text;
+  else delete all[id];
+  safeSet(DRAFTS_KEY, JSON.stringify(all));
 }

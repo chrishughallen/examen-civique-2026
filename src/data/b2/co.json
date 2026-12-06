@@ -1,0 +1,2354 @@
+[
+  {
+    "id": "co-001",
+    "level": "A2",
+    "kind": "Annonce",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Mesdames et messieurs, le train à destination de Lyon a un retard d’environ vingt minutes. Nouvel horaire de départ : 14 h 50, voie 3. Merci de votre compréhension."
+      }
+    ],
+    "question": "À quelle heure le train va-t-il partir ?",
+    "options_fr": [
+      "À 14 h 20",
+      "À 14 h 50",
+      "À 14 h 30",
+      "À 15 h 10"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "L’annonce dit : « Nouvel horaire de départ : 14 h 50 ».",
+    "explanation_en": "The announcement says: ‘New departure time: 14:50’."
+  },
+  {
+    "id": "co-002",
+    "level": "A2",
+    "kind": "Message vocal",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Bonjour, c’est le cabinet du docteur Martin. Votre rendez-vous de jeudi est annulé. Le docteur vous propose vendredi à 10 h 15. Merci de rappeler le secrétariat pour confirmer. Au revoir."
+      }
+    ],
+    "question": "Que doit faire la personne ?",
+    "options_fr": [
+      "Venir jeudi comme prévu",
+      "Chercher un autre médecin",
+      "Envoyer un message au docteur",
+      "Rappeler le secrétariat"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le message demande de « rappeler le secrétariat pour confirmer » le nouveau rendez-vous.",
+    "explanation_en": "The message asks the person to ‘call the surgery back to confirm’ the new appointment."
+  },
+  {
+    "id": "co-003",
+    "level": "A2",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Bonjour, je voudrais deux baguettes et un pain au chocolat, s’il vous plaît."
+      },
+      {
+        "speaker": "B",
+        "text": "Voilà. Ça fait 3 euros 40."
+      },
+      {
+        "speaker": "A",
+        "text": "Tenez, voici 5 euros."
+      },
+      {
+        "speaker": "B",
+        "text": "Merci, et voici votre monnaie. Bonne journée !"
+      }
+    ],
+    "question": "Combien coûtent les achats ?",
+    "options_fr": [
+      "3 euros 40",
+      "5 euros",
+      "2 euros 40",
+      "4 euros 30"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La boulangère dit : « Ça fait 3 euros 40 ». Les 5 euros sont la somme donnée par le client.",
+    "explanation_en": "The baker says ‘That’s 3 euros 40’. The 5 euros is what the customer hands over."
+  },
+  {
+    "id": "co-004",
+    "level": "A2",
+    "kind": "Annonce",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Chers clients, notre magasin fermera exceptionnellement à 19 h ce soir. Merci de vous diriger vers les caisses. Demain, nous ouvrirons à 8 h 30 comme d’habitude."
+      }
+    ],
+    "question": "À quelle heure le magasin ferme-t-il ce soir ?",
+    "options_fr": [
+      "À 20 h",
+      "À 8 h 30",
+      "À 19 h",
+      "À 18 h 30"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "L’annonce précise que le magasin fermera « exceptionnellement à 19 h ce soir ».",
+    "explanation_en": "The announcement states the shop will close ‘exceptionally at 7 pm tonight’."
+  },
+  {
+    "id": "co-005",
+    "level": "A2",
+    "kind": "Message vocal",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Salut Paul, c’est Léa. Changement de programme : on se retrouve samedi devant le cinéma, pas au café. Le film commence à 16 h, alors viens un peu avant. À samedi !"
+      }
+    ],
+    "question": "Où vont-ils se retrouver ?",
+    "options_fr": [
+      "À la gare",
+      "Chez Léa",
+      "Devant le cinéma",
+      "Au café"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Léa dit : « on se retrouve samedi devant le cinéma, pas au café ».",
+    "explanation_en": "Léa says: ‘we’ll meet on Saturday outside the cinema, not at the café’."
+  },
+  {
+    "id": "co-006",
+    "level": "A2",
+    "kind": "Annonce",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Information de la mairie : la piscine municipale est fermée pour travaux du 3 au 17 mars. Les cours de natation reprendront le lundi 18 mars. Merci de votre compréhension."
+      }
+    ],
+    "question": "Quand les cours de natation reprennent-ils ?",
+    "options_fr": [
+      "Le 18 mars",
+      "Le 3 mars",
+      "Le 8 mars",
+      "Le 17 mars"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La piscine est fermée jusqu’au 17 mars et les cours « reprendront le lundi 18 mars ».",
+    "explanation_en": "The pool is closed until 17 March and lessons ‘will resume on Monday 18 March’."
+  },
+  {
+    "id": "co-007",
+    "level": "A2",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Bonjour, j’ai une ordonnance pour ce médicament."
+      },
+      {
+        "speaker": "B",
+        "text": "Oui. Vous prenez un comprimé le matin et un le soir, pendant cinq jours."
+      },
+      {
+        "speaker": "A",
+        "text": "Avant ou après le repas ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Pendant le repas, c’est mieux."
+      }
+    ],
+    "question": "Quand faut-il prendre le médicament ?",
+    "options_fr": [
+      "Le soir seulement, après le repas",
+      "Le matin seulement, avant le repas",
+      "Trois fois par jour, pendant cinq jours",
+      "Matin et soir, pendant le repas"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le pharmacien dit : un comprimé « le matin et un le soir », et « pendant le repas ».",
+    "explanation_en": "The pharmacist says one tablet ‘in the morning and one in the evening’, ‘with the meal’."
+  },
+  {
+    "id": "co-008",
+    "level": "A2",
+    "kind": "Conversation téléphonique",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Allô, bonjour, je vous appelle pour l’appartement à louer. Il est toujours disponible ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Oui. C’est un deux pièces au troisième étage, sans ascenseur. Le loyer est de 650 euros."
+      },
+      {
+        "speaker": "A",
+        "text": "Je peux le visiter mardi ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Mardi, non, mais mercredi à 18 h, c’est possible."
+      }
+    ],
+    "question": "Quand la personne peut-elle visiter l’appartement ?",
+    "options_fr": [
+      "Jeudi à 18 h",
+      "Mercredi à 18 h",
+      "Mardi à 18 h",
+      "Mardi matin"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le propriétaire refuse mardi et propose « mercredi à 18 h ».",
+    "explanation_en": "The landlord says Tuesday is not possible and offers ‘Wednesday at 6 pm’."
+  },
+  {
+    "id": "co-009",
+    "level": "A2",
+    "kind": "Annonce",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Attention : à cause du marché, le bus numéro 12 ne s’arrête pas place de la République ce dimanche. Merci d’utiliser l’arrêt Hôtel de Ville, à 200 mètres."
+      }
+    ],
+    "question": "Quel arrêt faut-il utiliser dimanche ?",
+    "options_fr": [
+      "L’arrêt Hôtel de Ville",
+      "L’arrêt de la gare",
+      "L’arrêt du marché",
+      "L’arrêt Place de la République"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "L’annonce demande d’« utiliser l’arrêt Hôtel de Ville » car le bus ne s’arrête pas place de la République.",
+    "explanation_en": "The announcement asks passengers to ‘use the Hôtel de Ville stop’ because the bus will not stop at Place de la République."
+  },
+  {
+    "id": "co-010",
+    "level": "A2",
+    "kind": "Message vocal",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Bonjour, ici l’école Jules Ferry. Demain, votre fille va au musée avec sa classe. Elle doit apporter un pique-nique et une bouteille d’eau. Le retour est prévu à 16 h 30."
+      }
+    ],
+    "question": "Qu’est-ce que l’enfant doit apporter ?",
+    "options_fr": [
+      "Un livre et un stylo",
+      "De l’argent pour le musée",
+      "Un pique-nique et de l’eau",
+      "Un goûter et un manteau"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "L’école dit : « Elle doit apporter un pique-nique et une bouteille d’eau ».",
+    "explanation_en": "The school says: ‘She must bring a packed lunch and a bottle of water’."
+  },
+  {
+    "id": "co-011",
+    "level": "A2",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Bonjour, je voudrais envoyer ce colis en Angleterre."
+      },
+      {
+        "speaker": "B",
+        "text": "D’accord. Il pèse deux kilos, ça fait 24 euros. Il arrivera dans quatre ou cinq jours."
+      },
+      {
+        "speaker": "A",
+        "text": "Très bien, je paie par carte."
+      }
+    ],
+    "question": "En combien de temps le colis arrivera-t-il ?",
+    "options_fr": [
+      "En deux jours",
+      "En quatre ou cinq jours",
+      "En vingt-quatre heures",
+      "En une semaine"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "L’employé dit : « Il arrivera dans quatre ou cinq jours ». Le nombre 24 correspond au prix.",
+    "explanation_en": "The clerk says: ‘It will arrive in four or five days’. The figure 24 is the price."
+  },
+  {
+    "id": "co-012",
+    "level": "A2",
+    "kind": "Annonce",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Votre attention, s’il vous plaît. La station Gambetta est fermée aujourd’hui de 10 h à 15 h. Les voyageurs sont invités à descendre à la station suivante, Pyrénées."
+      }
+    ],
+    "question": "Que doivent faire les voyageurs pour Gambetta ?",
+    "options_fr": [
+      "Changer de ligne",
+      "Attendre 15 h dans le métro",
+      "Prendre un bus de remplacement",
+      "Descendre à la station suivante"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "L’annonce invite les voyageurs « à descendre à la station suivante ».",
+    "explanation_en": "Passengers are asked ‘to get off at the next station’."
+  },
+  {
+    "id": "co-013",
+    "level": "B1",
+    "kind": "Annonce",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Mesdames et messieurs, en raison d’un incident technique, le train de 9 h 12 à destination de Tours est supprimé. Les voyageurs munis d’un billet pour ce train peuvent prendre le train suivant, à 10 h 05, sans changer leur billet. Un car de remplacement partira également à 9 h 40 devant la gare, uniquement pour Blois et Amboise. Pour toute information, adressez-vous au guichet ou aux agents en gilet rouge. Nous vous prions de nous excuser pour la gêne occasionnée."
+      }
+    ],
+    "question": "Un voyageur va à Tours. Que peut-il faire avec son billet ?",
+    "options_fr": [
+      "Obligatoirement échanger son billet au guichet",
+      "Prendre le train de 10 h 05 sans changer son billet",
+      "Attendre le train de 9 h 12, qui est retardé",
+      "Prendre le car de 9 h 40"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Les voyageurs « peuvent prendre le train suivant, à 10 h 05, sans changer leur billet ». Le car va seulement à Blois et Amboise.",
+    "explanation_en": "Passengers ‘can take the next train, at 10:05, without changing their ticket’. The coach only serves Blois and Amboise."
+  },
+  {
+    "id": "co-014",
+    "level": "B1",
+    "kind": "Message vocal",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Bonjour, ici la Caisse d’allocations familiales. Nous avons bien reçu votre demande d’aide au logement, mais il manque un document : votre dernier avis d’impôt. Vous pouvez le déposer directement sur votre espace en ligne, dans la rubrique « Mes démarches ». Attention : sans ce document dans un délai de quinze jours, votre dossier sera mis en attente. Si vous avez des questions, vous pouvez aussi prendre rendez-vous dans notre agence, du lundi au vendredi. Bonne journée."
+      }
+    ],
+    "question": "Quel est le problème avec le dossier ?",
+    "options_fr": [
+      "Le délai de quinze jours est déjà dépassé",
+      "Il faut obligatoirement venir à l’agence",
+      "Le dossier a été refusé",
+      "Il manque l’avis d’impôt"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le message dit : « il manque un document : votre dernier avis d’impôt ». Le rendez-vous en agence est seulement une possibilité.",
+    "explanation_en": "The message says ‘a document is missing: your latest tax notice’. Going to the office is only an option."
+  },
+  {
+    "id": "co-015",
+    "level": "B1",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Bonsoir, excusez-moi de vous déranger. J’habite juste en dessous."
+      },
+      {
+        "speaker": "B",
+        "text": "Ah, bonsoir. Il y a un problème ?"
+      },
+      {
+        "speaker": "A",
+        "text": "Eh bien, depuis quelques jours, j’ai une tache d’eau au plafond de ma salle de bains. Je me demandais si vous aviez une fuite."
+      },
+      {
+        "speaker": "B",
+        "text": "Ah, mince ! Je n’ai rien remarqué, mais c’est possible : ma machine à laver fait un drôle de bruit."
+      },
+      {
+        "speaker": "A",
+        "text": "Vous pourriez prévenir votre assurance ? Moi, j’ai déjà appelé la mienne."
+      },
+      {
+        "speaker": "B",
+        "text": "Oui, bien sûr. Et je vais appeler un plombier demain matin."
+      }
+    ],
+    "question": "Pourquoi la voisine vient-elle frapper à la porte ?",
+    "options_fr": [
+      "Parce qu’elle a une tache d’eau au plafond",
+      "Pour demander le numéro d’un plombier",
+      "Pour parler de leur assurance commune",
+      "Pour se plaindre du bruit de la machine à laver"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Elle explique qu’elle a « une tache d’eau au plafond » de sa salle de bains et pense à une fuite chez son voisin.",
+    "explanation_en": "She explains she has ‘a water stain on the ceiling’ of her bathroom and suspects a leak upstairs."
+  },
+  {
+    "id": "co-016",
+    "level": "B1",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Et maintenant, les informations pratiques. Le marché de Noël ouvre ses portes ce vendredi sur la place du centre-ville. Il sera ouvert tous les jours de 11 h à 20 h, et jusqu’à 22 h le samedi. Cette année, une quarantaine d’exposants sont attendus, surtout des artisans de la région. Bonne nouvelle pour les familles : la patinoire installée à côté du marché sera gratuite pour les enfants de moins de douze ans. Attention, le stationnement sera interdit autour de la place pendant toute la durée de l’événement."
+      }
+    ],
+    "question": "Qu’est-ce qui est gratuit ?",
+    "options_fr": [
+      "Le stationnement autour de la place",
+      "L’entrée du marché le samedi soir",
+      "La patinoire pour les moins de douze ans",
+      "Les ateliers des artisans"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Le présentateur annonce que « la patinoire […] sera gratuite pour les enfants de moins de douze ans ».",
+    "explanation_en": "The presenter says ‘the ice rink […] will be free for children under twelve’."
+  },
+  {
+    "id": "co-017",
+    "level": "B1",
+    "kind": "Conversation téléphonique",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Bonjour, je vous appelle parce que ma connexion internet ne fonctionne plus depuis hier soir."
+      },
+      {
+        "speaker": "B",
+        "text": "D’accord. Vous avez essayé de redémarrer votre box ?"
+      },
+      {
+        "speaker": "A",
+        "text": "Oui, deux fois, mais le voyant reste rouge."
+      },
+      {
+        "speaker": "B",
+        "text": "Je vois. Il y a des travaux dans votre quartier en ce moment, ça vient sûrement de là. Normalement, tout devrait revenir d’ici demain midi."
+      },
+      {
+        "speaker": "A",
+        "text": "Et si ça ne marche toujours pas ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Alors rappelez-nous, et nous enverrons un technicien chez vous, sans frais."
+      }
+    ],
+    "question": "Selon le conseiller, d’où vient probablement le problème ?",
+    "options_fr": [
+      "D’une box défectueuse",
+      "D’une facture impayée",
+      "Des travaux dans le quartier",
+      "D’une mauvaise installation du technicien"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Le conseiller dit : « Il y a des travaux dans votre quartier […], ça vient sûrement de là ».",
+    "explanation_en": "The adviser says: ‘There’s work going on in your area […], that’s probably the cause’."
+  },
+  {
+    "id": "co-018",
+    "level": "B1",
+    "kind": "Annonce",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "La médiathèque municipale vous informe de ses horaires d’été. Du premier juillet au trente et un août, elle sera ouverte du mardi au samedi, de 10 h à 13 h et de 14 h à 18 h. Elle sera fermée les lundis et les dimanches, ainsi que la semaine du 15 août. Pendant l’été, vous pourrez emprunter jusqu’à quinze documents pour une durée de six semaines, au lieu de trois semaines habituellement. Les retours restent possibles à tout moment grâce à la boîte extérieure."
+      }
+    ],
+    "question": "Qu’est-ce qui change pendant l’été pour les emprunts ?",
+    "options_fr": [
+      "On peut garder les documents six semaines",
+      "On ne peut plus rendre les documents le dimanche",
+      "On peut emprunter seulement trois documents",
+      "Les emprunts sont limités à quinze jours"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "On peut emprunter « pour une durée de six semaines, au lieu de trois semaines habituellement ». Les retours sont possibles à tout moment.",
+    "explanation_en": "Items can be borrowed ‘for six weeks, instead of the usual three weeks’. Returns are possible at any time."
+  },
+  {
+    "id": "co-019",
+    "level": "B1",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tu as vu le message de la direction ? La formation sur le nouveau logiciel est déplacée."
+      },
+      {
+        "speaker": "B",
+        "text": "Ah bon ? Elle n’était pas prévue lundi ?"
+      },
+      {
+        "speaker": "A",
+        "text": "Si, mais le formateur est malade. Elle aura lieu jeudi prochain, toute la journée, dans la salle de réunion du deuxième étage."
+      },
+      {
+        "speaker": "B",
+        "text": "Toute la journée ? Mais jeudi, j’ai rendez-vous avec un client à 14 h."
+      },
+      {
+        "speaker": "A",
+        "text": "Tu devrais en parler à Sophie, c’est elle qui organise. Il y aura peut-être une deuxième session."
+      }
+    ],
+    "question": "Pourquoi la formation est-elle déplacée ?",
+    "options_fr": [
+      "Un client vient lundi",
+      "Sophie est absente",
+      "La salle de réunion n’est pas libre",
+      "Le formateur est malade"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "La collègue explique : « le formateur est malade ».",
+    "explanation_en": "The colleague explains: ‘the trainer is ill’."
+  },
+  {
+    "id": "co-020",
+    "level": "B1",
+    "kind": "Message vocal",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Bonjour madame, c’est le garage Moreau. Je vous appelle au sujet de votre voiture. Nous avons fait la révision, et tout est en ordre, sauf les pneus avant, qui sont assez usés. Je vous conseille de les changer avant l’hiver. Si vous êtes d’accord, je peux le faire tout de suite, ça vous coûterait 180 euros en plus. Sinon, vous pouvez récupérer la voiture dès 17 h aujourd’hui. Rappelez-moi pour me dire ce que vous préférez."
+      }
+    ],
+    "question": "Pourquoi le garagiste appelle-t-il ?",
+    "options_fr": [
+      "Pour demander le paiement de la révision",
+      "Pour proposer de changer les pneus avant",
+      "Pour annoncer une panne grave",
+      "Pour dire que la voiture ne sera pas prête aujourd’hui"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "La révision est bonne, mais les pneus avant sont usés et il propose de les changer « tout de suite » pour 180 euros.",
+    "explanation_en": "The service went fine, but the front tyres are worn and he offers to replace them ‘straight away’ for 180 euros."
+  },
+  {
+    "id": "co-021",
+    "level": "B1",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Bulletin de la mi-journée. Le département est placé en vigilance orange canicule à partir de demain. Les températures devraient atteindre 38 degrés l’après-midi. Les autorités rappellent quelques conseils : buvez régulièrement de l’eau, évitez de sortir entre 12 h et 16 h, et prenez des nouvelles des personnes âgées de votre entourage. La mairie ouvre par ailleurs deux salles rafraîchies, à la maison des associations et à la médiathèque, accessibles gratuitement de 11 h à 19 h."
+      }
+    ],
+    "question": "Que propose la mairie ?",
+    "options_fr": [
+      "D’ouvrir deux salles rafraîchies",
+      "D’appeler toutes les personnes âgées",
+      "De distribuer des bouteilles d’eau",
+      "De fermer les écoles l’après-midi"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La mairie « ouvre deux salles rafraîchies », accessibles gratuitement. Boire de l’eau et appeler les personnes âgées sont des conseils aux habitants.",
+    "explanation_en": "The town hall ‘is opening two cooled rooms’, free of charge. Drinking water and checking on elderly people are advice to residents."
+  },
+  {
+    "id": "co-022",
+    "level": "B1",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Bonjour, je voudrais renouveler ma carte d’identité."
+      },
+      {
+        "speaker": "B",
+        "text": "Vous avez pris rendez-vous ? Ici, c’est uniquement sur rendez-vous."
+      },
+      {
+        "speaker": "A",
+        "text": "Ah non, je ne savais pas."
+      },
+      {
+        "speaker": "B",
+        "text": "Ce n’est pas grave. Vous pouvez réserver sur le site de la mairie ou par téléphone. En ce moment, il faut compter environ trois semaines d’attente."
+      },
+      {
+        "speaker": "A",
+        "text": "Trois semaines ! Et je dois apporter quoi ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Votre ancienne carte, une photo récente et un justificatif de domicile de moins de trois mois. Et faites d’abord la pré-demande en ligne, ça vous fera gagner du temps."
+      }
+    ],
+    "question": "Qu’est-ce que l’employée conseille de faire d’abord ?",
+    "options_fr": [
+      "Faire des photos à la mairie",
+      "Venir sans rendez-vous tôt le matin",
+      "La pré-demande en ligne",
+      "Appeler la préfecture"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Elle dit : « faites d’abord la pré-demande en ligne, ça vous fera gagner du temps ».",
+    "explanation_en": "She says: ‘do the online pre-application first, it’ll save you time’."
+  },
+  {
+    "id": "co-023",
+    "level": "B1",
+    "kind": "Annonce",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Le musée fermera ses portes dans trente minutes. Nous informons nos visiteurs que les salles du deuxième étage sont déjà fermées. La boutique reste ouverte jusqu’à la fermeture du musée, à 18 h. Nous vous rappelons que l’entrée est gratuite pour tous le premier dimanche de chaque mois, et que l’exposition temporaire consacrée aux impressionnistes se termine le 30 juin. Merci de votre visite et à bientôt."
+      }
+    ],
+    "question": "Quelle information est donnée sur l’exposition temporaire ?",
+    "options_fr": [
+      "Elle est gratuite le premier dimanche",
+      "Elle se termine le 30 juin",
+      "Elle se trouve au deuxième étage",
+      "Elle ferme dans trente minutes"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "L’annonce précise que l’exposition sur les impressionnistes « se termine le 30 juin ». La gratuité concerne l’entrée du musée.",
+    "explanation_en": "The announcement says the Impressionist exhibition ‘ends on 30 June’. Free entry refers to the museum in general."
+  },
+  {
+    "id": "co-024",
+    "level": "B1",
+    "kind": "Conversation téléphonique",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Restaurant Le Tilleul, bonjour."
+      },
+      {
+        "speaker": "B",
+        "text": "Bonjour, je voudrais réserver une table pour samedi soir, pour huit personnes."
+      },
+      {
+        "speaker": "A",
+        "text": "Samedi soir, nous sommes presque complets. J’ai encore une table à 19 h, ou alors à 21 h 30."
+      },
+      {
+        "speaker": "B",
+        "text": "19 h, c’est un peu tôt, mais 21 h 30, c’est trop tard pour les enfants. Bon, on va prendre 19 h."
+      },
+      {
+        "speaker": "A",
+        "text": "Très bien. Pour un groupe de huit, je vous demanderai de choisir le menu à l’avance. Je vous envoie la carte par courriel."
+      },
+      {
+        "speaker": "B",
+        "text": "Parfait, merci."
+      }
+    ],
+    "question": "Pourquoi la cliente choisit-elle 19 h ?",
+    "options_fr": [
+      "Parce que le menu est moins cher à 19 h",
+      "Parce que le restaurant ferme à 21 h 30",
+      "Parce qu’elle aime dîner tôt",
+      "Parce que 21 h 30 est trop tard pour les enfants"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Elle trouve 19 h « un peu tôt », mais « 21 h 30, c’est trop tard pour les enfants ».",
+    "explanation_en": "She finds 7 pm ‘a bit early’, but ‘9.30 pm is too late for the children’."
+  },
+  {
+    "id": "co-025",
+    "level": "B1",
+    "kind": "Message vocal",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Bonjour à tous, c’est Karim, l’entraîneur du club de basket. Petit changement pour cette semaine : l’entraînement de mercredi aura lieu au gymnase Pasteur et non au gymnase habituel, qui est réservé pour un tournoi. L’horaire ne change pas, de 18 h à 19 h 30. Par contre, pensez à apporter des baskets propres, c’est obligatoire là-bas. Et je rappelle à ceux qui ne l’ont pas encore fait qu’il faut rendre le certificat médical avant la fin du mois. Merci et à mercredi !"
+      }
+    ],
+    "question": "Qu’est-ce qui change cette semaine ?",
+    "options_fr": [
+      "L’entraîneur",
+      "Le lieu de l’entraînement",
+      "L’horaire de l’entraînement",
+      "Le jour de l’entraînement"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "L’entraînement aura lieu « au gymnase Pasteur et non au gymnase habituel » ; « l’horaire ne change pas ».",
+    "explanation_en": "Training will be held ‘at the Pasteur sports hall, not the usual one’; ‘the time doesn’t change’."
+  },
+  {
+    "id": "co-026",
+    "level": "B1",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Bonjour, j’ai acheté cet aspirateur la semaine dernière, mais il ne fonctionne déjà plus."
+      },
+      {
+        "speaker": "B",
+        "text": "Vous avez le ticket de caisse ?"
+      },
+      {
+        "speaker": "A",
+        "text": "Oui, le voici."
+      },
+      {
+        "speaker": "B",
+        "text": "Alors, vous avez deux possibilités : on peut l’envoyer en réparation, ça prend environ trois semaines, ou bien je vous l’échange tout de suite contre le même modèle."
+      },
+      {
+        "speaker": "A",
+        "text": "Je préfère l’échange, je ne peux pas attendre trois semaines. Et un remboursement, ce n’est pas possible ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Non, désolée. Pour un produit défectueux, nous proposons seulement la réparation ou l’échange."
+      }
+    ],
+    "question": "Qu’est-ce que le client va obtenir ?",
+    "options_fr": [
+      "Un bon d’achat",
+      "Une réparation en trois semaines",
+      "Un remboursement",
+      "Un aspirateur neuf identique"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le client choisit « l’échange » contre « le même modèle » ; le remboursement est refusé.",
+    "explanation_en": "The customer chooses ‘the exchange’ for ‘the same model’; a refund is not possible."
+  },
+  {
+    "id": "co-027",
+    "level": "B1",
+    "kind": "Annonce",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Mesdames et messieurs, bienvenue à bord de ce train à grande vitesse à destination de Marseille. Nous desservirons Lyon Part-Dieu, Avignon et Aix-en-Provence. La voiture-bar se trouve en voiture 4 ; vous pourrez y acheter des boissons et des repas chauds jusqu’à 21 h. Nous vous rappelons que les bagages ne doivent pas être laissés dans les couloirs. Notre arrivée à Marseille est prévue à 22 h 15. Nous vous souhaitons un agréable voyage."
+      }
+    ],
+    "question": "Jusqu’à quelle heure peut-on acheter un repas ?",
+    "options_fr": [
+      "21 h",
+      "21 h 30",
+      "22 h 15",
+      "20 h"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "On peut acheter des repas chauds « jusqu’à 21 h ». 22 h 15 est l’heure d’arrivée.",
+    "explanation_en": "Hot meals are available ‘until 9 pm’. 22:15 is the arrival time."
+  },
+  {
+    "id": "co-028",
+    "level": "B1",
+    "kind": "Message vocal",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Bonjour monsieur, c’est madame Lefèvre, votre propriétaire. Je vous appelle pour vous prévenir que le chauffagiste passera faire l’entretien annuel de la chaudière mardi prochain, entre 9 h et 12 h. Si vous n’êtes pas disponible, vous pouvez laisser une clé à la gardienne, je l’ai déjà prévenue. Sinon, appelez-moi avant vendredi pour qu’on trouve une autre date. Merci beaucoup, bonne journée."
+      }
+    ],
+    "question": "Que peut faire le locataire s’il n’est pas là mardi ?",
+    "options_fr": [
+      "Appeler directement le chauffagiste",
+      "Laisser la porte ouverte",
+      "Laisser une clé à la gardienne",
+      "Reporter l’entretien à vendredi"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "La propriétaire dit : « vous pouvez laisser une clé à la gardienne ». Vendredi est la date limite pour la rappeler.",
+    "explanation_en": "The landlady says: ‘you can leave a key with the caretaker’. Friday is the deadline for calling her back."
+  },
+  {
+    "id": "co-029",
+    "level": "B1",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Dans l’actualité locale, la nouvelle piste cyclable qui relie la gare au campus universitaire sera inaugurée samedi. Longue de quatre kilomètres, elle permettra aux étudiants de rejoindre leurs cours en un quart d’heure environ. Les travaux, commencés il y a un an, ont pris trois mois de retard à cause du mauvais temps de cet hiver. Pour fêter l’ouverture, la ville organise une balade à vélo, avec un départ à 10 h devant la gare. Des vélos pourront être prêtés gratuitement sur place."
+      }
+    ],
+    "question": "Pourquoi les travaux ont-ils pris du retard ?",
+    "options_fr": [
+      "À cause d’un manque d’argent",
+      "À cause des étudiants",
+      "À cause du mauvais temps",
+      "À cause d’une grève"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Les travaux ont pris du retard « à cause du mauvais temps de cet hiver ».",
+    "explanation_en": "The works were delayed ‘because of the bad weather this winter’."
+  },
+  {
+    "id": "co-030",
+    "level": "B1",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Alors, qu’est-ce qui vous amène ?"
+      },
+      {
+        "speaker": "B",
+        "text": "J’ai mal à la gorge depuis trois jours, et cette nuit, j’ai eu de la fièvre."
+      },
+      {
+        "speaker": "A",
+        "text": "Voyons… Ce n’est pas grave, c’est une angine virale. Dans ce cas, les antibiotiques ne servent à rien. Je vous prescris du paracétamol pour la fièvre et la douleur. Reposez-vous et buvez beaucoup."
+      },
+      {
+        "speaker": "B",
+        "text": "Je dois arrêter de travailler ?"
+      },
+      {
+        "speaker": "A",
+        "text": "Je vous fais un arrêt de deux jours. Si la fièvre dure plus de trois jours, revenez me voir."
+      }
+    ],
+    "question": "Que dit le médecin sur les antibiotiques ?",
+    "options_fr": [
+      "Ils sont inutiles dans ce cas",
+      "Il faut en prendre si la fièvre continue",
+      "Il en prescrit avec le paracétamol",
+      "Il faut en prendre pendant trois jours"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le médecin dit : « les antibiotiques ne servent à rien » pour une angine virale.",
+    "explanation_en": "The doctor says ‘antibiotics are no use’ for a viral throat infection."
+  },
+  {
+    "id": "co-031",
+    "level": "B1",
+    "kind": "Annonce",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Information aux habitants du quartier des Lilas : la collecte des déchets change à partir du lundi 6 janvier. Les ordures ménagères seront ramassées le lundi et le jeudi, et non plus le mardi et le vendredi. La collecte des emballages, dans les bacs jaunes, aura lieu le mercredi, une semaine sur deux. Nous vous demandons de sortir vos bacs la veille au soir, après 19 h. Un calendrier détaillé sera distribué dans vos boîtes aux lettres."
+      }
+    ],
+    "question": "Quand faut-il sortir les bacs ?",
+    "options_fr": [
+      "Le matin même, avant 7 h",
+      "Le mardi et le vendredi",
+      "Le mercredi soir uniquement",
+      "La veille au soir, après 19 h"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "L’annonce demande de « sortir vos bacs la veille au soir, après 19 h ».",
+    "explanation_en": "Residents are asked to ‘put the bins out the evening before, after 7 pm’."
+  },
+  {
+    "id": "co-032",
+    "level": "B1",
+    "kind": "Conversation téléphonique",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Assurance maladie, bonjour, que puis-je pour vous ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Bonjour, j’ai perdu ma carte Vitale. Comment je fais pour en avoir une nouvelle ?"
+      },
+      {
+        "speaker": "A",
+        "text": "Vous devez d’abord déclarer la perte sur votre compte en ligne, puis commander une nouvelle carte. Il faudra envoyer une photo d’identité et la copie d’une pièce d’identité."
+      },
+      {
+        "speaker": "B",
+        "text": "Et en attendant, comment je fais chez le médecin ?"
+      },
+      {
+        "speaker": "A",
+        "text": "Vous pouvez télécharger une attestation de droits sur votre compte. Le médecin l’utilisera à la place de la carte. La nouvelle carte arrive en général en deux à trois semaines."
+      }
+    ],
+    "question": "Que peut utiliser la personne en attendant sa nouvelle carte ?",
+    "options_fr": [
+      "Une ordonnance du médecin",
+      "Une attestation de droits",
+      "Une photo d’identité",
+      "La copie de son passeport"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "La conseillère explique qu’on peut « télécharger une attestation de droits » que le médecin utilisera « à la place de la carte ».",
+    "explanation_en": "The adviser explains you can ‘download a certificate of entitlement’ that the doctor will use ‘instead of the card’."
+  },
+  {
+    "id": "co-033",
+    "level": "B1",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Dis donc, tu viens toujours en voiture au bureau ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Oui, mais ça me coûte de plus en plus cher en essence."
+      },
+      {
+        "speaker": "A",
+        "text": "Moi aussi. On habite dans le même quartier, on pourrait faire du covoiturage !"
+      },
+      {
+        "speaker": "B",
+        "text": "Bonne idée. Mais moi, je commence à 8 h, et toi ?"
+      },
+      {
+        "speaker": "A",
+        "text": "Moi à 8 h 30, mais je peux arriver plus tôt, ça ne me dérange pas. On alterne : une semaine ta voiture, une semaine la mienne ?"
+      },
+      {
+        "speaker": "B",
+        "text": "D’accord. On commence lundi avec la mienne."
+      }
+    ],
+    "question": "Qu’est-ce que les deux collègues décident ?",
+    "options_fr": [
+      "De partager une voiture en changeant chaque semaine",
+      "D’utiliser toujours la même voiture",
+      "De prendre le bus ensemble",
+      "De commencer tous les deux à 8 h 30"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Ils décident de faire du covoiturage : « une semaine ta voiture, une semaine la mienne ».",
+    "explanation_en": "They decide to car-share: ‘one week your car, one week mine’."
+  },
+  {
+    "id": "co-034",
+    "level": "B1",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Vous venez de remporter le prix de la meilleure baguette du département. Qu’est-ce qui fait la différence ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Je crois que c’est le temps. Ma pâte repose toute une nuit au frais, au moins quinze heures. Ça donne plus de goût et une mie plus légère."
+      },
+      {
+        "speaker": "A",
+        "text": "Et la farine ?"
+      },
+      {
+        "speaker": "B",
+        "text": "J’utilise la farine d’un moulin à trente kilomètres d’ici. C’est important pour moi de travailler avec des producteurs locaux."
+      },
+      {
+        "speaker": "A",
+        "text": "Ce prix va changer quelque chose pour vous ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Sûrement plus de clients ! On a déjà dû embaucher un apprenti."
+      }
+    ],
+    "question": "Selon le boulanger, quel est le secret de sa baguette ?",
+    "options_fr": [
+      "Un four tout neuf",
+      "Une farine importée de l’étranger",
+      "Le long temps de repos de la pâte",
+      "L’aide de son apprenti"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Il dit : « Je crois que c’est le temps. Ma pâte repose toute une nuit […] au moins quinze heures ».",
+    "explanation_en": "He says: ‘I think it’s time. My dough rests overnight […] at least fifteen hours’."
+  },
+  {
+    "id": "co-035",
+    "level": "B2",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Votre entreprise a décidé de limiter le télétravail à un jour par semaine. Pourquoi ce choix ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ce n’est pas une question de confiance, je tiens à le dire. Pendant deux ans, nos équipes ont prouvé qu’elles travaillaient très bien à distance. Mais nous avons constaté que les nouveaux salariés avaient beaucoup de mal à s’intégrer. Ils n’apprenaient pas les habitudes de la maison, ils n’osaient pas poser de questions par messagerie. Et puis, honnêtement, les idées nouvelles naissent souvent autour d’un café, pas pendant une visioconférence."
+      },
+      {
+        "speaker": "A",
+        "text": "Certains salariés parlent quand même d’un retour en arrière."
+      },
+      {
+        "speaker": "B",
+        "text": "Je les comprends, surtout ceux qui habitent loin. C’est pour ça que nous allons rembourser une plus grande partie de leurs frais de transport et proposer des horaires plus souples."
+      }
+    ],
+    "question": "Quelle est la principale raison de cette décision, selon la directrice ?",
+    "options_fr": [
+      "Le coût trop élevé des frais de transport",
+      "Les difficultés d’intégration des nouveaux salariés",
+      "Une baisse de la productivité à distance",
+      "Un manque de confiance envers les équipes"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Elle insiste sur le fait que « les nouveaux salariés avaient beaucoup de mal à s’intégrer ». Elle dit au contraire que les équipes travaillaient bien à distance et que ce n’est pas une question de confiance.",
+    "explanation_en": "She stresses that ‘new employees were struggling to fit in’. She actually says teams worked well remotely and that it is not about trust."
+  },
+  {
+    "id": "co-036",
+    "level": "B2",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "On en parle beaucoup : les magasins de vente en vrac, qui avaient connu un véritable succès il y a quelques années, ferment les uns après les autres. Faut-il y voir la fin d’une mode ? Pas si vite. D’abord, beaucoup de ces boutiques avaient ouvert trop rapidement, sans étude sérieuse de leur clientèle. Ensuite, l’inflation a poussé de nombreux ménages à faire des économies, et le vrac a souffert d’une image de produit cher, ce qui n’est d’ailleurs pas toujours justifié. Enfin, et c’est peut-être le plus important, les grandes surfaces ont elles-mêmes installé des rayons vrac. Autrement dit, la pratique ne disparaît pas : elle change simplement de lieu. Les petits commerçants qui résistent sont ceux qui ont su créer un lien avec leur quartier, en proposant des ateliers ou des conseils."
+      }
+    ],
+    "question": "Quelle est la conclusion du chroniqueur ?",
+    "options_fr": [
+      "Le vrac était une mode qui est maintenant terminée",
+      "Les petits commerçants doivent baisser leurs prix pour survivre",
+      "Le vrac est réellement trop cher pour les ménages",
+      "Le vrac ne disparaît pas, il se déplace vers les grandes surfaces"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Il conclut : « la pratique ne disparaît pas : elle change simplement de lieu », puisque les grandes surfaces ont installé des rayons vrac.",
+    "explanation_en": "He concludes that ‘the practice isn’t disappearing: it’s simply moving’, since supermarkets have set up their own loose-goods aisles."
+  },
+  {
+    "id": "co-037",
+    "level": "B2",
+    "kind": "Débat",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Je comprends l’idée, mais pour nous, commerçants, c’est un vrai risque. Une bonne partie de nos clients viennent des villages autour, et il n’y a pas de bus le samedi. S’ils ne peuvent plus se garer, ils iront au centre commercial."
+      },
+      {
+        "speaker": "B",
+        "text": "Je ne suis pas d’accord. Les piétons et les cyclistes dépensent moins à chaque visite, c’est vrai, mais ils reviennent beaucoup plus souvent. Au final, ils dépensent plus."
+      },
+      {
+        "speaker": "A",
+        "text": "Peut-être dans une grande ville. Ici, la situation est différente."
+      },
+      {
+        "speaker": "B",
+        "text": "C’est pour ça qu’on propose aussi des parkings relais gratuits à l’entrée de la ville, avec une navette toutes les dix minutes."
+      },
+      {
+        "speaker": "A",
+        "text": "Si la navette existe vraiment, et pas seulement sur le papier, alors là, je veux bien en discuter."
+      }
+    ],
+    "question": "Quelle est finalement l’attitude de la commerçante sur le centre-ville sans voitures le samedi ?",
+    "options_fr": [
+      "Elle est prête à en discuter si une navette est réellement mise en place",
+      "Elle soutient le projet sans réserve",
+      "Elle reste totalement opposée au projet",
+      "Elle reconnaît que les cyclistes dépensent plus que les automobilistes"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Elle finit par dire : « Si la navette existe vraiment […], je veux bien en discuter ». Elle n’accepte pas l’argument sur les dépenses des cyclistes.",
+    "explanation_en": "She ends by saying: ‘If the shuttle really exists […], I’m willing to discuss it’. She does not accept the argument about cyclists’ spending."
+  },
+  {
+    "id": "co-038",
+    "level": "B2",
+    "kind": "Reportage",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Au pied des immeubles du quartier Saint-Jacques, une ancienne pelouse abandonnée est devenue un jardin partagé. Une trentaine de familles y cultivent tomates, courgettes et herbes aromatiques. Maryse, retraitée, est à l’origine du projet."
+      },
+      {
+        "speaker": "B",
+        "text": "Au départ, je voulais surtout avoir des légumes frais. Mais très vite, j’ai compris que le plus important, ce n’étaient pas les légumes. C’est que des gens qui se croisaient depuis vingt ans dans l’ascenseur sans se dire bonjour se parlent enfin. Les enfants viennent après l’école, les anciens leur expliquent comment planter."
+      },
+      {
+        "speaker": "A",
+        "text": "Tout n’a pas été simple, pourtant."
+      },
+      {
+        "speaker": "B",
+        "text": "Non. Le bailleur avait peur des conflits et des vols. Il a fallu six mois de réunions pour le convaincre. Et c’est vrai qu’on a eu quelques disputes pour l’arrosage ! Mais on a écrit une charte ensemble, et maintenant, ça fonctionne."
+      }
+    ],
+    "question": "Selon Maryse, quel est le principal intérêt du jardin ?",
+    "options_fr": [
+      "Rendre le quartier plus beau",
+      "Avoir des légumes frais à bas prix",
+      "Créer des liens entre les habitants",
+      "Occuper les enfants après l’école"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Elle dit que « le plus important, ce n’étaient pas les légumes », mais que des voisins qui s’ignoraient « se parlent enfin ».",
+    "explanation_en": "She says ‘the most important thing wasn’t the vegetables’, but that neighbours who ignored each other ‘are finally talking’."
+  },
+  {
+    "id": "co-039",
+    "level": "B2",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Docteur, vous avez choisi de vous installer dans une maison de santé plutôt que d’ouvrir votre propre cabinet. Pourquoi ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Pour plusieurs raisons. La première, c’est que je ne voulais pas travailler seule. Quand on a un doute sur un patient, pouvoir en parler immédiatement avec un collègue, un kinésithérapeute ou une infirmière, ça change tout. Ensuite, il y a la question administrative : ici, nous partageons une secrétaire, ce qui me libère beaucoup de temps pour les consultations."
+      },
+      {
+        "speaker": "A",
+        "text": "On dit souvent que les jeunes médecins ne veulent plus aller à la campagne."
+      },
+      {
+        "speaker": "B",
+        "text": "Je pense que c’est un cliché. Ce qui fait peur, ce n’est pas la campagne, c’est l’isolement et les journées de douze heures. Si on propose une organisation collective, beaucoup de jeunes sont prêts à venir. Moi, je suis la preuve que ça marche."
+      }
+    ],
+    "question": "D’après la médecin, qu’est-ce qui décourage les jeunes médecins ?",
+    "options_fr": [
+      "La vie à la campagne en elle-même",
+      "Le manque de secrétaires médicales",
+      "L’isolement et les journées trop longues",
+      "Une rémunération trop faible"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Elle dit : « Ce qui fait peur, ce n’est pas la campagne, c’est l’isolement et les journées de douze heures ».",
+    "explanation_en": "She says: ‘What puts people off isn’t the countryside, it’s isolation and twelve-hour days’."
+  },
+  {
+    "id": "co-040",
+    "level": "B2",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Acheter des vêtements d’occasion, c’était autrefois un peu honteux. Aujourd’hui, c’est presque devenu un réflexe, surtout chez les moins de trente-cinq ans. Les raisons sont multiples. Il y a bien sûr l’argument économique : un jean presque neuf à dix euros, qui dirait non ? Mais selon plusieurs enquêtes, la motivation écologique arrive désormais en tête, devant le prix. L’industrie textile est en effet l’une des plus polluantes au monde. Reste un paradoxe, que soulignent plusieurs sociologues : les applications de revente encouragent aussi à acheter davantage. On achète un pull en se disant qu’on pourra le revendre, et on finit par consommer autant qu’avant, voire plus. La seconde main n’est donc vraiment utile que si elle remplace l’achat neuf, et non si elle s’y ajoute."
+      }
+    ],
+    "question": "Quel paradoxe le chroniqueur souligne-t-il ?",
+    "options_fr": [
+      "La revente peut pousser à consommer davantage",
+      "Les jeunes achètent moins de vêtements qu’avant",
+      "L’industrie textile pollue de moins en moins",
+      "Les vêtements d’occasion coûtent plus cher que les neufs"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Il explique que « les applications de revente encouragent aussi à acheter davantage », car on achète en pensant pouvoir revendre.",
+    "explanation_en": "He explains that ‘resale apps also encourage people to buy more’, because people buy thinking they can sell later."
+  },
+  {
+    "id": "co-041",
+    "level": "B2",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Alors, c’est décidé, vous quittez Lyon ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Oui, on a trouvé une maison dans la Drôme, à quarante minutes de Valence."
+      },
+      {
+        "speaker": "A",
+        "text": "Je ne te voyais pas du tout à la campagne ! Et le travail ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Mon employeur accepte que je travaille trois jours par semaine à distance. Les deux autres jours, je prendrai le train. C’est long, mais je pourrai travailler pendant le trajet."
+      },
+      {
+        "speaker": "A",
+        "text": "Franchement, tu ne crains pas de t’ennuyer ? Plus de cinéma, plus de restaurants…"
+      },
+      {
+        "speaker": "B",
+        "text": "Tu sais, ces dernières années, on sortait de moins en moins. Ce qui nous manquait, c’était l’espace, un jardin pour les enfants. Et puis, le loyer ici nous prenait presque la moitié de nos revenus."
+      },
+      {
+        "speaker": "A",
+        "text": "Moi, je ne pourrais pas. Mais si vous êtes heureux, c’est l’essentiel."
+      }
+    ],
+    "question": "Quelle est l’attitude de l’ami face à ce projet ?",
+    "options_fr": [
+      "Il est complètement indifférent",
+      "Il est enthousiaste et veut faire la même chose",
+      "Il essaie de les convaincre de rester à Lyon",
+      "Il ne le ferait pas lui-même, mais il respecte leur choix"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Il dit : « Moi, je ne pourrais pas. Mais si vous êtes heureux, c’est l’essentiel ».",
+    "explanation_en": "He says: ‘I couldn’t do it myself. But if you’re happy, that’s what matters’."
+  },
+  {
+    "id": "co-042",
+    "level": "B2",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Votre école a interdit les téléphones portables, même pendant la récréation. Comment les parents ont-ils réagi ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Au début, certains étaient inquiets. Ils voulaient pouvoir joindre leur enfant à tout moment. Nous leur avons rappelé que le secrétariat est toujours joignable en cas d’urgence. Aujourd’hui, la grande majorité nous soutient."
+      },
+      {
+        "speaker": "A",
+        "text": "Et les élèves ?"
+      },
+      {
+        "speaker": "B",
+        "text": "C’est ce qui m’a le plus surprise. Je m’attendais à des protestations, mais beaucoup d’enfants nous disent qu’ils se sentent soulagés. Ils jouent de nouveau au ballon, ils se parlent. Il y a moins de disputes liées aux réseaux sociaux. Évidemment, l’école ne peut pas tout faire. Si l’enfant passe quatre heures devant un écran le soir, notre règle ne suffira pas. C’est pourquoi nous organisons des réunions avec les familles."
+      }
+    ],
+    "question": "Qu’est-ce qui a le plus surpris la directrice ?",
+    "options_fr": [
+      "Le soutien immédiat de tous les parents",
+      "La réaction positive des élèves",
+      "Les protestations des élèves",
+      "L’inquiétude de certains parents"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Elle s’attendait à des protestations, mais les enfants se disent « soulagés » : « C’est ce qui m’a le plus surprise ».",
+    "explanation_en": "She expected protests, but the children say they feel ‘relieved’: ‘That’s what surprised me most’."
+  },
+  {
+    "id": "co-043",
+    "level": "B2",
+    "kind": "Conversation téléphonique",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Bonjour, je vous appelle au sujet de ma dernière facture d’électricité. Elle est de 340 euros, alors que d’habitude je paie environ 90 euros par mois."
+      },
+      {
+        "speaker": "B",
+        "text": "Je comprends votre surprise. Je regarde votre dossier… Effectivement, il s’agit d’une facture de régularisation. Pendant plusieurs mois, vos mensualités étaient calculées sur une estimation, et votre consommation réelle a été plus élevée."
+      },
+      {
+        "speaker": "A",
+        "text": "Mais personne ne m’a prévenue ! Si j’avais su, j’aurais fait attention."
+      },
+      {
+        "speaker": "B",
+        "text": "Je vous comprends. Ce que je peux vous proposer, c’est d’étaler le paiement sur quatre mois, sans frais. Et j’ajuste vos mensualités pour éviter que ça se reproduise."
+      },
+      {
+        "speaker": "A",
+        "text": "Bon… Je ne suis pas ravie, mais d’accord pour l’étalement. Par contre, je voudrais que vous m’envoyiez le détail par écrit."
+      }
+    ],
+    "question": "Comment la cliente réagit-elle à la proposition du conseiller ?",
+    "options_fr": [
+      "Elle accepte sans enthousiasme et demande une confirmation écrite",
+      "Elle accepte avec soulagement et remercie le conseiller",
+      "Elle refuse et annonce qu’elle va changer de fournisseur",
+      "Elle exige le remboursement de la régularisation"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Elle dit : « Je ne suis pas ravie, mais d’accord pour l’étalement », et demande « le détail par écrit ».",
+    "explanation_en": "She says: ‘I’m not thrilled, but I agree to spreading the payment’, and asks for ‘the details in writing’."
+  },
+  {
+    "id": "co-044",
+    "level": "B2",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "La ville a annoncé que les musées municipaux seraient désormais gratuits pour tous, toute l’année. Une décision saluée par beaucoup, mais qui pose question. Les partisans de la gratuité rappellent que le prix d’entrée reste un obstacle pour les familles modestes. Pourtant, l’expérience d’autres villes invite à la prudence : la fréquentation augmente souvent au début, mais ce sont surtout les habitués, déjà amateurs de musées, qui viennent plus souvent. Les publics éloignés de la culture, eux, ne se déplacent pas davantage. Car le vrai frein n’est pas seulement l’argent : c’est aussi le sentiment que le musée « n’est pas pour soi ». La gratuité est donc une bonne chose, à condition qu’elle s’accompagne d’un travail de médiation : visites guidées dans les quartiers, partenariats avec les écoles et les associations."
+      }
+    ],
+    "question": "Quelle est la position de la chroniqueuse sur la gratuité des musées ?",
+    "options_fr": [
+      "C’est une mesure inutile qui ne profite à personne",
+      "Il faudrait faire payer davantage les habitués",
+      "C’est utile, mais insuffisant sans actions pour aller vers les nouveaux publics",
+      "C’est suffisant pour attirer tous les publics"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Elle conclut que la gratuité est « une bonne chose, à condition qu’elle s’accompagne d’un travail de médiation ».",
+    "explanation_en": "She concludes that free entry is ‘a good thing, provided it goes hand in hand with outreach work’."
+  },
+  {
+    "id": "co-045",
+    "level": "B2",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Vous vendez vos légumes directement aux consommateurs, à la ferme et sur les marchés. Est-ce que c’est rentable ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Oui, mais il faut être clair : ce n’est pas une solution miracle. Je gagne mieux ma vie qu’en vendant à la grande distribution, parce qu’il n’y a pas d’intermédiaire. En revanche, je travaille beaucoup plus. Le samedi, je suis au marché dès six heures du matin, et le soir je prépare les paniers. En fait, je fais trois métiers : agriculteur, commerçant et livreur."
+      },
+      {
+        "speaker": "A",
+        "text": "Vous le conseilleriez à un jeune qui s’installe ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Oui, mais pas seul. Ce qui m’a sauvé, c’est de m’associer avec deux autres producteurs. On partage le stand, les livraisons, et on propose une gamme plus large. Le client trouve tout au même endroit, et nous, on souffle un peu."
+      }
+    ],
+    "question": "Que conseille l’agriculteur aux jeunes qui s’installent ?",
+    "options_fr": [
+      "De travailler seul pour garder tous les bénéfices",
+      "De s’associer avec d’autres producteurs",
+      "De se spécialiser dans un seul produit",
+      "De vendre plutôt à la grande distribution"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Il répond : « Oui, mais pas seul. Ce qui m’a sauvé, c’est de m’associer avec deux autres producteurs ».",
+    "explanation_en": "He replies: ‘Yes, but not alone. What saved me was teaming up with two other producers’."
+  },
+  {
+    "id": "co-046",
+    "level": "B2",
+    "kind": "Débat",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Je vais être franche : ces trottinettes, je n’en peux plus. Elles sont garées n’importe comment, au milieu des trottoirs. La semaine dernière, une voisine de quatre-vingts ans a trébuché sur l’une d’elles."
+      },
+      {
+        "speaker": "B",
+        "text": "Je comprends tout à fait votre colère, et vous avez raison sur un point : le stationnement, aujourd’hui, c’est le désordre. Mais il ne faut pas jeter le bébé avec l’eau du bain. Ces trottinettes remplacent des milliers de petits trajets en voiture chaque jour."
+      },
+      {
+        "speaker": "A",
+        "text": "Remplacer la voiture ? Permettez-moi d’en douter. Ce sont surtout des gens qui auraient marché ou pris le bus."
+      },
+      {
+        "speaker": "B",
+        "text": "En partie, c’est vrai. C’est pourquoi nous proposons des emplacements obligatoires : si la trottinette n’est pas rendue au bon endroit, l’utilisateur continue de payer."
+      },
+      {
+        "speaker": "A",
+        "text": "Ce serait un début. Mais il faudrait aussi limiter la vitesse."
+      }
+    ],
+    "question": "Sur quel point les deux intervenants sont-ils d’accord ?",
+    "options_fr": [
+      "Les trottinettes remplacent beaucoup de trajets en voiture",
+      "Il faut interdire les trottinettes",
+      "La vitesse actuelle est acceptable",
+      "Le stationnement des trottinettes pose problème"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Son interlocuteur reconnaît : « vous avez raison sur un point : le stationnement, aujourd’hui, c’est le désordre ». Ils ne sont pas d’accord sur le remplacement de la voiture.",
+    "explanation_en": "The other speaker concedes: ‘you’re right on one point: parking is a mess at the moment’. They disagree about replacing car journeys."
+  },
+  {
+    "id": "co-047",
+    "level": "B2",
+    "kind": "Reportage",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Dans cette salle de la maison de quartier, on répare tout ce qui est cassé : grille-pain, vélos, lampes, vêtements. C’est le principe du café de la réparation, qui a lieu ici chaque premier samedi du mois. Jean-Marc, ancien électricien, est bénévole depuis trois ans."
+      },
+      {
+        "speaker": "B",
+        "text": "Les gens arrivent souvent en pensant qu’on va réparer à leur place. Mais ce n’est pas l’idée. On répare avec eux. On leur montre, on leur explique, et la prochaine fois, ils sauront peut-être le faire seuls. Pour moi, c’est ça le plus important : redonner aux gens confiance dans leurs propres mains."
+      },
+      {
+        "speaker": "A",
+        "text": "Et ça marche à tous les coups ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Non, environ deux objets sur trois repartent réparés. Certains appareils sont conçus pour ne pas être ouverts, avec des vis spéciales ou des pièces collées. Ça, ça me met en colère. Les fabricants devraient avoir l’obligation de vendre des pièces détachées pendant au moins dix ans."
+      }
+    ],
+    "question": "Qu’est-ce qui met Jean-Marc en colère ?",
+    "options_fr": [
+      "Le fait qu’un objet sur trois ne soit pas réparé",
+      "Les appareils conçus pour ne pas être réparés",
+      "Les gens qui veulent qu’on répare à leur place",
+      "Le manque de bénévoles"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Il parle des appareils « conçus pour ne pas être ouverts » et ajoute : « Ça, ça me met en colère ».",
+    "explanation_en": "He mentions appliances ‘designed not to be opened’ and adds: ‘That makes me angry’."
+  },
+  {
+    "id": "co-048",
+    "level": "B2",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Vous donnez des cours de français à des adultes étrangers depuis dix ans. Qu’est-ce qui a changé ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Le public, surtout. Au début, j’avais surtout des personnes qui n’étaient jamais allées à l’école. Aujourd’hui, beaucoup ont fait des études dans leur pays : il y a des ingénieurs, des infirmières… Leur difficulté, ce n’est pas d’apprendre, c’est de trouver le temps, entre le travail et les enfants."
+      },
+      {
+        "speaker": "A",
+        "text": "Comment vous adaptez-vous ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Nous avons ouvert des cours le soir et le samedi matin. Et surtout, nous partons de leur vie quotidienne : remplir un formulaire d’allocations familiales, parler au médecin, comprendre un bulletin scolaire. Apprendre la grammaire pour la grammaire, ça ne motive personne. En revanche, quand quelqu’un réussit à prendre seul un rendez-vous à la préfecture, c’est une victoire, et il revient la semaine suivante."
+      }
+    ],
+    "question": "Selon la bénévole, quelle est aujourd’hui la principale difficulté des apprenants ?",
+    "options_fr": [
+      "Le fait de n’être jamais allés à l’école",
+      "La grammaire, jugée trop difficile",
+      "Le manque de motivation",
+      "Le manque de temps"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Elle dit : « Leur difficulté, ce n’est pas d’apprendre, c’est de trouver le temps, entre le travail et les enfants ».",
+    "explanation_en": "She says: ‘Their difficulty isn’t learning, it’s finding the time, between work and children’."
+  },
+  {
+    "id": "co-049",
+    "level": "B2",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Faut-il faire commencer les cours plus tard au lycée ? La question revient régulièrement, et les spécialistes du sommeil sont assez unanimes. À l’adolescence, l’horloge biologique se décale : les jeunes s’endorment naturellement plus tard, vers 23 h ou minuit. Les obliger à se lever à 6 h 30, c’est donc les priver chaque jour d’une à deux heures de sommeil. Les conséquences sont connues : difficultés de concentration, irritabilité, et même risques accrus d’accidents de la route. Alors pourquoi ne change-t-on rien ? Parce que l’emploi du temps d’un lycée dépend de nombreux facteurs : les transports scolaires, les horaires de travail des parents, les activités sportives du soir. Décaler les cours d’une heure, c’est réorganiser toute une ville. Certains établissements ont toutefois tenté l’expérience, avec des résultats encourageants."
+      }
+    ],
+    "question": "Selon l’extrait, pourquoi est-il difficile de changer les horaires des lycées ?",
+    "options_fr": [
+      "Parce que cela oblige à réorganiser beaucoup d’autres choses",
+      "Parce que les expériences ont donné de mauvais résultats",
+      "Parce que les spécialistes du sommeil ne sont pas d’accord",
+      "Parce que les adolescents refusent de commencer plus tard"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Le chroniqueur explique que l’emploi du temps dépend « des transports scolaires, des horaires de travail des parents… » : « c’est réorganiser toute une ville ».",
+    "explanation_en": "The presenter explains the timetable depends on ‘school transport, parents’ working hours…’: ‘it means reorganising a whole town’."
+  },
+  {
+    "id": "co-050",
+    "level": "B2",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tu as postulé pour le poste de chef d’équipe ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Non, finalement, j’ai renoncé."
+      },
+      {
+        "speaker": "A",
+        "text": "Mais pourquoi ? Tu étais la mieux placée !"
+      },
+      {
+        "speaker": "B",
+        "text": "C’est gentil. Mais j’ai bien réfléchi. Le salaire est un peu plus élevé, d’accord, mais il faudrait que je gère les plannings, les conflits, les entretiens annuels… Ce que j’aime, moi, c’est le contact avec les clients. Je ne veux pas passer mes journées dans des tableaux."
+      },
+      {
+        "speaker": "A",
+        "text": "Tu ne crains pas de le regretter ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Peut-être un peu. Mais j’ai une autre idée : je voudrais faire une formation de conseillère en financement, avec mon compte personnel de formation. Ça me permettrait d’évoluer sans quitter le terrain."
+      },
+      {
+        "speaker": "A",
+        "text": "Ah, c’est malin. Et tu en as parlé à la direction ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Pas encore, j’attends l’entretien de janvier."
+      }
+    ],
+    "question": "Pourquoi renonce-t-elle au poste de chef d’équipe ?",
+    "options_fr": [
+      "Elle pense qu’elle n’est pas la mieux placée",
+      "Elle trouve le salaire insuffisant",
+      "Elle préfère garder le contact avec les clients plutôt que de gérer une équipe",
+      "La direction a refusé sa candidature"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Elle explique : « Ce que j’aime, moi, c’est le contact avec les clients. Je ne veux pas passer mes journées dans des tableaux ».",
+    "explanation_en": "She explains: ‘What I like is dealing with customers. I don’t want to spend my days on spreadsheets’."
+  },
+  {
+    "id": "co-051",
+    "level": "B2",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "De plus en plus de villes transforment les cours d’école goudronnées en espaces verts. Est-ce seulement une question de chaleur ?"
+      },
+      {
+        "speaker": "B",
+        "text": "La chaleur est le point de départ, c’est vrai. Une cour en bitume peut dépasser cinquante degrés au sol en été. Avec des arbres et de la terre, on gagne plusieurs degrés. Mais les effets vont bien au-delà. Les enseignants observent que les enfants sont plus calmes et que les jeux sont plus variés. Dans une cour classique, le centre est occupé par le football, souvent par les garçons, et les autres restent sur les côtés. Une cour végétalisée casse cette organisation."
+      },
+      {
+        "speaker": "A",
+        "text": "Il y a quand même des critiques : la boue, l’entretien…"
+      },
+      {
+        "speaker": "B",
+        "text": "Oui, il faut des bottes et un peu de patience ! Mais c’est un faible prix à payer. Et ces cours peuvent ouvrir au public le week-end : elles deviennent de petits parcs de quartier."
+      }
+    ],
+    "question": "Selon l’urbaniste, quel avantage va au-delà de la question de la chaleur ?",
+    "options_fr": [
+      "Plus de place pour jouer au football",
+      "La fin des problèmes de boue",
+      "Un meilleur partage de l’espace entre les enfants",
+      "Une baisse des coûts d’entretien"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Il explique que, dans une cour classique, le football occupe le centre, alors qu’« une cour végétalisée casse cette organisation ».",
+    "explanation_en": "He explains that in a traditional playground football takes the centre, whereas ‘a green playground breaks up that pattern’."
+  },
+  {
+    "id": "co-052",
+    "level": "B2",
+    "kind": "Conversation téléphonique",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Bonjour, j’ai quitté mon appartement il y a deux mois et je n’ai toujours pas récupéré mon dépôt de garantie."
+      },
+      {
+        "speaker": "B",
+        "text": "Oui, je vois votre dossier. Le propriétaire a retenu 300 euros pour des réparations."
+      },
+      {
+        "speaker": "A",
+        "text": "Des réparations ? L’état des lieux de sortie était parfait, votre collègue n’a rien noté !"
+      },
+      {
+        "speaker": "B",
+        "text": "Une tache a été constatée ensuite sur la moquette de la chambre."
+      },
+      {
+        "speaker": "A",
+        "text": "Ensuite ? Je suis désolée, mais ce qui compte, c’est l’état des lieux signé par les deux parties. Et quand il est conforme, le dépôt doit être rendu dans un délai d’un mois. Ce délai est dépassé."
+      },
+      {
+        "speaker": "B",
+        "text": "Écoutez, je vais transmettre au propriétaire."
+      },
+      {
+        "speaker": "A",
+        "text": "Très bien. Mais sans réponse d’ici la fin de la semaine, j’enverrai une lettre recommandée."
+      }
+    ],
+    "question": "Sur quel argument la locataire s’appuie-t-elle ?",
+    "options_fr": [
+      "L’état des lieux signé ne mentionnait aucun dégât",
+      "Le propriétaire lui a promis le remboursement",
+      "La tache existait déjà à son arrivée",
+      "La moquette était trop ancienne"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Elle rappelle que « l’état des lieux de sortie était parfait » et que « ce qui compte, c’est l’état des lieux signé par les deux parties ».",
+    "explanation_en": "She points out that ‘the check-out inventory was perfect’ and that ‘what counts is the inventory signed by both parties’."
+  },
+  {
+    "id": "co-053",
+    "level": "B2",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Les bibliothèques ne sont plus seulement des lieux où l’on emprunte des livres. Dans de nombreuses communes, elles proposent désormais des ateliers de couture, des cours d’informatique, des jeux vidéo ou même des outils à prêter. Certains lecteurs fidèles s’en inquiètent : la bibliothèque perdrait-elle son âme, son silence ? Les bibliothécaires répondent que ces activités ne remplacent pas les livres, mais qu’elles attirent des publics qui n’auraient jamais poussé la porte. Un adolescent venu pour un tournoi de jeux vidéo repart parfois avec une bande dessinée. Les chiffres semblent leur donner raison : dans les établissements qui ont fait ce choix, le nombre d’inscrits a augmenté, et les prêts de livres n’ont pas baissé. Reste à organiser l’espace pour que chacun y trouve sa place, y compris ceux qui cherchent le calme."
+      }
+    ],
+    "question": "Comment les bibliothécaires justifient-ils ces nouvelles activités ?",
+    "options_fr": [
+      "Les lecteurs fidèles les ont réclamées",
+      "Elles rapportent de l’argent à la commune",
+      "Elles compensent une forte baisse des prêts de livres",
+      "Elles attirent de nouveaux publics sans remplacer les livres"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Selon eux, « ces activités ne remplacent pas les livres, mais […] attirent des publics qui n’auraient jamais poussé la porte ».",
+    "explanation_en": "They say ‘these activities don’t replace books, but […] attract people who would never have come in’."
+  },
+  {
+    "id": "co-054",
+    "level": "B2",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Vous êtes pompier volontaire en plus de votre métier de comptable. Comment conciliez-vous les deux ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ce n’est pas toujours simple. J’ai la chance d’avoir un employeur qui a signé une convention avec le service d’incendie : je peux partir en intervention pendant mes heures de travail, dans certaines limites. Sans ça, ce serait impossible."
+      },
+      {
+        "speaker": "A",
+        "text": "Le nombre de volontaires baisse dans beaucoup de régions. Comment l’expliquez-vous ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Les gens ont toujours envie d’aider, je n’en doute pas. Mais les modes de vie ont changé. Beaucoup travaillent loin de chez eux, ils ne sont pas disponibles en journée. Et la formation demande du temps. Je pense qu’il faudrait reconnaître davantage cet engagement, par exemple en le valorisant dans les parcours professionnels. Ce qu’on apprend chez les pompiers, le sang-froid, le travail en équipe, ça sert partout."
+      }
+    ],
+    "question": "Selon lui, pourquoi le nombre de pompiers volontaires baisse-t-il ?",
+    "options_fr": [
+      "Parce que la formation coûte trop cher",
+      "Parce que les gens travaillent loin et sont peu disponibles",
+      "Parce que les employeurs refusent de les laisser partir",
+      "Parce que les gens ont moins envie d’aider"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Il dit que les gens veulent toujours aider, mais que « beaucoup travaillent loin de chez eux, ils ne sont pas disponibles en journée ».",
+    "explanation_en": "He says people still want to help, but ‘many work far from home and aren’t available during the day’."
+  },
+  {
+    "id": "co-055",
+    "level": "B2",
+    "kind": "Reportage",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Dans cette épicerie solidaire du centre-ville, les rayons ressemblent à ceux de n’importe quel magasin. La différence, c’est le prix : ici, les produits sont vendus entre dix et trente pour cent de leur valeur habituelle. Pour y accéder, il faut être orienté par un travailleur social, et l’inscription est limitée à six mois. Une durée volontairement courte, explique la responsable : l’objectif n’est pas d’aider durablement, mais de permettre aux familles de souffler, le temps de régler une dette ou de financer un projet, comme passer le permis de conduire. Car c’est là toute la philosophie du lieu : contrairement à une distribution alimentaire gratuite, on paie, et on choisit ses produits. Pour beaucoup de bénéficiaires, cette dignité retrouvée compte autant que les économies réalisées."
+      }
+    ],
+    "question": "Pourquoi l’inscription est-elle limitée à six mois ?",
+    "options_fr": [
+      "Parce que l’objectif est d’aider les familles le temps de réaliser un projet ou de régler une dette",
+      "Parce que les produits sont gratuits",
+      "Parce que les travailleurs sociaux l’exigent",
+      "Parce qu’il n’y a pas assez de produits pour tout le monde"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "La responsable explique que « l’objectif n’est pas d’aider durablement, mais de permettre aux familles de souffler, le temps de régler une dette ou de financer un projet ».",
+    "explanation_en": "The manager explains that ‘the aim isn’t long-term help, but to give families breathing space while they pay off a debt or fund a project’."
+  },
+  {
+    "id": "co-056",
+    "level": "B2",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Il y a trois ans, vous étiez cadre dans une banque. Aujourd’hui, vous êtes ébéniste. Qu’est-ce qui vous a poussé à changer ?"
+      },
+      {
+        "speaker": "B",
+        "text": "On imagine souvent un déclic, une crise. Pour moi, ça n’a pas été le cas. Je n’étais pas malheureux. Mais je me rendais compte que, le soir, je ne pouvais jamais dire concrètement ce que j’avais fait de ma journée. Le travail du bois, c’était mon loisir depuis l’adolescence. Un jour, je me suis dit : pourquoi ne pas en faire mon métier ?"
+      },
+      {
+        "speaker": "A",
+        "text": "Vous ne regrettez rien ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Le salaire, parfois, je ne vais pas mentir ! J’ai divisé mes revenus par deux. Mais je ne regrette pas mon choix. Je conseille simplement à ceux qui y pensent de ne pas idéaliser. Je ne fabrique pas que de beaux meubles : je fais aussi de la comptabilité, de la prospection, et je passe des heures à poncer."
+      }
+    ],
+    "question": "Qu’est-ce qui l’a poussé à changer de métier ?",
+    "options_fr": [
+      "Une crise personnelle grave",
+      "L’envie de gagner plus d’argent",
+      "Le besoin de voir concrètement le résultat de son travail",
+      "Un licenciement"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Il explique qu’il n’y a pas eu de crise, mais qu’il ne pouvait « jamais dire concrètement » ce qu’il avait fait de sa journée.",
+    "explanation_en": "He explains there was no crisis, but he could ‘never say in concrete terms’ what he had done all day."
+  },
+  {
+    "id": "co-057",
+    "level": "B2",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "C’est la fin d’une époque : à partir du mois prochain, le petit ticket de métro en carton ne sera plus vendu. Il sera remplacé par une carte rechargeable ou par une application sur téléphone. Pour la régie des transports, les avantages sont nombreux : moins de déchets, moins de distributeurs à entretenir, et une fraude plus difficile. Mais les associations d’usagers émettent des réserves. Que deviennent les touristes de passage, ou les personnes âgées qui n’ont pas de téléphone récent ? La régie assure que la carte rechargeable, vendue deux euros, restera disponible dans toutes les stations. Les associations jugent pourtant ce prix injuste pour ceux qui ne font qu’un seul trajet, et demandent une solution gratuite pour les voyageurs occasionnels."
+      }
+    ],
+    "question": "Que reprochent les associations d’usagers ?",
+    "options_fr": [
+      "Le mauvais fonctionnement de l’application",
+      "Faire payer la carte aux voyageurs occasionnels",
+      "L’augmentation de la fraude",
+      "L’absence de la carte dans certaines stations"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Les associations jugent le prix de deux euros « injuste pour ceux qui ne font qu’un seul trajet ». La carte restera disponible dans toutes les stations.",
+    "explanation_en": "The associations consider the two-euro price ‘unfair for those making just one journey’. The card will be available at every station."
+  },
+  {
+    "id": "co-058",
+    "level": "B2",
+    "kind": "Débat",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Pour moi, les devoirs écrits à la maison creusent les inégalités. Un enfant dont les parents ont fait des études sera aidé ; un autre sera seul devant ses exercices, ou alors la soirée finira en dispute."
+      },
+      {
+        "speaker": "B",
+        "text": "Je comprends l’argument, mais en tant que parent, les devoirs sont mon seul moyen de savoir ce que mon fils apprend en classe. Sans eux, je n’ai aucune idée de ce qui s’y passe."
+      },
+      {
+        "speaker": "A",
+        "text": "C’est une vraie question, mais il existe d’autres moyens : un cahier de liaison, des rencontres plus fréquentes avec les enseignants, ou une petite lecture le soir, sans exercice."
+      },
+      {
+        "speaker": "B",
+        "text": "Une lecture le soir, oui, ça me conviendrait. Mais alors il faut que l’école communique beaucoup plus qu’aujourd’hui."
+      }
+    ],
+    "question": "Pourquoi le parent tient-il aux devoirs ?",
+    "options_fr": [
+      "Pour que son enfant travaille davantage",
+      "Pour éviter les disputes du soir",
+      "Pour réduire les inégalités entre élèves",
+      "Pour savoir ce que son enfant apprend"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le parent dit : « les devoirs sont mon seul moyen de savoir ce que mon fils apprend en classe ». L’argument des inégalités est celui de l’enseignant.",
+    "explanation_en": "The parent says: ‘homework is my only way of knowing what my son is learning in class’. The inequality argument is the teacher’s."
+  },
+  {
+    "id": "co-059",
+    "level": "B2",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Votre village avait perdu sa dernière épicerie il y a deux ans. Aujourd’hui, la commune en a ouvert une nouvelle. Pourquoi la mairie s’est-elle lancée là-dedans ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Parce que personne d’autre ne voulait le faire ! Pour un commerçant privé, avec trois cents habitants, ce n’est pas rentable. Mais pour nous, ce n’est pas seulement une question de courses. Quand le commerce a fermé, les personnes âgées ont perdu leur seul lieu de rencontre. Certaines ne sortaient presque plus de chez elles."
+      },
+      {
+        "speaker": "A",
+        "text": "Et c’est la commune qui paie le salaire de la gérante ?"
+      },
+      {
+        "speaker": "B",
+        "text": "En partie, oui, la première année. Ensuite, l’objectif est que l’épicerie s’équilibre. Elle sert aussi de point relais pour les colis et de dépôt de pain, ça attire du monde. Je ne dis pas que ce sera facile, mais un village sans commerce, c’est un village qui meurt."
+      }
+    ],
+    "question": "Pourquoi la mairie a-t-elle ouvert l’épicerie ?",
+    "options_fr": [
+      "Pour remplacer le point relais colis",
+      "Aucun commerçant ne voulait le faire et c’est un lieu de rencontre essentiel",
+      "Pour gagner de l’argent pour la commune",
+      "Parce qu’une gérante le lui a demandé"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Le maire explique que « personne d’autre ne voulait le faire » et que les personnes âgées avaient « perdu leur seul lieu de rencontre ».",
+    "explanation_en": "The mayor explains that ‘nobody else wanted to do it’ and that elderly people had ‘lost their only meeting place’."
+  },
+  {
+    "id": "co-060",
+    "level": "B2",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Saviez-vous que la mention « à consommer de préférence avant » ne signifie pas qu’un produit devient dangereux après cette date ? C’est l’une des principales sources de confusion chez les consommateurs, et une cause importante de gaspillage. Il existe en réalité deux types de dates. La date limite de consommation, indiquée par « à consommer jusqu’au », concerne les produits frais comme la viande ou le poisson : là, il faut la respecter strictement. En revanche, la date de durabilité minimale, sur les pâtes, le riz ou les biscuits, indique seulement que le goût ou la texture peuvent changer. Un paquet de pâtes dépassé de quelques mois reste parfaitement mangeable. Selon les spécialistes, mieux comprendre ces étiquettes permettrait d’éviter de jeter des milliers de tonnes de nourriture chaque année."
+      }
+    ],
+    "question": "Quel est l’objectif principal de cette chronique ?",
+    "options_fr": [
+      "Alerter sur les dangers des produits périmés",
+      "Conseiller d’acheter moins de pâtes et de riz",
+      "Critiquer les fabricants pour leurs étiquettes",
+      "Expliquer la différence entre deux types de dates pour réduire le gaspillage"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "La chronique distingue « deux types de dates » et conclut que mieux les comprendre « permettrait d’éviter de jeter des milliers de tonnes de nourriture ».",
+    "explanation_en": "The piece distinguishes ‘two types of date’ and concludes that understanding them better ‘would prevent thousands of tonnes of food being thrown away’."
+  },
+  {
+    "id": "co-061",
+    "level": "C1",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Je voulais vous parler de mes congés. J’aimerais prendre les deux dernières semaines d’août, si c’est possible."
+      },
+      {
+        "speaker": "B",
+        "text": "Les deux dernières semaines d’août… Écoutez, sur le principe, je n’ai rien contre, vous savez que je tiens à ce que chacun puisse se reposer. Simplement, vous êtes au courant que le salon professionnel tombe la première semaine de septembre, et que c’est vous qui avez préparé tout le dossier avec notre client principal. Alors, bien sûr, si vous estimez que quelqu’un d’autre peut reprendre le dossier au pied levé, on peut toujours en discuter. Mais je ne voudrais pas que vous soyez obligée de rentrer en catastrophe, ou de travailler pendant vos vacances. Ce serait dommage, pour vous. Et puis, entre nous, le client a l’habitude de travailler avec vous, il risquerait d’être un peu déstabilisé de tomber sur quelqu’un d’autre."
+      },
+      {
+        "speaker": "A",
+        "text": "Je comprends… Et si je prenais plutôt la deuxième quinzaine de juillet ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ah, là, aucun souci. Ce serait même parfait."
+      }
+    ],
+    "question": "Que pense réellement le responsable de la demande initiale ?",
+    "options_fr": [
+      "Il l’accepte sans aucune réserve",
+      "Il préférerait qu’elle ne parte pas fin août, sans le dire directement",
+      "Il la refuse de manière catégorique",
+      "Il propose qu’un collègue reprenne le dossier pendant son absence"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Il dit n’avoir « rien contre » sur le principe, mais multiplie les objections (le salon, le dossier) ; son « aucun souci » pour juillet confirme qu’il ne souhaitait pas août.",
+    "explanation_en": "He says he has ‘nothing against it’ in principle, but piles up objections (the trade fair, the client file); his ‘no problem’ for July confirms he didn’t want August."
+  },
+  {
+    "id": "co-062",
+    "level": "C1",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Il paraît que nous passons en moyenne seize heures par semaine en réunion. Seize heures ! C’est-à-dire presque deux journées entières, assis autour d’une table ou devant un écran, à hocher la tête en attendant son tour de parole. Autant dire que la réunion est devenue, pour beaucoup d’entre nous, notre véritable lieu de travail, le bureau n’étant plus qu’une sorte de salle d’attente entre deux visioconférences. Et que fait-on en réunion ? On décide, me direz-vous. Pas tout à fait. On décide surtout de la date de la prochaine réunion, où l’on fera le point sur ce qui n’a pas été décidé lors de la précédente. Certaines entreprises l’ont bien compris et ont pris des mesures radicales : réunions limitées à trente minutes, interdiction des réunions le mercredi, ou, mesure véritablement révolutionnaire, obligation d’avoir un ordre du jour. Le plus étonnant, c’est que ça fonctionne. Les salariés disent gagner du temps, et les décisions sont prises plus vite. Comme quoi, il suffisait peut-être d’en parler… en réunion, évidemment."
+      }
+    ],
+    "question": "Quel est le ton du chroniqueur ?",
+    "options_fr": [
+      "Admiratif envers les entreprises qui innovent",
+      "Neutre : il se contente de présenter des chiffres",
+      "Alarmiste : il dénonce un danger pour la santé",
+      "Ironique : il se moque de l’excès de réunions"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Il qualifie ironiquement l’ordre du jour de « mesure véritablement révolutionnaire » et termine par une pointe : « en réunion, évidemment ».",
+    "explanation_en": "He ironically calls having an agenda ‘a truly revolutionary measure’ and ends with a jibe: ‘in a meeting, of course’."
+  },
+  {
+    "id": "co-063",
+    "level": "C1",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Votre roman a été traduit dans une vingtaine de langues. Est-ce que vous lisez les traductions ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Celles que je peux lire, oui, c’est-à-dire l’anglais et l’espagnol. Mais j’ai appris à me méfier de ma propre lecture. Au début, je traquais les écarts : telle phrase n’était pas rendue mot à mot, tel jeu de mots avait disparu. J’étais presque vexé. J’envoyais même des listes de corrections, persuadé de défendre mon texte. Et puis une traductrice m’a fait remarquer quelque chose de très juste : une traduction fidèle aux mots peut être infidèle au livre. Si mon lecteur français sourit à une page, il faut que le lecteur anglais sourie aussi, même si, pour y parvenir, la traductrice doit inventer une autre plaisanterie. Depuis, je considère mes traducteurs moins comme des copistes que comme des coauteurs. Ils ne trahissent pas mon livre : ils le font exister ailleurs. Ce qui ne m’empêche pas, je l’avoue, de grincer des dents de temps en temps."
+      }
+    ],
+    "question": "Quelle est aujourd’hui la position de l’écrivain sur la traduction ?",
+    "options_fr": [
+      "Une bonne traduction recherche le même effet sur le lecteur plutôt que les mêmes mots",
+      "Une bonne traduction doit rester fidèle au texte mot à mot",
+      "Il n’accepte plus que ses traducteurs modifient ses plaisanteries",
+      "Il a cessé de lire les traductions de ses livres"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Il reprend l’idée qu’« une traduction fidèle aux mots peut être infidèle au livre » : l’important est que le lecteur étranger « sourie aussi ».",
+    "explanation_en": "He adopts the idea that ‘a translation faithful to the words can be unfaithful to the book’: what matters is that the foreign reader ‘smiles too’."
+  },
+  {
+    "id": "co-064",
+    "level": "C1",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Bonjour madame Girard ! Dites-moi, vos petits-enfants étaient là ce week-end, non ? Ils ont l’air bien sages, d’ailleurs, quand je les croise dans l’escalier."
+      },
+      {
+        "speaker": "B",
+        "text": "Oui, ils sont venus de Lille. Pourquoi ?"
+      },
+      {
+        "speaker": "A",
+        "text": "Oh, pour rien. C’est que, chez moi, on entend tout, vous savez, avec ces immeubles anciens, les planchers ne sont pas épais. Mais c’est normal, des enfants, ça court, ça joue. Moi-même, j’en ai élevé trois. Je sais bien ce que c’est, on ne peut pas les attacher. Bon, bien sûr, samedi, vers sept heures du matin, j’avoue que j’aurais bien dormi une heure de plus. Mais je ne me plains pas, hein ! Je disais ça comme ça. C’était juste pour faire la conversation."
+      },
+      {
+        "speaker": "B",
+        "text": "Ah, je suis vraiment désolée, je ne m’en étais pas rendu compte. La prochaine fois, je leur ferai mettre des chaussons, et je les occuperai avec des jeux calmes le matin."
+      },
+      {
+        "speaker": "A",
+        "text": "Oh, ne vous embêtez pas pour moi ! Enfin… les chaussons, ce serait peut-être une bonne idée, oui."
+      }
+    ],
+    "question": "Quelle est la véritable intention du voisin ?",
+    "options_fr": [
+      "Discuter de la mauvaise isolation de l’immeuble",
+      "Prendre des nouvelles des petits-enfants",
+      "Se plaindre poliment du bruit du samedi matin",
+      "Proposer de garder les enfants"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Il prétend ne pas se plaindre, mais évoque le bruit « vers sept heures du matin » et finit par approuver l’idée des chaussons.",
+    "explanation_en": "He claims not to be complaining, but mentions the noise ‘around seven in the morning’ and ends up approving the idea of slippers."
+  },
+  {
+    "id": "co-065",
+    "level": "C1",
+    "kind": "Débat",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Interdire l’intelligence artificielle aux étudiants me paraît aussi vain que d’avoir voulu interdire la calculatrice. Ils l’utilisent de toute façon. La vraie question, c’est de leur apprendre à s’en servir avec discernement. Les entreprises qui les recruteront demain l’utiliseront tous les jours, autant les y préparer sérieusement."
+      },
+      {
+        "speaker": "B",
+        "text": "Je ne dis pas qu’il faut l’interdire. Mais votre comparaison avec la calculatrice ne tient pas. La calculatrice exécute un calcul que l’élève a posé lui-même. Elle ne rédige pas sa dissertation à sa place. Ce qui me préoccupe, c’est qu’on évalue un texte sans savoir qui, ou quoi, a réfléchi."
+      },
+      {
+        "speaker": "A",
+        "text": "Alors changeons nos évaluations ! Davantage d’oral, de travail en classe, de questions sur la démarche."
+      },
+      {
+        "speaker": "B",
+        "text": "Sur ce point, je vous rejoins volontiers. Mais reconnaissez que cela demande des moyens, et du temps, que beaucoup d’établissements n’ont pas. Avec des classes de trente-cinq élèves, multiplier les oraux n’a rien d’évident."
+      },
+      {
+        "speaker": "A",
+        "text": "Certes. Mais attendre d’avoir les moyens, c’est laisser faire."
+      }
+    ],
+    "question": "Sur quel point le second intervenant rejoint-il le premier ?",
+    "options_fr": [
+      "L’intelligence artificielle est comparable à la calculatrice",
+      "Les établissements ont déjà les moyens nécessaires",
+      "Il faut faire évoluer les modes d’évaluation",
+      "Il faut interdire l’intelligence artificielle aux étudiants"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "À la proposition de changer les évaluations, il répond : « Sur ce point, je vous rejoins volontiers ». Il rejette en revanche la comparaison avec la calculatrice.",
+    "explanation_en": "To the proposal to change assessment, he replies: ‘On that point, I gladly agree’. He does, however, reject the calculator comparison."
+  },
+  {
+    "id": "co-066",
+    "level": "C1",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "S’il fallait élire le mot de la décennie, « résilience » aurait toutes ses chances. On l’entend partout : une ville résiliente, une économie résiliente, un réseau électrique résilient, et même, je l’ai lu récemment, un fromage résilient. À l’origine, le terme vient de la physique : il désigne la capacité d’un matériau à résister à un choc. Les psychologues l’ont ensuite emprunté pour décrire la manière dont certaines personnes se reconstruisent après un traumatisme. Rien à redire jusque-là. C’était même une belle idée : montrer qu’on peut se relever, que le malheur n’a pas toujours le dernier mot. Ce qui me gêne, c’est l’usage qu’on en fait aujourd’hui. À force de féliciter les individus pour leur résilience, on finit par leur demander d’encaisser toujours plus, sans jamais s’interroger sur ce qui les a mis en difficulté. Le salarié épuisé devrait être résilient, plutôt que de se demander si sa charge de travail est raisonnable. Être résilient, c’est bien. Ne pas avoir à l’être, ce serait parfois mieux."
+      }
+    ],
+    "question": "Que reproche le chroniqueur à l’usage actuel du mot « résilience » ?",
+    "options_fr": [
+      "Il pousse à demander aux individus d’encaisser sans s’interroger sur les causes",
+      "Il trahit le sens scientifique d’origine du mot",
+      "Il est trop technique pour le grand public",
+      "Les psychologues l’ont mal employé"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Il regrette qu’« on finit par leur demander d’encaisser toujours plus, sans jamais s’interroger sur ce qui les a mis en difficulté ». Il ne critique pas l’emprunt par les psychologues (« Rien à redire »).",
+    "explanation_en": "He regrets that ‘we end up asking them to take more and more, without ever asking what put them in difficulty’. He has no issue with the psychologists’ use (‘Nothing wrong there’)."
+  },
+  {
+    "id": "co-067",
+    "level": "C1",
+    "kind": "Conversation téléphonique",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Bonjour, c’est Claire Dumas, du cabinet de recrutement. Je vous appelle suite à votre entretien de mardi."
+      },
+      {
+        "speaker": "B",
+        "text": "Ah, bonjour ! Merci de me rappeler."
+      },
+      {
+        "speaker": "A",
+        "text": "Alors, je tenais d’abord à vous dire que le client a été très impressionné par votre parcours, vraiment. Votre expérience à l’international a beaucoup plu. Simplement, pour ce poste précis, ils ont fait le choix d’un profil un peu plus orienté vers la gestion d’équipe, qui correspondait davantage à leur besoin immédiat. La décision a été difficile, je peux vous le dire, et elle s’est jouée à peu de chose."
+      },
+      {
+        "speaker": "B",
+        "text": "Je vois… C’est dommage, ce poste m’intéressait vraiment."
+      },
+      {
+        "speaker": "A",
+        "text": "Mais je vous rassure, ce n’est pas du tout une question de compétences. D’ailleurs, ils ont un projet d’ouverture de filiale en Espagne d’ici l’été, et votre nom est revenu plusieurs fois. Je ne peux rien vous promettre, mais je me permettrai de vous recontacter à ce moment-là, si vous êtes toujours en recherche."
+      },
+      {
+        "speaker": "B",
+        "text": "Avec plaisir, bien sûr."
+      }
+    ],
+    "question": "Qu’annonce la recruteuse au candidat ?",
+    "options_fr": [
+      "Le client hésite encore entre plusieurs candidats",
+      "Ses compétences ont été jugées insuffisantes",
+      "Il est retenu pour le poste en Espagne",
+      "Il n’est pas retenu pour ce poste, mais pourrait être recontacté pour un autre"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Le client « a fait le choix d’un profil » différent : c’est un refus. Elle évoque seulement une possibilité future en Espagne, sans « rien promettre », et précise que ce n’est pas une question de compétences.",
+    "explanation_en": "The client ‘chose a different profile’: it is a rejection. She only mentions a possible future role in Spain, ‘without promising anything’, and says it is not about skills."
+  },
+  {
+    "id": "co-068",
+    "level": "C1",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "La restauration de la cathédrale a suscité de vifs débats. Fallait-il reconstruire à l’identique ou faire œuvre contemporaine ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Je crois que la question est souvent mal posée. On oppose l’identique et le moderne comme s’il s’agissait de deux camps. Mais l’identique à quelle époque ? Ce monument a été modifié à chaque siècle. La flèche que tout le monde pleurait datait du dix-neuvième siècle ; elle était déjà, en son temps, une création audacieuse. Et avant elle, il y en avait eu une autre, démontée parce qu’elle menaçait de s’effondrer. Autrement dit, reconstruire à l’identique, c’est figer un état parmi d’autres et lui accorder une valeur particulière. Ce n’est pas illégitime, mais il faut l’assumer comme un choix, pas comme une évidence. Personnellement, j’étais plutôt favorable à la reconstruction fidèle, pour des raisons d’attachement collectif. Les gens voulaient retrouver la silhouette qu’ils connaissaient, et cela compte aussi. Mais je refuse qu’on prétende que c’était la seule option respectueuse de l’histoire."
+      }
+    ],
+    "question": "Quelle nuance l’historienne apporte-t-elle ?",
+    "options_fr": [
+      "Le monument n’avait jamais été modifié auparavant",
+      "Reconstruire à l’identique est un choix légitime, mais pas une évidence historique",
+      "Elle était opposée à la reconstruction à l’identique",
+      "Seule une création contemporaine respecte vraiment l’histoire"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Elle était « plutôt favorable à la reconstruction fidèle », mais dit qu’il faut « l’assumer comme un choix, pas comme une évidence ».",
+    "explanation_en": "She was ‘rather in favour of faithful reconstruction’, but says it must be ‘owned as a choice, not presented as self-evident’."
+  },
+  {
+    "id": "co-069",
+    "level": "C1",
+    "kind": "Reportage",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "À Saint-Aubin, petite commune du littoral, la population est multipliée par dix chaque été. Les commerçants s’en réjouissent, évidemment : pour beaucoup, les deux mois d’été représentent l’essentiel du chiffre d’affaires annuel. Hôtels, restaurants, marchands de glaces : toute l’économie locale vit au rythme de la saison. Mais derrière les sourires, une certaine lassitude se fait sentir. Les habitants à l’année évoquent les embouteillages, les plages bondées, et surtout le prix des logements, devenu inaccessible depuis que de nombreux propriétaires préfèrent louer aux vacanciers. Le maire, lui, se veut prudent. Il ne s’agit pas, dit-il, de fermer la porte aux touristes, dont la commune ne pourrait se passer. Mais il envisage de limiter le nombre de nuits de location saisonnière, afin que les jeunes du village puissent encore s’y loger. Une mesure qui, sans surprise, ne fait pas l’unanimité. Certains propriétaires y voient une atteinte à leur liberté, d’autres un sacrifice nécessaire. Car ici, presque chacun est à la fois victime et bénéficiaire du tourisme."
+      }
+    ],
+    "question": "Que suggère la dernière phrase du reportage ?",
+    "options_fr": [
+      "Les habitants ont des intérêts contradictoires face au tourisme",
+      "Seuls les commerçants profitent du tourisme",
+      "Le maire veut fermer la commune aux touristes",
+      "Tous les habitants sont opposés au tourisme"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "« Presque chacun est à la fois victime et bénéficiaire du tourisme » : chacun en souffre et en profite, d’où l’absence d’unanimité.",
+    "explanation_en": "‘Almost everyone is both a victim and a beneficiary of tourism’: people suffer from it and profit from it, hence the lack of consensus."
+  },
+  {
+    "id": "co-070",
+    "level": "C1",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Alors, qu’est-ce que tu penses de l’appartement ? On a fini la décoration la semaine dernière."
+      },
+      {
+        "speaker": "B",
+        "text": "Oh, c’est… très personnel. On sent que vous y avez mis beaucoup de vous-mêmes."
+      },
+      {
+        "speaker": "A",
+        "text": "Tu trouves ? Le vert sur les murs du salon, on a longtemps hésité."
+      },
+      {
+        "speaker": "B",
+        "text": "Ah, ça, on ne peut pas le rater ! C’est audacieux. Moi, je n’aurais jamais osé, mais c’est vrai que ça a du caractère."
+      },
+      {
+        "speaker": "A",
+        "text": "Et le grand miroir doré ? Je l’ai trouvé dans une brocante. Il a fallu trois personnes pour le monter."
+      },
+      {
+        "speaker": "B",
+        "text": "Il est… imposant. En tout cas, il ne passe pas inaperçu. Bon, et sinon, la vue depuis la chambre, elle est magnifique, ça, vraiment."
+      },
+      {
+        "speaker": "A",
+        "text": "Dis donc, tu n’as pas l’air très convaincue par la déco."
+      },
+      {
+        "speaker": "B",
+        "text": "Mais si, mais si ! Enfin… disons que ce n’est pas tout à fait mon style. Moi, tu me connais, je suis plutôt blanc et bois clair. L’important, c’est que vous, vous vous y sentiez bien."
+      }
+    ],
+    "question": "Que pense vraiment l’amie de la décoration ?",
+    "options_fr": [
+      "Elle la trouve correcte mais regrette la vue",
+      "Elle l’adore et aimerait la même chez elle",
+      "Elle ne l’aime pas, mais reste diplomate",
+      "Elle voudrait acheter le miroir doré"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Elle emploie des mots prudents (« personnel », « audacieux », « imposant »), ne fait un vrai compliment que sur la vue, puis admet : « ce n’est pas tout à fait mon style ».",
+    "explanation_en": "She uses guarded words (‘personal’, ‘bold’, ‘imposing’), only genuinely praises the view, then admits: ‘it’s not quite my style’."
+  },
+  {
+    "id": "co-071",
+    "level": "C1",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Les chiffres officiels le confirment : l’inflation a nettement ralenti ces derniers mois. Pourtant, interrogez les clients à la sortie d’un supermarché, et la plupart vous diront que les prix continuent de grimper. Qui a raison ? Les statisticiens, ou les consommateurs ? En réalité, les deux. Le ralentissement de l’inflation signifie que les prix augmentent moins vite, pas qu’ils baissent. Ce qui coûtait un euro il y a trois ans en coûte souvent un euro vingt aujourd’hui, et ce nouveau niveau ne redescendra probablement pas. Le portefeuille, lui, garde la mémoire de toutes les hausses. Par ailleurs, l’indice officiel mesure un panier moyen, qui inclut des dépenses peu fréquentes, comme l’électronique, dont les prix ont parfois diminué. Or ce que nous remarquons, ce sont les achats quotidiens : le pain, le café, le carburant. Le décalage entre la statistique et le ressenti n’est donc ni une illusion, ni un mensonge des chiffres : il tient à ce que l’on mesure, et à ce que l’on regarde."
+      }
+    ],
+    "question": "Selon le chroniqueur, pourquoi les consommateurs ont-ils l’impression que les prix augmentent toujours ?",
+    "options_fr": [
+      "Les prix de l’électronique augmentent fortement",
+      "Les prix restent élevés et l’on remarque surtout les achats du quotidien",
+      "Les chiffres officiels de l’inflation sont faux",
+      "Les prix baissent, mais moins vite qu’annoncé"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Il explique que l’inflation ralentie ne signifie pas une baisse des prix, et que « ce que nous remarquons, ce sont les achats quotidiens ». Il précise que ce n’est pas « un mensonge des chiffres ».",
+    "explanation_en": "He explains that slower inflation doesn’t mean falling prices, and that ‘what we notice are everyday purchases’. He stresses it is not ‘the figures lying’."
+  },
+  {
+    "id": "co-072",
+    "level": "C1",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Vous avez demandé à ne plus figurer dans le guide gastronomique. Beaucoup ont parlé d’un coup de communication."
+      },
+      {
+        "speaker": "B",
+        "text": "Je m’attendais à cette critique, et je la comprends. Mais si c’était un coup de communication, il serait plutôt raté : depuis l’annonce, nous avons perdu un tiers de nos réservations de clients étrangers. Non, la vraie raison est plus simple, et peut-être moins glorieuse. Pendant dix ans, je me suis levé chaque matin avec la peur de perdre cette distinction. Je cuisinais pour les inspecteurs, pas pour les gens assis en salle. Je ne dis pas que le guide est mauvais, il a fait beaucoup pour notre métier. Je dis que moi, je n’arrivais plus à vivre avec cette pression."
+      },
+      {
+        "speaker": "A",
+        "text": "Qu’est-ce qui va changer pour vos clients ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Les prix vont baisser un peu, la carte sera plus courte. Et, je l’espère, on sentira dans l’assiette quelqu’un qui a retrouvé le plaisir. Et puis, je l’avoue, je vais enfin pouvoir dîner avec mes enfants le dimanche soir."
+      }
+    ],
+    "question": "Pour quelle raison le chef a-t-il quitté le guide ?",
+    "options_fr": [
+      "Il souhaitait d’abord baisser ses prix",
+      "Il juge que le guide nuit au métier",
+      "Il voulait faire un coup de communication",
+      "La pression l’empêchait de cuisiner pour ses vrais clients"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Il dit : « Je cuisinais pour les inspecteurs, pas pour les gens assis en salle […] je n’arrivais plus à vivre avec cette pression ». Il défend au contraire le rôle du guide.",
+    "explanation_en": "He says: ‘I was cooking for the inspectors, not for the people in the dining room […] I couldn’t live with that pressure any more’. He actually defends the guide’s role."
+  },
+  {
+    "id": "co-073",
+    "level": "C1",
+    "kind": "Message vocal",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Bonjour Thomas, c’est Hélène. Je t’appelle rapidement au sujet de la présentation de demain pour le client. J’ai vu passer ta version hier soir, merci, c’est un bon point de départ. On voit que tu as beaucoup travaillé, et le plan général tient la route. J’ai juste quelques petites remarques. La partie sur les chiffres, je pense qu’on pourrait la reprendre entièrement, parce que les données datent de l’année dernière. Pour l’introduction et la conclusion, je me suis permis de les réécrire, je te les envoie tout de suite. Pour le reste, c’est très bien, il faudra juste revoir un peu la mise en page pour qu’elle corresponde à notre charte graphique. Les couleurs et les polices ne sont pas tout à fait les bonnes. Est-ce que tu pourrais passer me voir ce matin à 9 h, plutôt qu’à 11 h comme prévu ? Ça nous laissera le temps de tout reprendre ensemble, tranquillement. Merci, à tout à l’heure."
+      }
+    ],
+    "question": "Que comprend-on du message d’Hélène ?",
+    "options_fr": [
+      "Elle est satisfaite et ne demande que quelques détails",
+      "Malgré ses compliments, elle estime que la présentation doit être largement retravaillée",
+      "Elle reproche à Thomas d’avoir envoyé sa version en retard",
+      "Elle veut annuler la présentation au client"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Elle parle de « petites remarques », mais veut reprendre « entièrement » les chiffres, a réécrit l’introduction et la conclusion, et avance le rendez-vous pour « tout reprendre ».",
+    "explanation_en": "She talks of ‘a few small comments’, but wants to redo the figures ‘entirely’, has rewritten the introduction and conclusion, and brings the meeting forward to ‘go over everything again’."
+  },
+  {
+    "id": "co-074",
+    "level": "C1",
+    "kind": "Débat",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "La consigne, nos grands-parents la pratiquaient très bien. Une bouteille en verre peut être réutilisée une cinquantaine de fois. La recycler, c’est la refondre, ce qui demande énormément d’énergie. Le réemploi, c’est évidemment mieux. Sans compter les économies de matière première."
+      },
+      {
+        "speaker": "B",
+        "text": "Personne ne conteste ce chiffre. Mais permettez-moi de nuancer le parallèle avec l’époque de nos grands-parents. À l’époque, la bouteille était lavée par la brasserie du village, à deux kilomètres. Aujourd’hui, si une bouteille produite à Bordeaux est vendue à Lille, qui la ramène ? Un camion de verre vide qui traverse la France, je ne suis pas sûr que le bilan soit si bon."
+      },
+      {
+        "speaker": "A",
+        "text": "D’où l’intérêt de standardiser les bouteilles, pour que n’importe quel producteur puisse réutiliser celles d’un autre."
+      },
+      {
+        "speaker": "B",
+        "text": "Là, vous touchez au vrai sujet. Avec des formats communs et des centres de lavage régionaux, je suis prêt à jouer le jeu. Sans cela, on ne fera que déplacer le problème. Et ça, c’est aux pouvoirs publics de l’organiser."
+      }
+    ],
+    "question": "Quelle est la position du distributeur sur le retour de la consigne ?",
+    "options_fr": [
+      "Il conteste le chiffre d’une cinquantaine de réutilisations",
+      "Il y est opposé car le réemploi n’est pas écologique",
+      "Il estime que le système d’autrefois était le meilleur",
+      "Il y est favorable à condition d’organiser une logistique adaptée"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Il dit qu’« avec des formats communs et des centres de lavage régionaux », il est « prêt à jouer le jeu ». Il ne conteste pas le chiffre (« Personne ne conteste ce chiffre »).",
+    "explanation_en": "He says that ‘with common formats and regional washing centres’, he is ‘ready to play ball’. He does not dispute the figure (‘Nobody disputes that figure’)."
+  },
+  {
+    "id": "co-075",
+    "level": "C1",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Avez-vous remarqué qu’à la question « Comment ça va ? », personne n’attend vraiment de réponse ? Essayez, un matin, de répondre honnêtement à votre boulangère : « Pas terrible, j’ai mal dormi et je m’inquiète pour mon fils. » Vous verrez son regard. Un mélange de gêne et de surprise, comme si vous aviez dit quelque chose d’indécent. Ce n’est pas qu’elle soit indifférente ; c’est que vous avez enfreint une règle tacite. Les linguistes parlent de fonction phatique : certaines phrases ne servent pas à transmettre une information, mais à maintenir le contact, à signaler qu’on reconnaît l’autre. Le « ça va ? » est un salut, pas une question. On aurait tort, pourtant, de le juger creux. Ces petites formules facilitent la vie sociale : elles permettent de se côtoyer sans se connaître : le voisin, le collègue, le chauffeur de bus. Et les jours où quelqu’un s’arrête, vous regarde et repose la question, plus lentement, on comprend soudain toute la différence entre la politesse et l’attention."
+      }
+    ],
+    "question": "Quelle idée le chroniqueur défend-il ?",
+    "options_fr": [
+      "Ces formules ont une vraie utilité sociale, même si elles n’appellent pas de réponse",
+      "Il faut toujours répondre honnêtement à « Comment ça va ? »",
+      "Ces formules sont creuses et devraient disparaître",
+      "Les commerçants sont indifférents à leurs clients"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Il dit qu’« on aurait tort […] de le juger creux » : ces formules « facilitent la vie sociale ». Il précise que la boulangère n’est pas indifférente.",
+    "explanation_en": "He says ‘it would be wrong […] to think it empty’: these phrases ‘make social life easier’. He specifies that the baker is not indifferent."
+  },
+  {
+    "id": "co-076",
+    "level": "C1",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Les colocations entre seniors et étudiants se multiplient. Est-ce une solution à la solitude des personnes âgées ?"
+      },
+      {
+        "speaker": "B",
+        "text": "C’en est une, parmi d’autres, et je me garderais d’en faire une solution miracle. La solitude a des causes multiples, et aucune réponse unique ne suffit. Sur le papier, tout le monde y gagne : l’étudiant obtient un loyer modéré, la personne âgée une présence. Dans les faits, ça fonctionne quand les attentes sont claires dès le départ. Le malentendu le plus fréquent, c’est que la personne âgée espère une compagnie, des repas partagés, des conversations, alors que l’étudiant cherche avant tout un logement abordable et rentre tard. Les associations sérieuses le savent : elles prennent le temps de rencontrer les deux parties, et elles rédigent une convention qui précise ce que chacun peut attendre. Quand c’est bien fait, il naît parfois de vraies amitiés. Mais il ne faudrait pas que ces dispositifs servent d’alibi pour ne pas développer les services à domicile."
+      }
+    ],
+    "question": "Quelle réserve la sociologue exprime-t-elle à la fin ?",
+    "options_fr": [
+      "Les associations qui organisent ces colocations ne sont pas sérieuses",
+      "Les étudiants rentrent trop tard pour tenir compagnie",
+      "Ces colocations ne doivent pas servir de prétexte pour négliger les services à domicile",
+      "Les loyers demandés aux étudiants sont trop élevés"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Elle conclut qu’« il ne faudrait pas que ces dispositifs servent d’alibi pour ne pas développer les services à domicile ».",
+    "explanation_en": "She concludes that ‘these schemes must not become an excuse for not developing home-care services’."
+  },
+  {
+    "id": "co-077",
+    "level": "C1",
+    "kind": "Dialogue",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tu fais quelque chose samedi prochain ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Samedi ? Pas grand-chose, pourquoi ?"
+      },
+      {
+        "speaker": "A",
+        "text": "Oh, rien de spécial, je demandais ça comme ça. Tu sais qu’on déménage enfin, Julien et moi ? On a trouvé un trois pièces à Montreuil."
+      },
+      {
+        "speaker": "B",
+        "text": "Ah, félicitations ! Vous en parliez depuis tellement longtemps ! C’est pour quand ?"
+      },
+      {
+        "speaker": "A",
+        "text": "Justement, samedi. Bon, on a loué un camion, ça, c’est réglé. Le problème, c’est surtout le canapé et l’armoire de ma grand-mère : un vrai monstre, celle-là. Elle doit peser une tonne, et elle ne se démonte pas. Julien dit qu’à deux, on n’y arrivera jamais, surtout sans ascenseur. Mais bon, je ne veux pas déranger, hein, tout le monde a sa vie. On trouvera bien une solution. Peut-être que mon cousin pourra passer une heure ou deux."
+      },
+      {
+        "speaker": "B",
+        "text": "Tu veux que je vienne vous donner un coup de main, c’est ça ?"
+      },
+      {
+        "speaker": "A",
+        "text": "Oh, ce serait adorable ! Mais seulement si ça ne t’embête pas, vraiment. Il y aura des pizzas, promis."
+      }
+    ],
+    "question": "Quelle est l’intention de la première personne dès le début de la conversation ?",
+    "options_fr": [
+      "Inviter son ami à une soirée pizza",
+      "Emprunter un camion pour samedi",
+      "Demander indirectement de l’aide pour le déménagement",
+      "Annoncer simplement la nouvelle de son déménagement"
+    ],
+    "correctIndex": 2,
+    "explanation_fr": "Elle commence par vérifier si son ami est libre samedi, insiste sur les meubles lourds, puis accepte tout de suite quand il propose son aide.",
+    "explanation_en": "She starts by checking whether her friend is free on Saturday, dwells on the heavy furniture, then accepts immediately when he offers to help."
+  },
+  {
+    "id": "co-078",
+    "level": "C1",
+    "kind": "Extrait radio",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Une étude publiée cette semaine affirme que les personnes qui jardinent régulièrement vivent plus longtemps. La nouvelle a été largement reprise, avec des titres comme : « Le jardinage allonge la vie. » Prudence, cependant. Ce que montre l’étude, c’est une association : les jardiniers, en moyenne, vivent plus longtemps que les autres. Mais cela ne prouve pas que le jardinage en soit la cause. On peut imaginer d’autres explications. Les personnes qui jardinent ont souvent un jardin, donc un logement plus spacieux, et peut-être des revenus plus élevés. Elles sont aussi, par définition, en assez bonne santé pour se pencher et porter des arrosoirs. Autrement dit, il est possible que ce soit la bonne santé qui permette de jardiner, et non l’inverse. Cela ne signifie pas que le jardinage soit inutile, loin de là : les bienfaits de l’activité physique et du contact avec la nature sont bien établis. Mais méfions-nous des titres trop simples."
+      }
+    ],
+    "question": "Quel est l’objectif principal du chroniqueur ?",
+    "options_fr": [
+      "Mettre en garde contre une interprétation trop rapide de l’étude",
+      "Accuser les auteurs de l’étude de mentir",
+      "Encourager les auditeurs à jardiner pour vivre plus longtemps",
+      "Démontrer que le jardinage ne sert à rien"
+    ],
+    "correctIndex": 0,
+    "explanation_fr": "Il appelle à la « prudence » : l’étude montre « une association », pas une cause, et il conclut : « méfions-nous des titres trop simples ».",
+    "explanation_en": "He urges ‘caution’: the study shows ‘an association’, not a cause, and he concludes: ‘let’s be wary of over-simple headlines’."
+  },
+  {
+    "id": "co-079",
+    "level": "C1",
+    "kind": "Conversation téléphonique",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Bonjour, je vous rappelle au sujet de notre demande de prêt pour l’appartement. Vous avez eu le temps d’étudier le dossier ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Oui, tout à fait. Alors, votre dossier est solide sur bien des points : vos revenus sont stables, vous n’avez pas de crédit en cours. Le seul élément qui nous fait un peu tiquer, c’est l’apport. Avec dix pour cent, nous sommes en dessous de ce que le comité a l’habitude de valider en ce moment."
+      },
+      {
+        "speaker": "A",
+        "text": "Ça veut dire que c’est non ?"
+      },
+      {
+        "speaker": "B",
+        "text": "Je n’ai pas dit ça. Disons qu’en l’état, il me serait difficile de défendre le dossier. En revanche, si vous pouviez porter votre apport à quinze ou vingt pour cent, par exemple avec une aide familiale, ce serait une tout autre histoire. Je peux aussi regarder si un allongement de la durée est envisageable, mais je ne vous cache pas que ce n’est pas la piste que je privilégierais."
+      },
+      {
+        "speaker": "A",
+        "text": "D’accord. Je vais en parler avec mon conjoint et je reviens vers vous."
+      }
+    ],
+    "question": "Que fait comprendre le conseiller bancaire ?",
+    "options_fr": [
+      "Le problème vient de l’instabilité des revenus",
+      "Le prêt est définitivement refusé",
+      "Le prêt sera accordé si la durée est allongée",
+      "En l’état, le prêt a peu de chances d’être accordé sans un apport plus important"
+    ],
+    "correctIndex": 3,
+    "explanation_fr": "Il refuse de dire « non », mais reconnaît qu’« en l’état, il [lui] serait difficile de défendre le dossier » et suggère d’augmenter l’apport ; il ne privilégie pas l’allongement de la durée.",
+    "explanation_en": "He won’t say ‘no’, but admits that ‘as things stand, it would be hard to defend the application’ and suggests a bigger deposit; he does not favour extending the term."
+  },
+  {
+    "id": "co-080",
+    "level": "C1",
+    "kind": "Interview",
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Votre documentaire suit les derniers mois d’une filature dans les Vosges. On sort de la projection avec une impression étrange : ce n’est pas un film en colère."
+      },
+      {
+        "speaker": "B",
+        "text": "Non, et c’est un choix. J’aurais pu faire un film de dénonciation, avec des méchants et des victimes. Les éléments ne manquaient pas. Mais en passant du temps avec les ouvrières, j’ai découvert que ce qu’elles voulaient transmettre, ce n’était pas tant leur colère que leur fierté. Fierté d’un savoir-faire, d’un geste précis, appris parfois auprès de leur mère. Elles m’ont dit : « On sait bien que l’usine va fermer. Ce qu’on veut, c’est qu’on se souvienne de ce qu’on faisait. » Alors j’ai filmé les mains, les machines, les pauses café. Les conversations aussi, les rires, les petites habitudes de chaque atelier. Bien sûr, la fermeture est là, en arrière-plan, et elle est injuste. Mais je ne voulais pas que ces femmes soient réduites à leur licenciement."
+      }
+    ],
+    "question": "Pourquoi le réalisateur n’a-t-il pas fait un film en colère ?",
+    "options_fr": [
+      "Parce que les ouvrières refusaient de parler de la fermeture",
+      "Pour respecter le souhait des ouvrières de transmettre leur fierté",
+      "Parce que la fermeture de l’usine lui semblait justifiée",
+      "Parce qu’il manquait d’éléments pour dénoncer la situation"
+    ],
+    "correctIndex": 1,
+    "explanation_fr": "Les ouvrières voulaient transmettre « pas tant leur colère que leur fierté ». Il juge pourtant la fermeture « injuste » et dit que « les éléments ne manquaient pas ».",
+    "explanation_en": "The workers wanted to pass on ‘not so much their anger as their pride’. He still considers the closure ‘unfair’ and says ‘there was no shortage of material’."
+  }
+]

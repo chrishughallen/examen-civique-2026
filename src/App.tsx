@@ -7,6 +7,7 @@ import {
   drawExam,
   filterQuestions,
   isCorrect,
+  makeChoiceItems,
   makeItems,
   pickReview,
   scoreExam,
@@ -22,6 +23,9 @@ import {
   emptyProgress,
   loadProgress,
   markPractised,
+  recordB2Answer,
+  recordB2Mark,
+  recordB2Mock,
   markRead,
   markReviewDone,
   recordAnswers,
@@ -46,6 +50,11 @@ import Words from './screens/Words';
 import Settings from './screens/Settings';
 import { InterviewHub, InterviewSession, PRACTISE_XP } from './screens/Interview';
 import { ReadingOverlay } from './components/ReadingOverlay';
+import B2Hub, { type B2Start } from './b2/Hub';
+import B2Quiz from './b2/B2Quiz';
+import Writing from './b2/Writing';
+import Speaking from './b2/Speaking';
+import { levelFromNote, reachesB2, type B2Item, type Level, type QuizKind, type SpeakingTask, type WritingPrompt } from './b2/types';
 
 /** Exam XP: 2 per correct answer + 25 for passing. */
 const examXp = (r: ExamResult) => r.correct * 2 + (r.passed ? 25 : 0);
@@ -63,7 +72,11 @@ type Screen =
   | { name: 'words' }
   | { name: 'interview' }
   | { name: 'interview-session'; queue: InterviewItem[]; start: number; run: number }
-  | { name: 'settings' };
+  | { name: 'settings' }
+  | { name: 'b2' }
+  | { name: 'b2-quiz'; quiz: QuizKind; mode: 'practice' | 'mock'; items: { q: B2Item; order: number[] }[]; again?: () => B2Item[]; run: number }
+  | { name: 'b2-writing'; prompts: WritingPrompt[]; mock: boolean; run: number }
+  | { name: 'b2-speaking'; tasks: SpeakingTask[]; mock: boolean; run: number };
 
 const ALL_FILTER: DrillFilter = { theme: 'all', type: 'all' };
 
@@ -190,6 +203,26 @@ export default function App() {
     goHome();
   };
 
+  /* ---------- Français B2 ---------- */
+
+  /** Difficulty level for reading/listening items (grammar isn't graded on the TCF scale). */
+  const b2Level = (q: B2Item): Level | null => ('docType' in q || 'script' in q ? q.level : null);
+
+  const startB2 = (s: B2Start) => {
+    if (s.kind === 'quiz')
+      go({ name: 'b2-quiz', quiz: s.quiz, mode: s.mode, items: makeChoiceItems(s.items), again: s.again, run: ++run.current });
+    else if (s.kind === 'writing') go({ name: 'b2-writing', prompts: s.prompts, mock: s.mock, run: ++run.current });
+    else go({ name: 'b2-speaking', tasks: s.tasks, mock: s.mock, run: ++run.current });
+  };
+
+  const b2Marked = (skill: 'ee' | 'eo', mock: boolean) => (marks: number[], overall: number) =>
+    setProgress((p) => {
+      let x = p;
+      for (const m of marks) x = recordB2Mark(x, skill, m);
+      if (mock) x = recordB2Mock(x, { section: skill, score: overall, total: 20, level: levelFromNote(overall) });
+      return addXp(x, 15 * marks.length);
+    });
+
   const toggleWord = useCallback((key: string) => setProgress((p) => toggleSavedWord(p, key)), []);
   const closeOverlay = useCallback(() => setOverlayId(null), []);
 
@@ -213,8 +246,40 @@ export default function App() {
             interviewTotal={INTERVIEW.length}
             onInterview={() => open({ name: 'interview' })}
             onSettings={() => open({ name: 'settings' })}
+            onB2={() => open({ name: 'b2' })}
           />
         );
+      case 'b2':
+        return <B2Hub progress={progress} onStart={startB2} onExit={goHome} />;
+      case 'b2-quiz': {
+        const { quiz, mode } = screen;
+        return (
+          <B2Quiz
+            key={screen.run}
+            kind={quiz}
+            mode={mode}
+            items={screen.items}
+            progress={progress}
+            onToggleWord={toggleWord}
+            onAnswer={(q, correct) => setProgress((p) => addXp(recordB2Answer(p, quiz, q.id, quiz === 'gr' ? null : b2Level(q), correct), correct ? 10 : 0))}
+            onMockDone={(results, level) =>
+              setProgress((p) => {
+                let x = p;
+                for (const r of results) x = recordB2Answer(x, quiz, r.q.id, b2Level(r.q), r.correct);
+                const score = results.filter((r) => r.correct).length;
+                x = recordB2Mock(x, { section: quiz === 'gr' ? 'ce' : quiz, score, total: results.length, level });
+                return addXp(x, score * 2 + (reachesB2(level) ? 25 : 0));
+              })
+            }
+            onRestart={() => (screen.again ? go({ ...screen, items: makeChoiceItems(screen.again()), run: ++run.current }) : go({ name: 'b2' }))}
+            onExit={() => go({ name: 'b2' })}
+          />
+        );
+      }
+      case 'b2-writing':
+        return <Writing key={screen.run} prompts={screen.prompts} mock={screen.mock} onMarked={b2Marked('ee', screen.mock)} onExit={() => go({ name: 'b2' })} />;
+      case 'b2-speaking':
+        return <Speaking key={screen.run} tasks={screen.tasks} mock={screen.mock} onMarked={b2Marked('eo', screen.mock)} onExit={() => go({ name: 'b2' })} />;
       case 'settings':
         return (
           <Settings

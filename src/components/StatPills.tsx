@@ -91,6 +91,7 @@ export function StatPills({ progress }: { progress: Progress }) {
                 <li>+10 par bonne réponse à l’entraînement (+5 en combo de 3 ou plus)</li>
                 <li>+5 par page lue dans Lecture</li>
                 <li>+5 par question d’entretien pratiquée</li>
+                <li>Français B2 : +10 par bonne réponse, +15 par tâche d’expression</li>
                 <li>Examen blanc : +2 par bonne réponse, +25 si réussi</li>
               </ul>
               <p className="tip-foot">

@@ -46,9 +46,19 @@ export function makeItems(questions: readonly Question[], limit = questions.leng
     .map((q) => ({ q, order: shuffle(q.options_fr.map((_, i) => i)) }));
 }
 
-export const correctDisplayIndex = (item: SessionItem) => item.order.indexOf(item.q.correctIndex);
+/** Anything with shuffled options: civic questions and B2 items. */
+export interface ChoiceSession {
+  q: { options_fr: string[]; correctIndex: number };
+  order: number[];
+}
 
-export const isCorrect = (item: SessionItem, displayIndex: number | null) =>
+export function makeChoiceItems<T extends { options_fr: string[] }>(items: readonly T[]): { q: T; order: number[] }[] {
+  return items.map((q) => ({ q, order: shuffle(q.options_fr.map((_, i) => i)) }));
+}
+
+export const correctDisplayIndex = (item: ChoiceSession) => item.order.indexOf(item.q.correctIndex);
+
+export const isCorrect = (item: ChoiceSession, displayIndex: number | null) =>
   displayIndex !== null && item.order[displayIndex] === item.q.correctIndex;
 
 export function filterQuestions(questions: readonly Question[], f: DrillFilter): Question[] {

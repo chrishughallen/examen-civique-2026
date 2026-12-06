@@ -18,6 +18,7 @@ interface Props {
   interviewTotal: number;
   onInterview: () => void;
   onSettings: () => void;
+  onB2: () => void;
 }
 
 function ExamCountdown({ progress, onSettings }: { progress: Progress; onSettings: () => void }) {
@@ -85,6 +86,7 @@ export default function Home({
   interviewTotal,
   onInterview,
   onSettings,
+  onB2,
 }: Props) {
   const readCount = progress.readIds.length;
   const reviewDone = reviewDoneToday(progress);
@@ -175,6 +177,15 @@ export default function Home({
               <span className="mode-sub">
                 Questions orales · {Math.min(practised, interviewTotal)}/{interviewTotal} pratiquées
               </span>
+            </span>
+          </button>
+          <button className="mode-card mode-red" onClick={onB2}>
+            <span className="mode-icon" aria-hidden="true">
+              🇫🇷
+            </span>
+            <span className="mode-text">
+              <span className="mode-title">Français B2</span>
+              <span className="mode-sub">TCF IRN · oral, écrit, grammaire, examens blancs</span>
             </span>
           </button>
           <button className="mode-card mode-orange" onClick={onMistakes} disabled={mistakesAvailable === 0}>

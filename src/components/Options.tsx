@@ -1,8 +1,8 @@
-import type { SessionItem } from '../lib/quiz';
+import type { ChoiceSession } from '../lib/quiz';
 import { correctDisplayIndex } from '../lib/quiz';
 
 interface Props {
-  item: SessionItem;
+  item: ChoiceSession;
   selected: number | null;
   /** when true, colour the correct/incorrect answers and lock the choices */
   revealed: boolean;
