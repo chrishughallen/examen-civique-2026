@@ -14,10 +14,12 @@ interface Props {
   /** open a reading session over `queue`, starting at `start` */
   onOpen: (queue: ReadingCard[], start: number) => void;
   onUnarchive: (id: string) => void;
+  savedCount: number;
+  onWords: () => void;
   onExit: () => void;
 }
 
-export default function ReadingHub({ cards, progress, filter, onFilter, onOpen, onUnarchive, onExit }: Props) {
+export default function ReadingHub({ cards, progress, filter, onFilter, onOpen, onUnarchive, savedCount, onWords, onExit }: Props) {
   const [showArchived, setShowArchived] = useState(false);
   const read = new Set(progress.readIds);
   const archived = new Set(progress.archivedIds);
@@ -43,7 +45,15 @@ export default function ReadingHub({ cards, progress, filter, onFilter, onOpen, 
 
   return (
     <div className="screen">
-      <TopBar onClose={onExit} center="Lecture" />
+      <TopBar
+        onClose={onExit}
+        center="Lecture"
+        right={
+          <button className="words-pill" onClick={onWords} aria-label={`Mes mots : ${savedCount}`}>
+            ★ Mes mots{savedCount > 0 ? ` · ${savedCount}` : ''}
+          </button>
+        }
+      />
       <main className="content">
         <section className="read-hero">
           <div className="goal-row">

@@ -2,11 +2,12 @@ import { useEffect, useRef, useState } from 'react';
 import { QUESTIONS, QUESTION_BY_ID } from './data';
 import type { Mode, Question } from './types';
 import { EXAM_SIZE, filterQuestions, isCorrect, makeItems, scoreExam, type DrillFilter, type ExamResult, type SessionItem } from './lib/quiz';
-import { addXp, clearProgress, cycleGoal, emptyProgress, loadProgress, markRead, recordAnswers, recordExam, saveProgress, setArchived, type Progress } from './lib/storage';
+import { addXp, clearProgress, cycleGoal, emptyProgress, loadProgress, markRead, recordAnswers, recordExam, saveProgress, setArchived, toggleSavedWord, type Progress } from './lib/storage';
 import { READING } from './data/reading';
 import type { ReadingCard } from './types';
 import ReadingHub, { type SectionFilter } from './screens/ReadingHub';
 import Reader, { READ_XP } from './screens/Reader';
+import Words from './screens/Words';
 import { sfx } from './lib/sound';
 
 /** Exam XP: 2 per correct answer + 25 for passing. */
@@ -24,7 +25,8 @@ type Screen =
   | { name: 'exam'; items: SessionItem[]; run: number }
   | { name: 'exam-results'; result: ExamResult }
   | { name: 'reading' }
-  | { name: 'reader'; queue: ReadingCard[]; start: number; run: number };
+  | { name: 'reader'; queue: ReadingCard[]; start: number; run: number }
+  | { name: 'words' };
 
 const ALL_FILTER: DrillFilter = { theme: 'all', type: 'all' };
 
@@ -139,7 +141,20 @@ export default function App() {
           onFilter={setReadingFilter}
           onOpen={(queue, start) => setScreen({ name: 'reader', queue, start, run: ++run.current })}
           onUnarchive={(id) => setProgress((p) => setArchived(p, id, false))}
+          savedCount={progress.savedWords.length}
+          onWords={() => setScreen({ name: 'words' })}
           onExit={goHome}
+        />
+      );
+    case 'words':
+      return (
+        <Words
+          savedWords={progress.savedWords}
+          onRemove={(key) => setProgress((p) => toggleSavedWord(p, key))}
+          onBack={() => {
+            setScreen({ name: 'reading' });
+            window.scrollTo(0, 0);
+          }}
         />
       );
     case 'reader':
@@ -151,6 +166,7 @@ export default function App() {
           progress={progress}
           onRead={(id, firstTime) => setProgress((p) => addXp(markRead(p, id), firstTime ? READ_XP : 0))}
           onArchive={(id, archived) => setProgress((p) => setArchived(p, id, archived))}
+          onToggleWord={(key) => setProgress((p) => toggleSavedWord(p, key))}
           onPractice={(theme) => startDrill({ theme, type: 'all' })}
           onBack={() => {
             setScreen({ name: 'reading' });

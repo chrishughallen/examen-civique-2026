@@ -1594,3 +1594,189 @@ button.pill:active {
   from { opacity: 0; transform: translateY(-4px); }
   to { opacity: 1; transform: none; }
 }
+
+/* ---------- vocabulary (tap a word) ---------- */
+
+.reading .w {
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.reading .w:active {
+  background: var(--blue-soft);
+}
+
+.gl {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: inherit;
+  display: inline;
+}
+
+.gloss-on .gl.first {
+  text-decoration: underline dotted var(--purple);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.gl:active,
+.gl:focus-visible {
+  background: var(--purple-soft);
+}
+
+.vocab-hint {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.word-pop {
+  position: fixed;
+  z-index: 20;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 2px solid var(--purple);
+  box-shadow: 0 12px 32px rgb(0 0 0 / 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  animation: tip-in 0.15s ease;
+}
+
+.word-pop::before {
+  content: '';
+  position: absolute;
+  top: -9px;
+  left: calc(var(--arrow, 40px) - 8px);
+  width: 14px;
+  height: 14px;
+  background: var(--surface);
+  border-left: 2px solid var(--purple);
+  border-top: 2px solid var(--purple);
+  transform: rotate(45deg);
+}
+
+.word-pop.is-above::before {
+  top: auto;
+  bottom: -9px;
+  transform: rotate(225deg);
+}
+
+.wp-fr {
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--purple);
+}
+
+.wp-en {
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.wp-note {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.wp-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.wp-btn {
+  flex: 1;
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8px;
+  border-radius: 12px;
+  border: 2px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  white-space: nowrap;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.wp-btn.is-saved {
+  border-color: var(--gold);
+  background: var(--gold-soft);
+  color: var(--gold-shade);
+}
+
+.wp-link {
+  color: var(--blue);
+}
+
+.words-pill {
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 2px solid var(--gold);
+  background: var(--gold-soft);
+  color: var(--gold-shade);
+  font-weight: 900;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.words-count {
+  margin-bottom: 10px;
+}
+
+.word-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.word-card {
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.word-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.word-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.words-empty {
+  padding-top: 60px;
+  gap: 10px;
+}
+
+.words-empty-icon {
+  font-size: 48px;
+  color: var(--gold);
+}

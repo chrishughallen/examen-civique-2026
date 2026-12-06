@@ -33,6 +33,8 @@ export interface Progress {
   readIds: string[];
   /** reading cards hidden from the reading queue */
   archivedIds: string[];
+  /** saved vocabulary: glossary headwords or raw words, newest last */
+  savedWords: string[];
 }
 
 export const DAILY_GOALS = [20, 50, 100, 200];
@@ -50,6 +52,7 @@ export const emptyProgress = (): Progress => ({
   dailyGoal: 50,
   readIds: [],
   archivedIds: [],
+  savedWords: [],
 });
 
 function safeGet(key: string): string | null {
@@ -87,6 +90,7 @@ export function loadProgress(): Progress {
       dailyGoal: typeof p.dailyGoal === 'number' ? p.dailyGoal : base.dailyGoal,
       readIds: Array.isArray(p.readIds) ? p.readIds : [],
       archivedIds: Array.isArray(p.archivedIds) ? p.archivedIds : [],
+      savedWords: Array.isArray(p.savedWords) ? p.savedWords : [],
     };
   } catch {
     return emptyProgress();
@@ -173,6 +177,11 @@ export function setArchived(p: Progress, id: string, archived: boolean): Progres
   return { ...p, archivedIds: archived ? [...rest, id] : rest };
 }
 
+export function toggleSavedWord(p: Progress, key: string): Progress {
+  const has = p.savedWords.includes(key);
+  return { ...p, savedWords: has ? p.savedWords.filter((w) => w !== key) : [...p.savedWords, key] };
+}
+
 /* ---------- XP, levels, daily goal ---------- */
 
 export function addXp(p: Progress, amount: number): Progress {
@@ -225,6 +234,7 @@ type Pref = ReturnType<typeof createPref>;
 
 export const showEnglishPref = createPref(SHOW_EN_KEY, false);
 export const soundPref = createPref('examen-civique:sound', true);
+export const glossaryUnderlinePref = createPref('examen-civique:gloss-underline', true);
 
 export function usePref(pref: Pref): [boolean, () => void] {
   return [useSyncExternalStore(pref.subscribe, pref.get), pref.toggle];

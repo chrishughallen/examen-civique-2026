@@ -84,6 +84,16 @@ Reading pages live in `src/data/reading-*.json` (one file per part, loaded in fi
 
 `section` is one of the five exam themes or `"Annexes"`. Reading time is calculated automatically.
 
+### Vocabulary (tap a word)
+
+In Lecture, tapping any word opens a small popup. Words and expressions listed in `src/data/glossary.json` (about 300 harder or legal terms) are underlined the first time they appear on a page and show their English meaning, plus a note for false friends or legal senses. Any other word shows a WordReference link. Words can be saved with *☆ Mes mots* and reviewed from the *★ Mes mots* button on the Lecture screen. The underline can be switched off on each page.
+
+Glossary entry format — `forms` lists every spelling used in the text (lower case, phrases allowed, longest match wins):
+
+```json
+{ "fr": "réclusion criminelle", "forms": ["réclusion criminelle"], "en": "criminal imprisonment (for serious crimes)", "note": "optional" }
+```
+
 - **Game layer:** +10 XP per correct practice answer (+5 bonus once you're on a 3+ combo), exam XP = 2 per correct + 25 for passing. Levels, a daily XP goal (tap the card to cycle 20/50/100/200), daily streak, combo counter, confetti, and Coco the rooster mascot.
 - **Practice flow:** pick an answer → *Vérifier* → feedback panel slides up → *Continuer*.
 - **Sounds** are synthesised in the browser (no audio files) and can be turned off at the bottom of the home screen. Android also gets a short vibration on wrong answers.
@@ -105,10 +115,12 @@ src/data/questions.json    question bank  ← edit this
 src/data/index.ts          loads + validates all questions*.json files
 src/data/reading-*.json    Lecture pages (Livret du citoyen summaries)
 src/data/reading.ts        loads + validates the reading pages
+src/data/glossary.json     vocabulary for tap-to-translate
+src/data/glossary.ts       glossary matcher and lookups
 src/lib/quiz.ts            shuffling, exam constants, scoring
 src/lib/storage.ts         localStorage progress, XP, levels, streak, prefs
 src/lib/sound.ts           synthesised sound effects
-src/screens/               Home, DrillSetup, Practice, Exam, ExamResults, ReadingHub, Reader
+src/screens/               Home, DrillSetup, Practice, Exam, ExamResults, ReadingHub, Reader, Words
 src/components/            shared UI, Mascot (Coco), Confetti
 src/styles.css             all styles (light + dark mode)
 ```

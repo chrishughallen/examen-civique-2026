@@ -1,10 +1,11 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { SECTION_SHORT, THEMES, type ReadingCard, type Theme } from '../types';
 import { minutesFor } from '../data/reading';
 import type { Progress } from '../lib/storage';
 import { sfx } from '../lib/sound';
-import { useShowEnglish } from '../lib/storage';
+import { glossaryUnderlinePref, usePref, useShowEnglish } from '../lib/storage';
 import { TopBar, useKeys } from '../components/ui';
+import { TappableText, WordPopup, targetFromClick, type WordTarget } from '../components/Vocab';
 import { Mascot } from '../components/Mascot';
 import { Confetti } from '../components/Confetti';
 
@@ -16,13 +17,17 @@ interface Props {
   progress: Progress;
   onRead: (id: string, firstTime: boolean) => void;
   onArchive: (id: string, archived: boolean) => void;
+  onToggleWord: (key: string) => void;
   onPractice: (theme: Theme) => void;
   onBack: () => void;
   onExit: () => void;
 }
 
 /** One short page at a time: J'ai lu / Passer / Archiver. */
-export default function Reader({ queue, start, progress, onRead, onArchive, onPractice, onBack, onExit }: Props) {
+export default function Reader({ queue, start, progress, onRead, onArchive, onToggleWord, onPractice, onBack, onExit }: Props) {
+  const [wordTarget, setWordTarget] = useState<WordTarget | null>(null);
+  const [underline, toggleUnderline] = usePref(glossaryUnderlinePref);
+  const closeWord = useCallback(() => setWordTarget(null), []);
   const [idx, setIdx] = useState(start);
   const [readNow, setReadNow] = useState(0);
   const [xp, setXp] = useState(0);
@@ -35,6 +40,7 @@ export default function Reader({ queue, start, progress, onRead, onArchive, onPr
   const isArchived = card ? progress.archivedIds.includes(card.id) : false;
 
   const advance = () => {
+    setWordTarget(null);
     if (idx >= queue.length - 1) setDone(true);
     else setIdx((n) => n + 1);
     window.scrollTo(0, 0);
@@ -63,6 +69,7 @@ export default function Reader({ queue, start, progress, onRead, onArchive, onPr
 
   const back = () => {
     if (idx > 0) {
+      setWordTarget(null);
       setIdx((n) => n - 1);
       window.scrollTo(0, 0);
     }
@@ -78,6 +85,8 @@ export default function Reader({ queue, start, progress, onRead, onArchive, onPr
     else if (e.key.toLowerCase() === 'a') archive();
     else if (e.key.toLowerCase() === 'e') toggleEn();
   });
+
+  const seen = new Set<string>(); // first-occurrence underline, rebuilt each render
 
   if (done || !card) {
     return <Finished {...{ queue, readNow, xp, onPractice, onBack, onExit }} />;
@@ -95,7 +104,14 @@ export default function Reader({ queue, start, progress, onRead, onArchive, onPr
         }
         progress={(idx + 1) / queue.length}
       />
-      <main className="content reading" key={card.id}>
+      <main
+        className={`content reading ${underline ? 'gloss-on' : ''}`}
+        key={card.id}
+        onClick={(e) => {
+          const t = targetFromClick(e);
+          if (t) setWordTarget(t);
+        }}
+      >
         <div className="chips">
           <span className="chip">{SECTION_SHORT[card.section]}</span>
           {isRead && <span className="chip chip-good">✓ Lu</span>}
@@ -108,7 +124,7 @@ export default function Reader({ queue, start, progress, onRead, onArchive, onPr
 
         {card.body.map((para, i) => (
           <p key={i} className="reading-p">
-            {para}
+            <TappableText text={para} seen={seen} />
           </p>
         ))}
 
@@ -117,7 +133,9 @@ export default function Reader({ queue, start, progress, onRead, onArchive, onPr
             <h2>💡 À retenir</h2>
             <ul>
               {card.keyPoints.map((k, i) => (
-                <li key={i}>{k}</li>
+                <li key={i}>
+                  <TappableText text={k} seen={seen} />
+                </li>
               ))}
             </ul>
           </aside>
@@ -133,13 +151,25 @@ export default function Reader({ queue, start, progress, onRead, onArchive, onPr
           <button className="link-btn" onClick={toggleEn} aria-pressed={showEn}>
             {showEn ? 'Masquer l’anglais' : 'Show English summary'}
           </button>
+          <button className="link-btn" onClick={toggleUnderline} aria-pressed={underline}>
+            {underline ? 'Masquer le soulignage' : 'Souligner le vocabulaire'}
+          </button>
           {idx > 0 && (
             <button className="link-btn" onClick={back}>
               ← Page précédente
             </button>
           )}
         </div>
+        <p className="vocab-hint">💡 Touchez un mot pour sa traduction</p>
       </main>
+      {wordTarget && (
+        <WordPopup
+          target={wordTarget}
+          saved={progress.savedWords.includes(wordTarget.entry?.fr ?? wordTarget.word.toLowerCase())}
+          onToggleSave={onToggleWord}
+          onClose={closeWord}
+        />
+      )}
 
       <footer className="bottom-bar reader-bar">
         <div className="reader-secondary">
